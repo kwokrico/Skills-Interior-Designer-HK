@@ -1,0 +1,626 @@
+{
+  "case": {
+    "id": "compact-flat",
+    "label": {
+      "en": "The compact flat",
+      "zh-Hant-HK": "小單位裝修案例"
+    },
+    "fictional": true,
+    "project_type": "residential",
+    "drawing_revision": "Rev.01",
+    "sheets": [
+      "P1",
+      "P2",
+      "P3",
+      "P7"
+    ],
+    "joinery_tag": "K-01",
+    "bathroom_threshold_tag": "T-01",
+    "documents": [
+      {
+        "id": "survey-and-retention",
+        "label": {
+          "en": "Measured survey and retention list",
+          "zh-Hant-HK": "度尺記錄與保留清單"
+        }
+      },
+      {
+        "id": "pre-start-log",
+        "label": {
+          "en": "Pre-start checks",
+          "zh-Hant-HK": "開工前核對表"
+        }
+      },
+      {
+        "id": "quote-comparison",
+        "label": {
+          "en": "Quote A and Quote B",
+          "zh-Hant-HK": "報價 A 與報價 B"
+        }
+      },
+      {
+        "id": "service-inspection",
+        "label": {
+          "en": "Pre-cover service inspection record",
+          "zh-Hant-HK": "封板前機電查驗記錄"
+        }
+      },
+      {
+        "id": "handover-checklist",
+        "label": {
+          "en": "Room handover checklist",
+          "zh-Hant-HK": "逐房驗收清單"
+        }
+      },
+      {
+        "id": "sample-snag",
+        "label": {
+          "en": "Snag S-01",
+          "zh-Hant-HK": "執漏項目 S-01"
+        }
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "space-planning",
+      "label": {
+        "en": "Space planning, furniture and wayfinding",
+        "zh-Hant-HK": "空間規劃、傢俬與導向標示"
+      }
+    },
+    {
+      "id": "safety-and-approvals",
+      "label": {
+        "en": "Safety, access and approvals",
+        "zh-Hant-HK": "安全、無障礙與審批"
+      }
+    },
+    {
+      "id": "services-and-comfort",
+      "label": {
+        "en": "Ceilings, services, light, sound and comfort",
+        "zh-Hant-HK": "天花、機電、照明、聲學與舒適度"
+      }
+    },
+    {
+      "id": "materials-and-joinery",
+      "label": {
+        "en": "Materials, build-ups and joinery",
+        "zh-Hant-HK": "物料、構造層與訂造傢俬"
+      }
+    },
+    {
+      "id": "quotes-and-drawings",
+      "label": {
+        "en": "Drawings, quotes and choices",
+        "zh-Hant-HK": "圖則、報價與方案取捨"
+      }
+    },
+    {
+      "id": "site-and-aftercare",
+      "label": {
+        "en": "Site work, handover and aftercare",
+        "zh-Hant-HK": "工地、交收與保養"
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "interior-anthropometrics-ergonomics",
+      "group_id": "space-planning",
+      "label": {
+        "en": "Furniture fit and movement",
+        "zh-Hant-HK": "傢俬尺寸與活動空間"
+      },
+      "question": {
+        "en": "Can people and furniture get through?",
+        "zh-Hant-HK": "人同傢俬夠唔夠位通過？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-brand-environmental-graphics",
+      "group_id": "space-planning",
+      "label": {
+        "en": "Signage and wayfinding",
+        "zh-Hant-HK": "標示與導向"
+      },
+      "question": {
+        "en": "Where will visitors look for directions?",
+        "zh-Hant-HK": "訪客會喺邊度搵方向指示？"
+      },
+      "coverage": "planned",
+      "project_types": [
+        "workplace",
+        "retail",
+        "hospitality",
+        "mixed-use"
+      ]
+    },
+    {
+      "id": "interior-fire-life-safety",
+      "group_id": "safety-and-approvals",
+      "label": {
+        "en": "Fire safety and escape routes",
+        "zh-Hant-HK": "消防安全與逃生路線"
+      },
+      "question": {
+        "en": "Which parts of a flat help protect the escape route?",
+        "zh-Hant-HK": "單位邊啲構件同逃生路線有關？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential",
+        "retail",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "interior-statutory-compliance",
+      "group_id": "safety-and-approvals",
+      "label": {
+        "en": "Building and estate approvals",
+        "zh-Hant-HK": "屋宇及屋苑審批"
+      },
+      "question": {
+        "en": "Who needs to review a proposed alteration?",
+        "zh-Hant-HK": "改動前要搵邊一方核實？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential",
+        "retail",
+        "hospitality",
+        "mixed-use"
+      ]
+    },
+    {
+      "id": "interior-mep-clash-detection",
+      "group_id": "services-and-comfort",
+      "label": {
+        "en": "Ceiling and service coordination",
+        "zh-Hant-HK": "天花與機電協調"
+      },
+      "question": {
+        "en": "Can the light, duct and access panel share the same space?",
+        "zh-Hant-HK": "燈、風喉同檢修口會唔會撞位？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "interior-lighting-science",
+      "group_id": "services-and-comfort",
+      "label": {
+        "en": "Lighting and glare",
+        "zh-Hant-HK": "照明與眩光"
+      },
+      "question": {
+        "en": "Will the light suit the task and fit above the ceiling?",
+        "zh-Hant-HK": "盞燈啱唔啱用，天花入面又夠唔夠位？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "interior-acoustic-engineering",
+      "group_id": "services-and-comfort",
+      "label": {
+        "en": "Sound and privacy",
+        "zh-Hant-HK": "聲學與私隱"
+      },
+      "question": {
+        "en": "Is the problem sound travelling through a wall or echoing inside the room?",
+        "zh-Hant-HK": "問題係隔牆傳聲，定係房內混響？"
+      },
+      "coverage": "planned",
+      "project_types": [
+        "residential",
+        "workplace",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "interior-sustainability-wellness",
+      "group_id": "services-and-comfort",
+      "label": {
+        "en": "Indoor environment and sustainability",
+        "zh-Hant-HK": "室內環境與可持續設計"
+      },
+      "question": {
+        "en": "How are the environmental effects of a fit-out assessed?",
+        "zh-Hant-HK": "裝修對環境嘅影響可以點評估？"
+      },
+      "coverage": "reviewed-reading",
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail",
+        "hospitality",
+        "mixed-use"
+      ],
+      "reading_source_ids": [
+        "beam-plus-interiors"
+      ]
+    },
+    {
+      "id": "interior-material-procurement",
+      "group_id": "materials-and-joinery",
+      "label": {
+        "en": "Selecting and ordering materials",
+        "zh-Hant-HK": "選料與採購"
+      },
+      "question": {
+        "en": "Who supplies the item, and which model are we allowing for?",
+        "zh-Hant-HK": "件貨邊個供應？預咗用邊個型號？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-interface-detailing",
+      "group_id": "materials-and-joinery",
+      "label": {
+        "en": "Junctions and thresholds",
+        "zh-Hant-HK": "交接位與門檻"
+      },
+      "question": {
+        "en": "How do two finishes meet without leaving an awkward step?",
+        "zh-Hant-HK": "兩種飾面交接時，點避免高低差影響出入？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-thickness-build-up",
+      "group_id": "materials-and-joinery",
+      "label": {
+        "en": "Floor and wall layers",
+        "zh-Hant-HK": "地台與牆身構造層"
+      },
+      "question": {
+        "en": "Why do two finishes end up at different levels?",
+        "zh-Hant-HK": "點解兩邊完成面會有高低差？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-millwork-technical",
+      "group_id": "materials-and-joinery",
+      "label": {
+        "en": "Built-in furniture and cabinets",
+        "zh-Hant-HK": "訂造傢俬與櫃體"
+      },
+      "question": {
+        "en": "Can the door open and can the appliance be serviced?",
+        "zh-Hant-HK": "櫃門夠唔夠位開，電器有冇位維修？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-tendering-qa",
+      "group_id": "quotes-and-drawings",
+      "label": {
+        "en": "Drawings and quotations",
+        "zh-Hant-HK": "圖則與報價"
+      },
+      "question": {
+        "en": "Are both contractors pricing the same scope and drawing issue?",
+        "zh-Hant-HK": "兩份報價係咪按同一範圍同一版圖計？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-value-engineering",
+      "group_id": "quotes-and-drawings",
+      "label": {
+        "en": "Cost and performance trade-offs",
+        "zh-Hant-HK": "造價與性能取捨"
+      },
+      "question": {
+        "en": "What can change without losing the performance the brief calls for?",
+        "zh-Hant-HK": "想慳成本，有邊啲改動仍可保留原本需要嘅性能？"
+      },
+      "coverage": "planned",
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "interior-site-supervision",
+      "group_id": "site-and-aftercare",
+      "label": {
+        "en": "Site protection and inspections",
+        "zh-Hant-HK": "工地保護與查驗"
+      },
+      "question": {
+        "en": "What needs to be checked before work is covered?",
+        "zh-Hant-HK": "封板或鋪面之前，要查清楚啲乜？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ]
+    },
+    {
+      "id": "interior-handover-dlp",
+      "group_id": "site-and-aftercare",
+      "label": {
+        "en": "Handover, defects and maintenance",
+        "zh-Hant-HK": "交收、執漏與保養"
+      },
+      "question": {
+        "en": "What should be recorded or received at handover?",
+        "zh-Hant-HK": "交收時要記低同收齊啲乜？"
+      },
+      "coverage": "lesson-available",
+      "project_types": [
+        "residential"
+      ],
+      "tags": [
+        "maintenance"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "brief-and-measure",
+      "label": {
+        "en": "Brief and measure",
+        "zh-Hant-HK": "確認需求與度尺"
+      },
+      "source_ids": [
+        "brief-method",
+        "drawing-survey"
+      ],
+      "content": {
+        "en": {
+          "decision": "Agree what stays and what needs measuring.",
+          "roles": "Owner and designer, with building management for common access.",
+          "records": "Brief, measured survey and retention list.",
+          "omissions": "A retained item or access dimension is missing.",
+          "next_step": "Record the missing check before developing the layout."
+        },
+        "zh-Hant-HK": {
+          "decision": "先定保留項目，再列出要覆尺嘅位置。",
+          "roles": "業主同設計師；公共通道安排向管理處確認。",
+          "records": "設計需求、現場度尺記錄、保留清單。",
+          "omissions": "漏寫保留項目，或者未量度搬運通道。",
+          "next_step": "先記低待核實項目，再發展平面方案。"
+        }
+      }
+    },
+    {
+      "id": "design-and-coordinate",
+      "label": {
+        "en": "Design and coordinate",
+        "zh-Hant-HK": "設計與協調"
+      },
+      "source_ids": [
+        "mini-tender-set",
+        "ceiling-coordination",
+        "appliance-coordination"
+      ],
+      "content": {
+        "en": {
+          "decision": "Test fit, movement and space for lighting, services and maintenance.",
+          "roles": "Designer, relevant trades and supplier.",
+          "records": "Proposed plan, finishes plan, ceiling plan and elevations.",
+          "omissions": "A plan shows a light position but gives no clearance or servicing information.",
+          "next_step": "Check affected sheets together and confirm missing site or product information."
+        },
+        "zh-Hant-HK": {
+          "decision": "試排傢俬，核對通道、燈具、機電及檢修空間。",
+          "roles": "設計師、相關工種同供應商。",
+          "records": "設計平面圖、物料圖、天花燈具圖同立面圖。",
+          "omissions": "圖上有燈位，但未交代淨空或者檢修空間。",
+          "next_step": "將相關圖紙一齊核對，再補現場或產品資料。"
+        }
+      }
+    },
+    {
+      "id": "quote-and-appoint",
+      "label": {
+        "en": "Quote and appoint",
+        "zh-Hant-HK": "報價與委聘"
+      },
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "content": {
+        "en": {
+          "decision": "Ask bidders to price the same drawings and scope.",
+          "roles": "Owner, designer and bidding contractors.",
+          "records": "Drawing register, itemised quotes and clarification list.",
+          "omissions": "Owner supply is marked, but delivery and installation duties are unclear.",
+          "next_step": "Ask for revised written quotes and agree the scope before appointment."
+        },
+        "zh-Hant-HK": {
+          "decision": "請各承辦商按同一套圖同一工程範圍報價。",
+          "roles": "業主、設計師同報價承辦商。",
+          "records": "圖紙清單、分項報價同澄清事項表。",
+          "omissions": "圖上標咗自購，但送貨同安裝由邊個負責未寫清楚。",
+          "next_step": "要求書面更新報價，委聘前確認範圍。"
+        }
+      }
+    },
+    {
+      "id": "prepare-to-start",
+      "label": {
+        "en": "Prepare to start",
+        "zh-Hant-HK": "開工前準備"
+      },
+      "source_ids": [
+        "hkedca-sequence",
+        "bd-domestic-alterations",
+        "compliance-stops"
+      ],
+      "content": {
+        "en": {
+          "decision": "Confirm the scope, approvals and protection before releasing demolition.",
+          "roles": "Owner, management and contractor, with a qualified building professional for doubtful alterations.",
+          "records": "Retention list, site condition photos, management conditions and applicable approval evidence.",
+          "omissions": "A proposed alteration has no verified approval path.",
+          "next_step": "Hold the affected work and get the responsible parties to confirm the route."
+        },
+        "zh-Hant-HK": {
+          "decision": "清拆前確認範圍、審批同保護安排。",
+          "roles": "業主、管理處同承辦商；有疑問嘅改動交合資格建築專業人士核實。",
+          "records": "保留清單、現況相、管理處條件同適用審批文件。",
+          "omissions": "有改動建議，但未核實要行邊個審批程序。",
+          "next_step": "暫停相關工序，由負責人士確認所需程序。"
+        }
+      }
+    },
+    {
+      "id": "build-and-inspect",
+      "label": {
+        "en": "Build and inspect",
+        "zh-Hant-HK": "施工與查驗"
+      },
+      "source_ids": [
+        "hkedca-sequence",
+        "stage-inspections"
+      ],
+      "content": {
+        "en": {
+          "decision": "Agree when the responsible team will inspect work before it is covered.",
+          "roles": "Contractor, relevant trades and the person overseeing the inspection.",
+          "records": "Marked-up routes, date-stamped photos, test records and outstanding actions.",
+          "omissions": "Finishing work is booked before the relevant checks are complete.",
+          "next_step": "Use the trade sequence to find the evidence needed at each hold point."
+        },
+        "zh-Hant-HK": {
+          "decision": "同工程團隊約定封板或鋪面前嘅查驗時間。",
+          "roles": "承辦商、相關工種同負責查驗嘅人員。",
+          "records": "標有走線嘅圖、附日期嘅相片、測試記錄同待辦事項。",
+          "omissions": "檢查未完成，但已排期做飾面。",
+          "next_step": "按裝修工序，睇清楚每個必須先查驗嘅關口要留低咩資料。"
+        }
+      }
+    },
+    {
+      "id": "handover",
+      "label": {
+        "en": "Handover",
+        "zh-Hant-HK": "交收"
+      },
+      "source_ids": [
+        "hkrg-handover",
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "content": {
+        "en": {
+          "decision": "Walk through the flat and agree outstanding items and closeout records.",
+          "roles": "Owner, contractor and designer or inspector where appointed.",
+          "records": "Room snag list, as-built drawings, applicable test records, operation and maintenance information.",
+          "omissions": "Keys are ready but a record or remedy is outstanding.",
+          "next_step": "Record the issue, action owner and recheck date."
+        },
+        "zh-Hant-HK": {
+          "decision": "逐間房行一轉，確認未完成事項同交收文件。",
+          "roles": "業主、承辦商，以及獲委聘嘅設計師或驗收人員。",
+          "records": "逐房執漏表、竣工圖、適用測試記錄同操作保養資料。",
+          "omissions": "有鎖匙交收，但仍欠文件或者有項目未執好。",
+          "next_step": "記低問題、跟進人同覆驗日期。"
+        }
+      }
+    },
+    {
+      "id": "defects-and-maintenance",
+      "label": {
+        "en": "Defects and maintenance",
+        "zh-Hant-HK": "缺陷跟進與保養"
+      },
+      "source_ids": [
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "content": {
+        "en": {
+          "decision": "Report new defects and keep a history of repairs and checks.",
+          "roles": "Owner, appointed contractor or relevant specialist.",
+          "records": "Defect notices, photos, maintenance records and verified closure.",
+          "omissions": "A recurring defect is marked closed after a surface touch-up.",
+          "next_step": "Check reporting terms, investigate recurrence and document the recheck."
+        },
+        "zh-Hant-HK": {
+          "decision": "發現新缺陷就按程序通報，保留維修同覆驗記錄。",
+          "roles": "業主、獲委聘承辦商或相關專業工種。",
+          "records": "缺陷通知、相片、保養記錄同覆驗結案記錄。",
+          "omissions": "問題再出現，但補咗表面就當完成。",
+          "next_step": "查合約通報條款，跟進重複缺陷成因同記錄覆驗結果。"
+        }
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "entry-corridor",
+      "label": {
+        "en": "Entry / corridor",
+        "zh-Hant-HK": "玄關／走廊"
+      }
+    },
+    {
+      "id": "living-dining",
+      "label": {
+        "en": "Living / dining",
+        "zh-Hant-HK": "客飯廳"
+      }
+    },
+    {
+      "id": "bedroom-study",
+      "label": {
+        "en": "Bedroom / study",
+        "zh-Hant-HK": "睡房／書房"
+      }
+    },
+    {
+      "id": "kitchen",
+      "label": {
+        "en": "Kitchen",
+        "zh-Hant-HK": "廚房"
+      }
+    },
+    {
+      "id": "bathroom",
+      "label": {
+        "en": "Bathroom",
+        "zh-Hant-HK": "浴室"
+      }
+    }
+  ]
+}

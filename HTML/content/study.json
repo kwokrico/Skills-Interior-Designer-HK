@@ -1,0 +1,1267 @@
+{
+  "lessons": [
+    {
+      "id": "brief-and-survey",
+      "topic_id": "interior-anthropometrics-ergonomics",
+      "related_topic_ids": [
+        "interior-site-supervision"
+      ],
+      "stage_ids": [
+        "brief-and-measure",
+        "prepare-to-start"
+      ],
+      "room_ids": [
+        "entry-corridor",
+        "living-dining",
+        "bedroom-study"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "brief-method",
+        "drawing-survey",
+        "hkrg-quotation"
+      ],
+      "term_ids": [
+        "measured-survey",
+        "retention-list"
+      ],
+      "example_refs": [
+        "survey-and-retention"
+      ],
+      "citations": {
+        "answer": [
+          "brief-method",
+          "drawing-survey",
+          "hkrg-quotation"
+        ],
+        "detail": [
+          "drawing-survey",
+          "hkrg-quotation"
+        ],
+        "caveat": [
+          "drawing-survey"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Brief and measured survey",
+          "question": "What should we confirm before drawing the new layout?",
+          "answer": "Separate what the household wants, what already exists and what still needs checking. Write down the items to keep and which site dimensions are missing.",
+          "example": "The retention list keeps the living room window sill and entrance door. The survey notes that the clear width at the corridor turn still needs checking before the sofa is ordered.",
+          "ask": "Can you mark the two retained items on the survey and record who will check the corridor turn?",
+          "detail": "Use a dated existing-condition drawing. Give the next drawing its own issue and revision, and identify who will protect or reinstate retained items.",
+          "caveat": "The retention list and survey describe the fictional flat. A drawing dimension marked for verification stays open until measured."
+        },
+        "zh-Hant-HK": {
+          "title": "確認需求與現場度尺",
+          "question": "畫新間隔圖之前，要先確認啲乜？",
+          "answer": "分清住戶想要嘅嘢、現場已有嘅情況，同埋仲要核實嘅資料。列明要保留嘅物件，以及欠缺嘅現場尺寸。",
+          "example": "保留清單寫明保留客廳窗台石同大門。度尺記錄標明走廊轉角淨闊度仲要覆尺，先至可以落訂買梳化。",
+          "ask": "可唔可以喺現狀圖標出兩件保留物件，記低由邊個覆尺？",
+          "detail": "用有日期嘅現狀圖做底。下一份圖則要有獨立發圖記錄同修訂版次，並寫明保留物件由邊個保護或裝返原位。",
+          "caveat": "保留清單同度尺記錄屬虛構案例。圖上標為待核實嘅尺寸，要覆尺先可以確認。"
+        }
+      }
+    },
+    {
+      "id": "furniture-delivery",
+      "topic_id": "interior-anthropometrics-ergonomics",
+      "related_topic_ids": [],
+      "stage_ids": [
+        "brief-and-measure",
+        "design-and-coordinate"
+      ],
+      "room_ids": [
+        "entry-corridor",
+        "living-dining"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "residential-furniture-fit",
+        "drawing-survey"
+      ],
+      "term_ids": [
+        "ffe",
+        "measured-survey"
+      ],
+      "example_refs": [
+        "P1"
+      ],
+      "citations": {
+        "answer": [
+          "residential-furniture-fit"
+        ],
+        "detail": [
+          "residential-furniture-fit"
+        ],
+        "caveat": [
+          "residential-furniture-fit",
+          "drawing-survey"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Furniture fit and delivery",
+          "question": "What if the sofa fits in the living room but cannot make it through the entrance?",
+          "answer": "Trace the full route from lift to room. Compare the lift, doors and turns with the widest pieces in their delivery configuration.",
+          "example": "The proposed sofa fits the plan in the living room. The route from the lift turns just inside the flat, so the corridor turn is a separate check from the sofa footprint.",
+          "ask": "Can the supplier confirm the largest delivery piece and can we check it against the measured route?",
+          "detail": "Check packaging or dismantling, door swing and how the piece will turn. Verify the sofa also leaves the route people use clear after it is in place.",
+          "caveat": "The route is illustrative. Confirm the supplier’s delivery method, any common-area restrictions and actual clearances before ordering."
+        },
+        "zh-Hant-HK": {
+          "title": "傢俬尺寸與搬運",
+          "question": "梳化放得落客廳，但搬唔入大門，可以點預防？",
+          "answer": "由升降機一路睇到擺放位置。用送貨時最大件部件嘅尺寸，核對升降機、門口同轉角位。",
+          "example": "梳化喺客廳平面圖放得落，但由升降機入屋之後要轉彎。走廊轉角要另外核對，單睇梳化擺位唔夠。",
+          "ask": "供應商可唔可以確認送貨時最大件部件嘅尺寸，再同實際搬運路線對一次？",
+          "detail": "核對包裝或可拆件、門扇開啟方向同傢俬轉向所需位置。擺好之後亦要保留日常行走路線。",
+          "caveat": "搬運路線只作示例。落訂前向供應商同管理處確認搬運方式、公共地方安排同實際淨空。"
+        }
+      }
+    },
+    {
+      "id": "pre-start-approvals",
+      "topic_id": "interior-statutory-compliance",
+      "related_topic_ids": [
+        "interior-fire-life-safety",
+        "interior-site-supervision"
+      ],
+      "stage_ids": [
+        "prepare-to-start"
+      ],
+      "room_ids": [
+        "entry-corridor",
+        "kitchen"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "compliance-stops",
+        "bd-domestic-alterations",
+        "trade-credentials"
+      ],
+      "term_ids": [
+        "authorized-person",
+        "retention-list"
+      ],
+      "example_refs": [
+        "pre-start-log"
+      ],
+      "citations": {
+        "answer": [
+          "compliance-stops",
+          "bd-domestic-alterations"
+        ],
+        "detail": [
+          "bd-domestic-alterations",
+          "trade-credentials"
+        ],
+        "caveat": [
+          "bd-domestic-alterations"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Pre-start approvals and protected elements",
+          "question": "The contractor proposes widening the kitchen opening. What should happen before anyone removes anything?",
+          "answer": "Hold that alteration. Ask an appropriately qualified building professional to check the approved records and the role of the existing wall and door, and ask management about estate requirements.",
+          "example": "The pre-start log records a proposed wider kitchen opening. The wall’s structural function and the door’s fire-resisting role are unverified, so no demolition at the opening is released.",
+          "ask": "Who will verify the structure, fire protection and applicable approval route in writing before the scope is released?",
+          "detail": "Use the approved plans and relevant minor works records to establish the existing arrangement. Have the responsible professional identify any statutory process and separately confirm applicable estate conditions with management.",
+          "caveat": "The case has no finding on the wall or door. The Buildings Department’s domestic alterations FAQ explains checks and possible routes. The actual route depends on the work and building."
+        },
+        "zh-Hant-HK": {
+          "title": "開工前審批與受保護構件",
+          "question": "承辦商想擴闊廚房門口，落手拆之前要做啲乜？",
+          "answer": "暫停呢項改動。請合資格建築專業人士核對核准記錄、現有牆身同門嘅作用，同時向管理處確認屋苑要求。",
+          "example": "開工前核對表記咗擴闊廚房門口嘅建議。牆身有冇結構作用、門有冇防火分隔作用都未核實，所以門口暫未可以拆。",
+          "ask": "邊個會喺批出呢項工程之前，以書面核實結構、防火同適用嘅審批程序？",
+          "detail": "先用核准圖則同相關小型工程記錄了解現況。由負責專業人士確認法定程序，再另外向管理處核實適用屋苑條件。",
+          "caveat": "案例未判定牆身或門嘅性質。屋宇署住宅改動常見問題講解要查啲乜同可能適用嘅程序；實際程序要睇工程同樓宇情況。"
+        }
+      }
+    },
+    {
+      "id": "read-the-drawings",
+      "topic_id": "interior-tendering-qa",
+      "related_topic_ids": [
+        "interior-material-procurement",
+        "interior-millwork-technical"
+      ],
+      "stage_ids": [
+        "design-and-coordinate",
+        "quote-and-appoint"
+      ],
+      "room_ids": [
+        "kitchen",
+        "bathroom"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "mini-tender-set",
+        "drawing-survey"
+      ],
+      "term_ids": [
+        "owner-supply",
+        "bill-of-quantities"
+      ],
+      "example_refs": [
+        "P1",
+        "P7"
+      ],
+      "citations": {
+        "answer": [
+          "mini-tender-set",
+          "drawing-survey"
+        ],
+        "detail": [
+          "mini-tender-set"
+        ],
+        "caveat": [
+          "mini-tender-set"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Reading the drawing set",
+          "question": "Where do I look for the front of a cabinet shown on plan?",
+          "answer": "Follow the cabinet tag on the proposed plan to the matching elevation. Check the sheet number and the issue register before combining information from different sheets.",
+          "example": "In the Rev.01 case set, K-01 is marked on P1, the proposed plan. P7 shows the kitchen cabinet from the front. P2 identifies finish areas and P3 shows ceiling and lighting information.",
+          "ask": "Can you show me K-01 on the current P1 and P7 and confirm both sheets belong to the Rev.01 issue?",
+          "detail": "An elevation describes the front face. Shop details, a measured site check and the schedule can still be necessary for construction or a firm price.",
+          "caveat": "Rev.01 is the fictional drawing issue. The four teaching sheets leave out other drawings and documents the real job may need."
+        },
+        "zh-Hant-HK": {
+          "title": "點睇一套裝修圖則",
+          "question": "平面圖標咗個櫃，想睇櫃正面要翻邊張圖？",
+          "answer": "由設計平面圖嘅櫃編號對去相應立面圖。合併唔同圖紙嘅資料之前，先核對圖紙編號同發圖記錄。",
+          "example": "案例 Rev.01 圖紙中，K-01 標喺 P1 設計平面圖。P7 顯示廚櫃正面，P2 標示飾面範圍，P3 則顯示天花同照明。",
+          "ask": "可唔可以喺現行 P1 同 P7 指出 K-01，再確認兩張都屬 Rev.01 發圖？",
+          "detail": "立面圖用來睇正面。施工或者落實報價時，仍可能要補工場製作詳圖、現場覆尺同物料表。",
+          "caveat": "Rev.01 屬虛構發圖。四張教學圖紙只示範主要用途，實際工程可能要其他圖則同文件。"
+        }
+      }
+    },
+    {
+      "id": "ceiling-and-lighting",
+      "topic_id": "interior-lighting-science",
+      "related_topic_ids": [
+        "interior-mep-clash-detection"
+      ],
+      "stage_ids": [
+        "design-and-coordinate"
+      ],
+      "room_ids": [
+        "kitchen"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "mini-tender-set",
+        "ceiling-coordination",
+        "lighting-layout"
+      ],
+      "term_ids": [
+        "false-ceiling",
+        "reflected-ceiling-plan",
+        "clear-height"
+      ],
+      "example_refs": [
+        "P3",
+        "P7"
+      ],
+      "citations": {
+        "answer": [
+          "ceiling-coordination",
+          "lighting-layout"
+        ],
+        "detail": [
+          "mini-tender-set",
+          "ceiling-coordination"
+        ],
+        "caveat": [
+          "lighting-layout"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Ceiling and lighting coordination",
+          "question": "How can a light clash even when it looks fine on the ceiling plan?",
+          "answer": "The drawing shows locations. Check the physical depth above the ceiling and space below it, including cabinet doors and access to equipment that needs servicing.",
+          "example": "P3 shows a recessed kitchen light near cabinet K-01. On P7, the cabinet door opens into the same area. A section would also show whether the light body clashes with a duct above.",
+          "ask": "Can you show the finished clear height, door swing, light depth and service access together on a coordinated section?",
+          "detail": "A false ceiling is the built surface below the original slab. A reflected ceiling plan (RCP) is the drawing that locates ceiling features. Use a section alongside the RCP to check vertical space.",
+          "caveat": "The example sets up a coordination question. Verify the actual fixture, driver and service details before moving or specifying them."
+        },
+        "zh-Hant-HK": {
+          "title": "天花與照明協調",
+          "question": "天花圖睇落冇問題，點解盞燈裝上去都可能撞位？",
+          "answer": "圖紙先交代平面位置。仲要核對假天花入面嘅深度同下面嘅淨空，包括櫃門開啟範圍同設備檢修空間。",
+          "example": "P3 喺 K-01 廚櫃附近畫咗嵌入式燈具。P7 顯示櫃門打開會去到同一帶。再睇剖面，就可以查埋燈身會唔會撞到上面支風喉。",
+          "ask": "可唔可以喺同一張協調剖面標出完成淨高、櫃門開啟範圍、燈具深度同檢修空間？",
+          "detail": "假天花係樓板下面另外造嘅天花。天花平面圖（RCP）係標示天花構件位置嘅圖則。要睇高低位置，就將剖面同天花圖一齊核對。",
+          "caveat": "案例只示範協調問題。改位或訂規格前，要核實實際燈具、驅動器同機電資料。"
+        }
+      }
+    },
+    {
+      "id": "bathroom-threshold",
+      "topic_id": "interior-thickness-build-up",
+      "related_topic_ids": [
+        "interior-interface-detailing"
+      ],
+      "stage_ids": [
+        "design-and-coordinate",
+        "build-and-inspect"
+      ],
+      "room_ids": [
+        "entry-corridor",
+        "bathroom"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "hkedca-floor-build-up",
+        "hkedca-wet-dry",
+        "mini-tender-set"
+      ],
+      "term_ids": [
+        "screed"
+      ],
+      "example_refs": [
+        "T-01"
+      ],
+      "citations": {
+        "answer": [
+          "hkedca-floor-build-up",
+          "hkedca-wet-dry"
+        ],
+        "detail": [
+          "hkedca-floor-build-up",
+          "hkedca-wet-dry"
+        ],
+        "caveat": [
+          "hkedca-wet-dry"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Bathroom threshold",
+          "question": "Why can the bathroom floor and the corridor floor finish at different heights?",
+          "answer": "The floor level comes from the substrate and the layers above it. Check both finished levels and the waterproofing continuity where the wet and dry areas meet.",
+          "example": "P2 identifies the bathroom finish and threshold T-01. A teaching section identifies the substrate, screed, waterproofing, tile bedding and finish, with each face measured from the same reference level.",
+          "ask": "Can the team show measured levels on both sides and the specified waterproofing detail at T-01?",
+          "detail": "A screed can set a level or fall. Tile thickness alone cannot tell you the final height. The junction detail also needs to address water containment, safe passage and door operation.",
+          "caveat": "The layer labels explain concepts. Order, dimensions, falls and testing depend on the specified system and surveyed conditions."
+        },
+        "zh-Hant-HK": {
+          "title": "浴室門檻",
+          "question": "點解浴室地台同走廊地台嘅完成面可能唔同高？",
+          "answer": "完成高度由基層同上面各層一齊決定。要核對兩邊完成面，亦要睇濕區同乾區交接位嘅防水層點樣接續。",
+          "example": "P2 標示浴室飾面同門檻 T-01。教學剖面會標出基層、批盪地台層、防水、鋪磚黏結層同飾面，兩邊都用同一標高基準量度。",
+          "ask": "可唔可以提供兩邊實測標高，同 T-01 採用嘅防水交接詳圖？",
+          "detail": "批盪地台層可以用來找平或者造斜水。淨係知磚厚，未計得出完成面高度。交接詳圖亦要顧及擋水、通行安全同門扇開關。",
+          "caveat": "各層名稱只作概念示範。實際層次、尺寸、斜度同測試要按指定系統同現場度尺資料確認。"
+        }
+      }
+    },
+    {
+      "id": "joinery-and-appliances",
+      "topic_id": "interior-millwork-technical",
+      "related_topic_ids": [
+        "interior-mep-clash-detection",
+        "interior-material-procurement"
+      ],
+      "stage_ids": [
+        "design-and-coordinate",
+        "quote-and-appoint"
+      ],
+      "room_ids": [
+        "kitchen"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "appliance-coordination",
+        "joinery-checks",
+        "mini-tender-set"
+      ],
+      "term_ids": [
+        "owner-supply"
+      ],
+      "example_refs": [
+        "P7"
+      ],
+      "citations": {
+        "answer": [
+          "appliance-coordination",
+          "joinery-checks"
+        ],
+        "detail": [
+          "appliance-coordination"
+        ],
+        "caveat": [
+          "appliance-coordination"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Joinery and appliance fit",
+          "question": "The owner's dishwasher fits the nominal opening. What could still go wrong?",
+          "answer": "Check the selected model’s dimensions, door swing, plinth, required air path and space to reach connections and withdraw the appliance. Have the designer, supplier and trades coordinate those checks before fixing the cabinet detail.",
+          "example": "P7 shows K-01 with the dishwasher marked as owner-supplied on P1. A valve is sketched behind the machine, where the user cannot reach it without pulling out the appliance.",
+          "ask": "Which model are we allowing for, and where does the detail show access to the connections and enough space to open and withdraw it?",
+          "detail": "Use the installation instructions for the actual model and market. Include hoses, plug or connections, any required ventilation and the removal route when checking the built-in space.",
+          "caveat": "No appliance model is selected in the case. Clearances and connection work need the real documents and appropriate trades."
+        },
+        "zh-Hant-HK": {
+          "title": "訂造廚櫃與電器配合",
+          "question": "業主自購嘅洗碗碟機擺得入預留位，仲有咩要睇？",
+          "answer": "核對選定型號尺寸、門扇開啟範圍、櫃腳線、所需通風同接駁位檢修空間，亦要預留抽機路線。落實櫃體詳圖前，叫設計師、供應商同工種一齊對。",
+          "example": "P7 畫咗廚櫃 K-01，P1 標明洗碗碟機由業主自購。圖上水掣喺機背，唔拉部機出嚟就掂唔到。",
+          "ask": "依家預咗邊個型號？詳圖邊度顯示接駁位可以檢修，同埋夠位開門同抽機？",
+          "detail": "用相應市場同型號嘅安裝指引。睇預留位時，計埋喉管、插頭或其他接駁、所需通風同拆機搬出路線。",
+          "caveat": "案例未選定型號。實際淨空同接駁要用真實產品文件同由合適工種核實。"
+        }
+      }
+    },
+    {
+      "id": "compare-quotes",
+      "topic_id": "interior-tendering-qa",
+      "related_topic_ids": [
+        "interior-material-procurement"
+      ],
+      "stage_ids": [
+        "quote-and-appoint"
+      ],
+      "room_ids": [
+        "kitchen"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "term_ids": [
+        "owner-supply",
+        "bill-of-quantities"
+      ],
+      "example_refs": [
+        "quote-comparison"
+      ],
+      "citations": {
+        "answer": [
+          "hkrg-quotation",
+          "mini-tender-set"
+        ],
+        "detail": [
+          "hkrg-quotation"
+        ],
+        "caveat": [
+          "hkrg-quotation"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Comparing quotes",
+          "question": "Does the cheaper quote cover the same job?",
+          "answer": "Compare both quotes against the same revision and item list. For each item confirm supply, delivery, installation and connections. Ask each bidder to replace unclear wording with a written inclusion, exclusion or allowance.",
+          "example": "Quotes A and B use Rev.01 and both leave dishwasher supply to the owner. A includes fitting only and excludes connections. B has an allowance for connections without a defined scope. The totals cover different work.",
+          "ask": "Can you revise the dishwasher line to show who installs and connects it, what the allowance covers and which charges could change?",
+          "detail": "A lower total can reflect an exclusion or an undefined allowance. Ask for the same work and responsibilities to be priced before comparing totals.",
+          "caveat": "These are teaching quotations. The signed project documents govern obligations and payment. The HKRG model wording needs adaptation and legal review before use."
+        },
+        "zh-Hant-HK": {
+          "title": "點比較裝修報價",
+          "question": "平啲嗰份報價，係咪包同樣嘅工程？",
+          "answer": "先用同一版圖同一張項目表對兩份報價，逐項問清楚供應、送貨、安裝同接駁。含糊字眼要請報價方寫成包項、不包項或者有範圍嘅暫列金額。",
+          "example": "報價 A 同 B 都用 Rev.01，洗碗碟機都由業主自購。A 包擺位安裝但唔包接駁；B 有接駁暫列金額，但冇寫清楚包啲乜。兩個總價涵蓋嘅工程唔同。",
+          "ask": "可唔可以改寫洗碗碟機嗰項，列清楚邊個安裝同接駁、暫列金額包咩，以及有咩可能加收？",
+          "detail": "總價較低，可能係少包項或者暫列金額未定範圍。先叫報價方按同一工程同責任分工報價，再比較總額。",
+          "caveat": "兩份報價只作教學。工程責任同付款按已簽項目文件。《香港裝修指引》範本文字要因應工程調整，並經法律審閱先正式使用。"
+        }
+      }
+    },
+    {
+      "id": "before-concealment",
+      "topic_id": "interior-site-supervision",
+      "related_topic_ids": [
+        "interior-mep-clash-detection"
+      ],
+      "stage_ids": [
+        "build-and-inspect"
+      ],
+      "room_ids": [
+        "kitchen",
+        "bathroom"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "stage-inspections",
+        "hkedca-sequence",
+        "emsd-electrical-records",
+        "trade-credentials"
+      ],
+      "term_ids": [
+        "hold-point",
+        "wr1",
+        "as-built"
+      ],
+      "example_refs": [
+        "service-inspection"
+      ],
+      "citations": {
+        "answer": [
+          "stage-inspections",
+          "hkedca-sequence"
+        ],
+        "detail": [
+          "stage-inspections",
+          "emsd-electrical-records",
+          "trade-credentials"
+        ],
+        "caveat": [
+          "stage-inspections",
+          "emsd-electrical-records"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Before work is covered",
+          "question": "What should the team record before enclosing pipes and wiring?",
+          "answer": "Arrange a pre-cover check with the responsible trades. Ask for the coordinated routes, location-tagged photos, relevant inspection or test records and any open issues. Keep plumbing evidence separate from electrical evidence.",
+          "example": "The contractor plans to close up the kitchen service zone. The photos record the route, but the agreed pipe check and electrical inspection evidence have not been entered in the pre-cover record.",
+          "ask": "Which checks are still open, who will record them, and where will I get the updated route and applicable electrical completion records?",
+          "detail": "Compare drawn and installed routes and keep the actual route for the as-built record. Ask the registered electrical trade about the applicable test and completion documentation for the fixed installation.",
+          "caveat": "Concealment checks are a site hold point. The applicable electrical completion process has its own timing. Photos support the route record and cannot prove a test result."
+        },
+        "zh-Hant-HK": {
+          "title": "封板前查驗",
+          "question": "水喉同電線遮住之前，工程團隊要留低咩記錄？",
+          "answer": "同負責嘅工種約定封板前查驗。要睇協調後嘅走線、有位置標記嘅相片、適用檢查或測試記錄，以及未解決事項。水務同電力證明要分開核對。",
+          "example": "承辦商準備封閉廚房機電空間。相片影到喉線走向，但封板前查驗記錄未有填返已約定嘅水喉檢查同電力查驗證明。",
+          "ask": "仲有邊項查驗未做完，由邊個記錄？更新嘅走線圖同適用電力完工記錄喺邊度攞？",
+          "detail": "將圖紙同實際走線對照，保留實況作竣工記錄。向負責嘅註冊電業人員確認固定電力裝置要有咩測試同完工文件。",
+          "caveat": "封板前查驗係工地關口。適用嘅電力完工程序有自己嘅時序。相片可輔助記錄走線，但證明唔到測試結果。"
+        }
+      }
+    },
+    {
+      "id": "handover-and-defects",
+      "topic_id": "interior-handover-dlp",
+      "related_topic_ids": [],
+      "stage_ids": [
+        "handover",
+        "defects-and-maintenance"
+      ],
+      "room_ids": [
+        "living-dining",
+        "kitchen",
+        "bathroom"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "hkrg-handover",
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "term_ids": [
+        "snag",
+        "as-built",
+        "om-manual",
+        "defects-liability-period"
+      ],
+      "example_refs": [
+        "sample-snag"
+      ],
+      "citations": {
+        "answer": [
+          "hkrg-handover",
+          "closeout-agreements",
+          "snag-template"
+        ],
+        "detail": [
+          "closeout-agreements"
+        ],
+        "caveat": [
+          "closeout-agreements",
+          "hkrg-handover"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Handover and defects",
+          "question": "What goes on the snag list and what should come with the keys?",
+          "answer": "Use the room walk to record visible issues with evidence and a recheck. Separately request the agreed as-built, test, operation and maintenance records. After handover, report new or recurring defects using the agreed procedure.",
+          "example": "Snag S-01 records the K-01 cabinet door rubbing an adjacent panel. It gives a location, the contractor as action owner and a recheck after adjustment. The missing maintenance information goes on the document list.",
+          "ask": "Can we agree who fixes S-01, the recheck date, the outstanding documents and how later defects should be reported?",
+          "detail": "Keep the snag register, document receipt, completion and any payment decision in separate records. Confirm priorities, defect notice and closure against the actual agreement.",
+          "caveat": "A visual walk is for observations and follow-up. Use the appropriate technical records for regulated or concealed work. The contract sets the reporting and payment terms."
+        },
+        "zh-Hant-HK": {
+          "title": "交收與缺陷跟進",
+          "question": "咩問題入執漏表？收鎖匙時仲要收齊啲乜？",
+          "answer": "逐間房行一轉，有可見問題就記低證據同覆驗安排。另行收齊約定嘅竣工圖、測試記錄同操作保養資料。交收後有新缺陷或舊問題再出現，就按約定程序通報。",
+          "example": "S-01 記錄 K-01 廚櫃門擦到旁邊面板。表上有位置，由承辦商跟進，調校後再覆驗。未收到嘅保養資料另列喺欠交文件表。",
+          "ask": "可唔可以確認 S-01 邊個執、幾時覆驗、仲欠咩文件，同埋日後有缺陷要點報？",
+          "detail": "執漏表、文件收訖、完工同付款決定各自留記錄。優先次序、通報同結案要按實際協議確認。",
+          "caveat": "目視驗收用來記錄同跟進可見情況。受規管或隱蔽工程要睇適用技術證明；通報同付款條件要按合約。"
+        }
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "survey-three-buckets",
+      "lesson_id": "brief-and-survey",
+      "kind": "recall",
+      "source_ids": [
+        "brief-method",
+        "drawing-survey"
+      ],
+      "content": {
+        "en": {
+          "prompt": "Name three things to separate before developing the plan.",
+          "reveal": "Separate the household’s needs, measured existing conditions and open checks. In this case, the corridor turn remains an open survey item."
+        },
+        "zh-Hant-HK": {
+          "prompt": "畫平面方案前，有邊三類資料要分開？",
+          "reveal": "分開住戶需要、已實測現況同未完成嘅核對。呢個案例入面，走廊轉角仲要覆尺。"
+        }
+      }
+    },
+    {
+      "id": "delivery-route-recall",
+      "lesson_id": "furniture-delivery",
+      "kind": "recall",
+      "source_ids": [
+        "residential-furniture-fit",
+        "drawing-survey"
+      ],
+      "content": {
+        "en": {
+          "prompt": "What do you compare to the largest delivered piece of the sofa?",
+          "reveal": "Check the lift, doors, corridor turns and route into the room, with packaging or disassembly accounted for."
+        },
+        "zh-Hant-HK": {
+          "prompt": "梳化送貨時最大件部件，要同邊啲位置核對？",
+          "reveal": "核對升降機、門口、走廊轉角同入房路線，計埋包裝或者拆件後嘅尺寸。"
+        }
+      }
+    },
+    {
+      "id": "delivery-turn-choice",
+      "lesson_id": "furniture-delivery",
+      "kind": "scenario",
+      "source_ids": [
+        "residential-furniture-fit"
+      ],
+      "correct_choice_id": "confirm-route",
+      "choices": [
+        {
+          "id": "confirm-route"
+        },
+        {
+          "id": "measure-room"
+        },
+        {
+          "id": "assume-dismantling"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "The sofa fits on P1, but the corridor turn is still unmeasured. What should the owner do before placing the order?",
+          "choices": {
+            "confirm-route": {
+              "label": "Get the largest delivery piece and measure the route.",
+              "feedback": "The route, including the turn, has to fit the piece in the condition in which it arrives."
+            },
+            "measure-room": {
+              "label": "Measure only the sofa wall in the living room.",
+              "feedback": "That answers where the sofa sits. It leaves the lift, entrance and turn unanswered."
+            },
+            "assume-dismantling": {
+              "label": "Assume the delivery crew can take the sofa apart.",
+              "feedback": "The supplier needs to confirm whether the model can be dismantled and what sizes it ships in."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "梳化喺 P1 擺得落，但走廊轉角未度尺。業主落訂前應該點做？",
+          "choices": {
+            "confirm-route": {
+              "label": "確認最大送貨部件，再度清楚搬運路線。",
+              "feedback": "搬運路線包括轉角位，要容得下部件送到時嘅尺寸。"
+            },
+            "measure-room": {
+              "label": "只度客廳擺梳化面牆。",
+              "feedback": "牆身尺寸只答到擺位問題，升降機、大門同轉角仲未核對。"
+            },
+            "assume-dismantling": {
+              "label": "假設送貨師傅可以拆開張梳化。",
+              "feedback": "要由供應商確認該型號可否拆件，同埋送貨時每件有幾大。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "protected-wall-choice",
+      "lesson_id": "pre-start-approvals",
+      "kind": "scenario",
+      "case_outcome": "halt",
+      "source_ids": [
+        "compliance-stops",
+        "bd-domestic-alterations"
+      ],
+      "correct_choice_id": "hold-for-review",
+      "choices": [
+        {
+          "id": "hold-for-review",
+          "outcome": "halt",
+          "source_id": "bd-domestic-alterations"
+        },
+        {
+          "id": "start-demolition",
+          "outcome": "halt",
+          "source_id": "compliance-stops"
+        },
+        {
+          "id": "use-estate-only",
+          "outcome": "halt",
+          "source_id": "bd-domestic-alterations"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "The existing kitchen wall and door are unverified. The contractor offers to widen the opening tomorrow. Which response is appropriate?",
+          "choices": {
+            "hold-for-review": {
+              "label": "Hold the alteration and arrange a building and estate review.",
+              "feedback": "The wall and door may serve structural or fire-resisting functions. The responsible professional needs to check the records and determine the applicable route.",
+              "next_step": "Ask the qualified building professional and management to confirm their respective requirements before any work to the opening."
+            },
+            "start-demolition": {
+              "label": "Start demolition because it is inside the flat.",
+              "feedback": "An internal location cannot establish the wall’s or door’s function or the approval route.",
+              "next_step": "Stop work at the opening and refer the proposed scope for qualified checks."
+            },
+            "use-estate-only": {
+              "label": "Use the estate renovation receipt as sole approval.",
+              "feedback": "The estate’s conditions and the building control review address separate requirements.",
+              "next_step": "Keep the work on hold while the responsible professional checks the applicable building process."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "現有廚房牆同門嘅作用未核實，承辦商話聽日可以擴闊門口。應該點答？",
+          "choices": {
+            "hold-for-review": {
+              "label": "暫停改動，安排建築專業同屋苑核實。",
+              "feedback": "牆身或門可能有結構或防火作用。由負責專業人士查記錄，確認適用程序。",
+              "next_step": "請合資格建築專業人士同管理處分別確認要求，再安排門口工程。"
+            },
+            "start-demolition": {
+              "label": "因為喺單位入面，所以照拆。",
+              "feedback": "喺室內只係位置資料，判斷唔到牆身或門嘅作用同審批要求。",
+              "next_step": "停止門口相關工程，將改動範圍交合資格人士核實。"
+            },
+            "use-estate-only": {
+              "label": "用管理處裝修收據當唯一批准。",
+              "feedback": "管理處條件同屋宇工程規管係兩套要分開核對嘅要求。",
+              "next_step": "繼續暫停，等負責專業人士確認適用嘅屋宇工程程序。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "drawing-issue-recall",
+      "lesson_id": "read-the-drawings",
+      "kind": "recall",
+      "source_ids": [
+        "mini-tender-set"
+      ],
+      "content": {
+        "en": {
+          "prompt": "Which two details help you confirm that the kitchen plan and elevation belong together?",
+          "reveal": "Follow the K-01 tag from P1 to P7, then use the drawing register and title blocks to confirm the issue. In the fictional set the current issue is Rev.01."
+        },
+        "zh-Hant-HK": {
+          "prompt": "核對廚房平面圖同立面圖係咪同一套，有邊兩樣資料要睇？",
+          "reveal": "用 K-01 由 P1 對去 P7，再用發圖記錄同圖框確認版次。虛構圖紙嘅現行版係 Rev.01。"
+        }
+      }
+    },
+    {
+      "id": "kitchen-sheet-choice",
+      "lesson_id": "read-the-drawings",
+      "kind": "scenario",
+      "source_ids": [
+        "mini-tender-set"
+      ],
+      "correct_choice_id": "kitchen-elevation",
+      "choices": [
+        {
+          "id": "finish-plan"
+        },
+        {
+          "id": "ceiling-plan"
+        },
+        {
+          "id": "kitchen-elevation"
+        }
+      ],
+      "view_id": "drawings",
+      "content": {
+        "en": {
+          "prompt": "Select the sheet to inspect the front of cabinet K-01 after locating it on P1.",
+          "text_alternative": "P1 shows the proposed layout and K-01 tag. P2 shows finishes, P3 shows the ceiling and lights, and P7 shows the kitchen from the front.",
+          "choices": {
+            "finish-plan": {
+              "label": "P2 — finishes plan",
+              "feedback": "P2 locates floor and sill finishes. It does not draw the cabinet front."
+            },
+            "ceiling-plan": {
+              "label": "P3 — ceiling and lighting plan",
+              "feedback": "P3 locates ceiling zones and lights. The cabinet face is an elevation."
+            },
+            "kitchen-elevation": {
+              "label": "P7 — kitchen elevation",
+              "feedback": "The elevation shows the cabinet front. Match K-01 to P1 and check the drawing issue."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "喺 P1 搵到 K-01 之後，揀一張睇到廚櫃正面嘅圖。",
+          "text_alternative": "P1 係設計平面圖，有 K-01 標記。P2 睇飾面，P3 睇天花同燈位，P7 由正面睇廚房。",
+          "choices": {
+            "finish-plan": {
+              "label": "P2 — 地板及窗台物料圖",
+              "feedback": "P2 標示地台同窗台飾面，睇唔到廚櫃正面。"
+            },
+            "ceiling-plan": {
+              "label": "P3 — 天花燈具圖",
+              "feedback": "P3 顯示天花分區同燈位，廚櫃正面要睇立面。"
+            },
+            "kitchen-elevation": {
+              "label": "P7 — 廚房立面圖",
+              "feedback": "立面圖顯示正面。用 K-01 同 P1 對照，記得核對發圖版次。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "rcp-versus-ceiling",
+      "lesson_id": "ceiling-and-lighting",
+      "kind": "recall",
+      "source_ids": [
+        "mini-tender-set",
+        "ceiling-coordination"
+      ],
+      "content": {
+        "en": {
+          "prompt": "What is the difference between an RCP and a false ceiling?",
+          "reveal": "The reflected ceiling plan is a drawing. The false ceiling is the built surface below the original slab, which may have lights and services above it."
+        },
+        "zh-Hant-HK": {
+          "prompt": "天花平面圖（RCP）同假天花有咩分別？",
+          "reveal": "天花平面圖係圖則。假天花係樓板下面另外造嘅天花，上面可能有燈具同機電設備。"
+        }
+      }
+    },
+    {
+      "id": "kitchen-light-choice",
+      "lesson_id": "ceiling-and-lighting",
+      "kind": "scenario",
+      "source_ids": [
+        "ceiling-coordination",
+        "lighting-layout"
+      ],
+      "correct_choice_id": "coordinate-section",
+      "choices": [
+        {
+          "id": "coordinate-section"
+        },
+        {
+          "id": "match-colour"
+        },
+        {
+          "id": "lower-ceiling"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "P3 puts a recessed light next to K-01. P7 shows a door swinging toward it. Which check helps before fixing positions?",
+          "choices": {
+            "coordinate-section": {
+              "label": "Check a section for light depth, obstructions, door swing and servicing access.",
+              "feedback": "The plan alone cannot show all vertical clearances. Use the section and confirmed fitting details."
+            },
+            "match-colour": {
+              "label": "Match the light colour to the other fittings.",
+              "feedback": "Colour may affect the scene, but it leaves the physical conflict and access unresolved."
+            },
+            "lower-ceiling": {
+              "label": "Lower the entire ceiling immediately.",
+              "feedback": "That changes clear height and may affect other services. Check the actual conflict before choosing a change."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "P3 喺 K-01 旁邊畫咗嵌入式燈，P7 顯示櫃門向燈位打開。落實位置之前要點查？",
+          "choices": {
+            "coordinate-section": {
+              "label": "用剖面核對燈具深度、障礙、櫃門開啟範圍同檢修空間。",
+              "feedback": "平面圖交代唔晒垂直淨空，要用剖面同已核實嘅燈具資料一齊查。"
+            },
+            "match-colour": {
+              "label": "先將光色同其他燈配一致。",
+              "feedback": "光色會影響照明效果，但處理唔到實體碰撞同檢修問題。"
+            },
+            "lower-ceiling": {
+              "label": "即刻將成幅天花降低。",
+              "feedback": "咁會改變完成淨高，亦可能影響其他設備。先核實撞位先選做法。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "threshold-datum-recall",
+      "lesson_id": "bathroom-threshold",
+      "kind": "recall",
+      "source_ids": [
+        "hkedca-floor-build-up",
+        "hkedca-wet-dry"
+      ],
+      "content": {
+        "en": {
+          "prompt": "What do you need besides the tile thickness to understand the level difference at T-01?",
+          "reveal": "Check the measured substrate and finished levels from the same datum, the full build-up on both sides, and how waterproofing continues at the junction."
+        },
+        "zh-Hant-HK": {
+          "prompt": "想明白 T-01 高低差，除咗磚厚仲要睇乜？",
+          "reveal": "用同一基準核對兩邊基層及完成面標高，睇齊各構造層，並核對防水層喺交接位點樣接續。"
+        }
+      }
+    },
+    {
+      "id": "model-before-cabinet",
+      "lesson_id": "joinery-and-appliances",
+      "kind": "recall",
+      "source_ids": [
+        "appliance-coordination",
+        "joinery-checks"
+      ],
+      "content": {
+        "en": {
+          "prompt": "What should the team get from the appliance supplier before fixing the cabinet detail?",
+          "reveal": "Get the exact model and the relevant installation instructions. Check the opening, door swing, service connections, access and any required airflow against them."
+        },
+        "zh-Hant-HK": {
+          "prompt": "落實櫃體詳圖前，要向電器供應商攞咩資料？",
+          "reveal": "攞確實型號同適用安裝指引，用來核對開口、門扇活動範圍、接駁、檢修同所需通風。"
+        }
+      }
+    },
+    {
+      "id": "dishwasher-access-choice",
+      "lesson_id": "joinery-and-appliances",
+      "kind": "scenario",
+      "source_ids": [
+        "appliance-coordination",
+        "joinery-checks"
+      ],
+      "correct_choice_id": "coordinate-access",
+      "choices": [
+        {
+          "id": "coordinate-access"
+        },
+        {
+          "id": "nominal-opening"
+        },
+        {
+          "id": "owner-risk"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "The K-01 dishwasher is drawn with a valve directly behind it. What should be resolved before cabinet fabrication?",
+          "choices": {
+            "coordinate-access": {
+              "label": "Confirm the model and agree an accessible service layout with the relevant trades.",
+              "feedback": "The layout has to suit the manufacturer’s instructions, allow access and account for withdrawing the appliance."
+            },
+            "nominal-opening": {
+              "label": "Approve the cabinet using only the nominal opening width.",
+              "feedback": "Width misses the connection depth, door sweep and access route."
+            },
+            "owner-risk": {
+              "label": "Leave all coordination to the owner because the appliance is owner-supplied.",
+              "feedback": "Owner supply identifies who purchases it. The interfaces still need agreement between the supplier, trades and designer."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "K-01 洗碗碟機圖上，水掣畫咗喺機背。做櫃之前要解決乜嘢？",
+          "choices": {
+            "coordinate-access": {
+              "label": "核實型號，同相關工種協調可以檢修嘅接駁佈置。",
+              "feedback": "佈置要配合廠方安裝指引，並保留檢修同抽機位置。"
+            },
+            "nominal-opening": {
+              "label": "只用標稱開口闊度批櫃。",
+              "feedback": "闊度未計接駁深度、開門範圍同檢修路線。"
+            },
+            "owner-risk": {
+              "label": "部機係業主自購，所以由業主自己搞掂配合。",
+              "feedback": "自購只講邊個供應。設備同櫃體交接仍要供應商、工種同設計師協調。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "same-scope-recall",
+      "lesson_id": "compare-quotes",
+      "kind": "recall",
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "content": {
+        "en": {
+          "prompt": "Name two things to reconcile before comparing quotation totals.",
+          "reveal": "Use the same drawing issue and scope. Check item responsibilities and whether any work is excluded or covered by an allowance."
+        },
+        "zh-Hant-HK": {
+          "prompt": "比較報價總數前，有邊兩樣嘢要對返一致？",
+          "reveal": "用同一發圖版次同工程範圍，再核對每項分工，以及有冇不包項或暫列金額。"
+        }
+      }
+    },
+    {
+      "id": "quote-scope-choice",
+      "lesson_id": "compare-quotes",
+      "kind": "scenario",
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "correct_choice_id": "ask-written-scope",
+      "choices": [
+        {
+          "id": "ask-written-scope"
+        },
+        {
+          "id": "cheaper-wins"
+        },
+        {
+          "id": "assume-b-fixed"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "Quote A excludes dishwasher connections. Quote B has an undefined allowance for them. What should you compare next?",
+          "choices": {
+            "ask-written-scope": {
+              "label": "Ask both bidders for written connection scope and responsibilities.",
+              "feedback": "Then there is a common basis to compare. Confirm any remaining allowance before treating the total as firm."
+            },
+            "cheaper-wins": {
+              "label": "Choose A because its total is lower.",
+              "feedback": "A excludes a task included provisionally in B. The difference may come from scope."
+            },
+            "assume-b-fixed": {
+              "label": "Assume B’s allowance is a fixed, all-inclusive price.",
+              "feedback": "An allowance without scope does not identify the work or the final charge."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "報價 A 唔包洗碗碟機接駁，B 有接駁暫列金額但冇寫範圍。下一步應該點比？",
+          "choices": {
+            "ask-written-scope": {
+              "label": "請兩邊以書面列清接駁範圍同分工。",
+              "feedback": "咁先有共同基礎比較。將總價當實價之前，仲要確認餘下暫列範圍。"
+            },
+            "cheaper-wins": {
+              "label": "A 總額平啲，所以直接選 A。",
+              "feedback": "A 排除咗 B 暫列嘅項目，差價可能係範圍唔一樣。"
+            },
+            "assume-b-fixed": {
+              "label": "當 B 暫列金額係包晒嘅實價。",
+              "feedback": "未定範圍嘅暫列金額，交代唔到包咩工程同最終收費。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "concealment-choice",
+      "lesson_id": "before-concealment",
+      "kind": "scenario",
+      "case_outcome": "missing-evidence",
+      "source_ids": [
+        "stage-inspections",
+        "emsd-electrical-records"
+      ],
+      "correct_choice_id": "request-evidence",
+      "choices": [
+        {
+          "id": "request-evidence",
+          "outcome": "missing-evidence",
+          "source_id": "stage-inspections"
+        },
+        {
+          "id": "photos-enough",
+          "outcome": "missing-evidence",
+          "source_id": "stage-inspections"
+        },
+        {
+          "id": "one-test",
+          "outcome": "missing-evidence",
+          "source_id": "emsd-electrical-records"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "Route photos are ready, but the agreed pipe check and electrical inspection record are missing. What should happen at the pre-cover check?",
+          "choices": {
+            "request-evidence": {
+              "label": "Keep the close-up decision open and ask the responsible trades for their separate evidence.",
+              "feedback": "Photos locate the routes. The agreed inspections and relevant tests provide different evidence and need separate records.",
+              "next_step": "Ask for the agreed pipe check, the relevant electrical inspection evidence, and the current marked-up routes before the team releases closure."
+            },
+            "photos-enough": {
+              "label": "Use the photos as proof that both installations passed testing.",
+              "feedback": "Photos alone do not establish a test method or result.",
+              "next_step": "Keep the covering decision open and get the separate inspection or test records from the responsible trades. Keep the route photos with the marked-up drawing."
+            },
+            "one-test": {
+              "label": "Use the pipe inspection to close the electrical record too.",
+              "feedback": "Plumbing and fixed electrical work have separate inspection evidence.",
+              "next_step": "Ask the electrical trade for the inspection evidence applicable to this work. Keep the agreed plumbing record separately."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "走線相影咗，但約定嘅水喉查驗同電力檢查記錄仲欠。封板前查驗應該點做？",
+          "choices": {
+            "request-evidence": {
+              "label": "先唔確認封板，由負責工種分別補返證明。",
+              "feedback": "相片交代走線位置，約定查驗同適用測試提供另一類證明，要分開記錄。",
+              "next_step": "工程團隊確認可以封板前，先補約定水喉查驗、適用電力查驗證據同現行走線圖。"
+            },
+            "photos-enough": {
+              "label": "用相片證明兩套裝置已通過測試。",
+              "feedback": "相片本身交代唔到測試方法同結果。",
+              "next_step": "暫未確認可封板，先向負責工種分別收取適用查驗或測試記錄。將走線相同有標記嘅走線圖一齊保留。"
+            },
+            "one-test": {
+              "label": "用水喉查驗一併結束電力記錄。",
+              "feedback": "水務同固定電力工程各有查驗證明。",
+              "next_step": "向電力工種跟進適用於呢項工程嘅查驗證據，另行保留約定水務記錄。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "handover-records-recall",
+      "lesson_id": "handover-and-defects",
+      "kind": "recall",
+      "source_ids": [
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "content": {
+        "en": {
+          "prompt": "Which two records would you keep for a rubbing cabinet door and a missing maintenance manual?",
+          "reveal": "Put the rubbing door in the snag log with an action owner and recheck. Put the missing manual on the outstanding handover document list."
+        },
+        "zh-Hant-HK": {
+          "prompt": "櫃門擦到面板同欠保養手冊，各自要放喺邊份記錄？",
+          "reveal": "櫃門問題入執漏表，寫明跟進人同覆驗。欠手冊就放喺交收欠交文件表。"
+        }
+      }
+    },
+    {
+      "id": "handover-signoff-choice",
+      "lesson_id": "handover-and-defects",
+      "kind": "scenario",
+      "source_ids": [
+        "hkrg-handover",
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "correct_choice_id": "log-separately",
+      "choices": [
+        {
+          "id": "log-separately"
+        },
+        {
+          "id": "keys-close-items"
+        },
+        {
+          "id": "hide-the-snag"
+        }
+      ],
+      "content": {
+        "en": {
+          "prompt": "At handover, S-01 is open and maintenance information is missing. The contractor offers the keys. What record helps next?",
+          "choices": {
+            "log-separately": {
+              "label": "Record the snag and missing document separately and agree who will close each.",
+              "feedback": "The key exchange, condition of the cabinet and receipt of documents answer different questions. Check any contractual effects against the agreement."
+            },
+            "keys-close-items": {
+              "label": "Mark all items complete once the keys are received.",
+              "feedback": "Receiving keys leaves the documented snag and the missing manual unresolved."
+            },
+            "hide-the-snag": {
+              "label": "Wait until another defect appears before documenting S-01.",
+              "feedback": "Recording the location, action and recheck now makes the outstanding work traceable."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "交收時 S-01 未執好，保養資料亦未齊。承辦商拎鎖匙畀你，下一步點記錄最好？",
+          "choices": {
+            "log-separately": {
+              "label": "分別記錄執漏同欠交文件，約定由邊個跟進至完成。",
+              "feedback": "交匙、櫃門狀況同文件收訖各有用途。涉及合約後果要按約定核對。"
+            },
+            "keys-close-items": {
+              "label": "收到鎖匙就將所有項目標為完成。",
+              "feedback": "收匙後，已記錄嘅執漏同欠手冊仍未解決。"
+            },
+            "hide-the-snag": {
+              "label": "等再有缺陷先補記 S-01。",
+              "feedback": "而家記低位置、跟進同覆驗先追蹤到未完成事項。"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

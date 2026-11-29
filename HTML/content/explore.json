@@ -1,0 +1,836 @@
+{
+  "views": [
+    {
+      "id": "flat-plan",
+      "label": {
+        "en": "Flat plan",
+        "zh-Hant-HK": "小單位平面"
+      },
+      "intro": {
+        "en": "Choose a room on the plan or from the list to see what to ask and which lesson to read.",
+        "zh-Hant-HK": "喺圖上或清單揀一個空間，睇下可以問咩同讀邊個課題。"
+      },
+      "selections": [
+        {
+          "id": "entry-corridor",
+          "label": {
+            "en": "Entry / corridor",
+            "zh-Hant-HK": "玄關／走廊"
+          },
+          "description": {
+            "en": "Can the sofa turn after entering? Compare the measured turn with the largest part delivered.",
+            "zh-Hant-HK": "梳化入屋後轉唔轉到彎？用走廊實測尺寸對送貨時最大件部件。"
+          },
+          "lesson_id": "furniture-delivery",
+          "source_id": "residential-furniture-fit",
+          "evidence_limit": {
+            "en": "The turn still needs to be measured in the fictional flat.",
+            "zh-Hant-HK": "虛構單位嘅走廊轉角仍待覆尺。"
+          },
+          "related_lesson_ids": [
+            "brief-and-survey"
+          ]
+        },
+        {
+          "id": "living-dining",
+          "label": {
+            "en": "Living / dining",
+            "zh-Hant-HK": "客飯廳"
+          },
+          "description": {
+            "en": "What should stay in place? Mark the retained window sill before measuring for furniture.",
+            "zh-Hant-HK": "邊啲要保留原位？度傢俬位前先標清楚保留嘅窗台石。"
+          },
+          "lesson_id": "brief-and-survey",
+          "source_id": "drawing-survey",
+          "evidence_limit": {
+            "en": "Confirm what is retained and who protects it in the agreed record.",
+            "zh-Hant-HK": "按協議記錄核對保留項目同保護責任。"
+          },
+          "related_lesson_ids": [
+            "furniture-delivery",
+            "handover-and-defects"
+          ]
+        },
+        {
+          "id": "bedroom-study",
+          "label": {
+            "en": "Bedroom / study",
+            "zh-Hant-HK": "睡房／書房"
+          },
+          "description": {
+            "en": "Where will people walk when the room is furnished? Include the door swing when checking the layout.",
+            "zh-Hant-HK": "放好傢俬後喺邊度行？核對平面時要計埋開門範圍。"
+          },
+          "lesson_id": "furniture-delivery",
+          "source_id": "residential-furniture-fit",
+          "evidence_limit": {
+            "en": "The teaching plan gives no measured clearances.",
+            "zh-Hant-HK": "教學平面圖冇提供實測淨空。"
+          },
+          "related_lesson_ids": [
+            "brief-and-survey"
+          ]
+        },
+        {
+          "id": "kitchen",
+          "label": {
+            "en": "Kitchen",
+            "zh-Hant-HK": "廚房"
+          },
+          "description": {
+            "en": "Can the cabinet door open, and can someone reach the dishwasher valve? Check the coordinated drawing and supplier information.",
+            "zh-Hant-HK": "櫃門開唔開到？洗碗碟機水掣掂唔掂到？要對協調圖同供應商資料。"
+          },
+          "lesson_id": "joinery-and-appliances",
+          "source_id": "appliance-coordination",
+          "evidence_limit": {
+            "en": "Use the installed conditions and instructions for the actual appliance when agreeing a solution.",
+            "zh-Hant-HK": "落實做法前要睇實際安裝情況同相應型號指引。"
+          },
+          "related_lesson_ids": [
+            "ceiling-and-lighting",
+            "compare-quotes"
+          ],
+          "related_view_ids": [
+            "drawings"
+          ]
+        },
+        {
+          "id": "bathroom",
+          "label": {
+            "en": "Bathroom",
+            "zh-Hant-HK": "浴室"
+          },
+          "description": {
+            "en": "How do the bathroom and corridor finishes meet? Compare both levels from one datum and trace waterproofing at the doorway.",
+            "zh-Hant-HK": "浴室同走廊完成面點交接？用同一基準對兩邊標高，再睇門口防水層點接續。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-wet-dry",
+          "evidence_limit": {
+            "en": "Check the surveyed levels and applicable details before choosing a real assembly.",
+            "zh-Hant-HK": "揀實際做法前要核對實測標高同適用詳圖。"
+          },
+          "related_lesson_ids": [],
+          "related_view_ids": [
+            "bathroom-section"
+          ]
+        }
+      ],
+      "caption": {
+        "en": "Fictional teaching plan. Diagram only, with no measured dimensions.",
+        "zh-Hant-HK": "虛構教學平面，只作示意，冇實測尺寸。"
+      }
+    },
+    {
+      "id": "trade-timeline",
+      "label": {
+        "en": "Trade timeline",
+        "zh-Hant-HK": "裝修工序"
+      },
+      "intro": {
+        "en": "A typical Hong Kong residential sequence from HKEDCA industry guidance. Confirm the actual order with the project team.",
+        "zh-Hant-HK": "參照香港工程裝飾商會嘅一般住宅裝修工序。實際先後要同工程團隊確認。"
+      },
+      "selections": [
+        {
+          "id": "demolition",
+          "label": {
+            "en": "Demolition",
+            "zh-Hant-HK": "清拆"
+          },
+          "description": {
+            "en": "Protect retained items and common areas before removing agreed work.",
+            "zh-Hant-HK": "按協定清拆範圍施工，先保護保留物件同公共地方。"
+          },
+          "lesson_id": "pre-start-approvals",
+          "source_id": "hkedca-sequence",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Owner, management, contractor and a qualified building professional where needed.",
+            "zh-Hant-HK": "業主、管理處、承辦商；有需要請合資格建築專業人士確認。"
+          },
+          "evidence": {
+            "en": "Retained items, scope, protection, condition photographs and applicable approvals.",
+            "zh-Hant-HK": "保留項目、清拆範圍、保護安排、現況相及適用審批記錄。"
+          },
+          "overlap": {
+            "en": "Confirm selections and lead times while arranging protection and the start date.",
+            "zh-Hant-HK": "安排保護同開工日子時，可以同步落實選料同交貨期。"
+          },
+          "gate": {
+            "en": "Hold an unverified proposed alteration and confirm its approval route.",
+            "zh-Hant-HK": "未核實嘅改動要暫停，先確認適用審批程序。"
+          }
+        },
+        {
+          "id": "services",
+          "label": {
+            "en": "Plumbing and electrical",
+            "zh-Hant-HK": "水電"
+          },
+          "description": {
+            "en": "Coordinate the installed service routes before they are covered.",
+            "zh-Hant-HK": "封板或鋪面前先對清楚已裝喉線。"
+          },
+          "lesson_id": "before-concealment",
+          "source_id": "stage-inspections",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Responsible plumbing and electrical trades and the person overseeing inspection.",
+            "zh-Hant-HK": "負責水務及電力工種，以及監督查驗嘅人員。"
+          },
+          "evidence": {
+            "en": "Marked-up routes, tagged photos and separately recorded inspection or test evidence.",
+            "zh-Hant-HK": "有標記嘅走線圖、附位置相片及分開記錄嘅查驗或測試證明。"
+          },
+          "overlap": {
+            "en": "Confirm fixture and appliance information alongside service coordination.",
+            "zh-Hant-HK": "協調喉線時同步確認潔具同電器資料。"
+          },
+          "gate": {
+            "en": "Review agreed inspections and open items before releasing affected areas for covering.",
+            "zh-Hant-HK": "封閉相關位置前，先核對約定查驗同未解決事項。"
+          }
+        },
+        {
+          "id": "masonry",
+          "label": {
+            "en": "Masonry and waterproofing",
+            "zh-Hant-HK": "坭水/防水"
+          },
+          "description": {
+            "en": "Coordinate the wet-area build-up and the threshold where finishes meet.",
+            "zh-Hant-HK": "核對濕區構造層同完成面交接嘅門檻。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-floor-build-up",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Contractor, relevant trade and the person reviewing the waterproofing system.",
+            "zh-Hant-HK": "承辦商、相關工種同負責核對防水系統嘅人員。"
+          },
+          "evidence": {
+            "en": "Specified assembly, surveyed levels, inspection and any applicable test records.",
+            "zh-Hant-HK": "指定構造、實測標高、查驗同適用測試記錄。"
+          },
+          "overlap": {
+            "en": "Measure and order finishes while keeping sensitive surfaces protected.",
+            "zh-Hant-HK": "保護敏感施工面，同時可覆尺同安排飾面物料。"
+          },
+          "gate": {
+            "en": "Confirm the specified system’s checks before concealing the waterproofing.",
+            "zh-Hant-HK": "覆蓋防水層之前，核對指定系統要求嘅查驗。"
+          }
+        },
+        {
+          "id": "early-carpentry",
+          "label": {
+            "en": "Early carpentry",
+            "zh-Hant-HK": "木工（前期）"
+          },
+          "description": {
+            "en": "Coordinate framing, false ceilings and light positions before closing overhead spaces.",
+            "zh-Hant-HK": "收口封天花前，協調木工框架、假天花同燈位。"
+          },
+          "lesson_id": "ceiling-and-lighting",
+          "source_id": "ceiling-coordination",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Designer, carpentry trade and building services trades.",
+            "zh-Hant-HK": "設計師、木工同相關機電工種。"
+          },
+          "evidence": {
+            "en": "Coordinated ceiling layout, sections, access and clear-height checks.",
+            "zh-Hant-HK": "協調後嘅天花圖、剖面、檢修同淨高記錄。"
+          },
+          "overlap": {
+            "en": "Cabinet shop details can be coordinated in parallel where their inputs are ready.",
+            "zh-Hant-HK": "資料齊備嘅櫃體製作詳圖可同步協調。"
+          },
+          "gate": {
+            "en": "Keep required access and resolve clashes before closing the ceiling.",
+            "zh-Hant-HK": "封天花前解決碰撞，保留所需檢修空間。"
+          }
+        },
+        {
+          "id": "painting",
+          "label": {
+            "en": "Painting",
+            "zh-Hant-HK": "油漆"
+          },
+          "description": {
+            "en": "Check the surface, sample and protection at adjoining work.",
+            "zh-Hant-HK": "核對油漆基面、樣辦同交接位置嘅保護。"
+          },
+          "lesson_id": "before-concealment",
+          "source_id": "stage-inspections",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Contractor, painting trade and person reviewing finish quality.",
+            "zh-Hant-HK": "承辦商、油漆工種同負責核對飾面質量嘅人員。"
+          },
+          "evidence": {
+            "en": "Approved sample and record of surface issues and corrections.",
+            "zh-Hant-HK": "確認樣辦、基面問題同修正記錄。"
+          },
+          "overlap": {
+            "en": "Prepare later fixtures off site while protecting adjoining finishes.",
+            "zh-Hant-HK": "保護相鄰飾面之餘，可喺場外準備後續裝置。"
+          },
+          "gate": {
+            "en": "Confirm the surface and any specified conditions before coating.",
+            "zh-Hant-HK": "油漆前核對基面同指定施工條件。"
+          }
+        },
+        {
+          "id": "late-carpentry",
+          "label": {
+            "en": "Late carpentry",
+            "zh-Hant-HK": "木工（後期）"
+          },
+          "description": {
+            "en": "Check sites and dry substrates before fixing joinery and fitting hardware.",
+            "zh-Hant-HK": "固定櫃體同裝五金前，要核對現場及基面狀況。"
+          },
+          "lesson_id": "joinery-and-appliances",
+          "source_id": "joinery-checks",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Carpentry trade, contractor and designer, with suppliers for appliance interfaces.",
+            "zh-Hant-HK": "木工、承辦商、設計師；電器交接要配合供應商。"
+          },
+          "evidence": {
+            "en": "Site dimensions, cabinet details, clearances and maintenance access.",
+            "zh-Hant-HK": "現場尺寸、櫃體詳圖、淨空同檢修空間。"
+          },
+          "overlap": {
+            "en": "Sequence deliveries to limit damage to finished work.",
+            "zh-Hant-HK": "安排送貨次序，減少損壞已完成飾面。"
+          },
+          "gate": {
+            "en": "Confirm concealed services and relevant readiness checks before fixed joinery.",
+            "zh-Hant-HK": "固定櫃體前確認隱蔽喉線同相關準備事項。"
+          }
+        },
+        {
+          "id": "fixtures",
+          "label": {
+            "en": "Fixtures and miscellaneous work",
+            "zh-Hant-HK": "雜項"
+          },
+          "description": {
+            "en": "Fit the agreed fixtures and complete outstanding interfaces.",
+            "zh-Hant-HK": "裝上已確認嘅裝置，完成餘下交接位置。"
+          },
+          "lesson_id": "joinery-and-appliances",
+          "source_id": "appliance-coordination",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Contractor, responsible installers and suppliers.",
+            "zh-Hant-HK": "承辦商、負責安裝工種同供應商。"
+          },
+          "evidence": {
+            "en": "Model, supply responsibility, connections and applicable operation checks.",
+            "zh-Hant-HK": "型號、供應責任、接駁同適用操作檢查。"
+          },
+          "overlap": {
+            "en": "Collect care instructions and trade records alongside installation.",
+            "zh-Hant-HK": "安裝時同步收集保養資料同工種記錄。"
+          },
+          "gate": {
+            "en": "Verify that installed items can be used and serviced as agreed.",
+            "zh-Hant-HK": "核對已裝項目可按約定使用同檢修。"
+          }
+        },
+        {
+          "id": "handover",
+          "label": {
+            "en": "Handover",
+            "zh-Hant-HK": "交收"
+          },
+          "description": {
+            "en": "Walk through the rooms and reconcile open snags and documents.",
+            "zh-Hant-HK": "逐房行一轉，核對未執漏項目同交收文件。"
+          },
+          "lesson_id": "handover-and-defects",
+          "source_id": "hkrg-handover",
+          "evidence_limit": {
+            "en": "Use the actual project programme and review requirements for decisions on site.",
+            "zh-Hant-HK": "實際工序同查驗要求以項目安排為準。"
+          },
+          "roles": {
+            "en": "Owner, contractor and designer or inspection professional if appointed.",
+            "zh-Hant-HK": "業主、承辦商，以及獲委聘嘅設計師或驗收人員。"
+          },
+          "evidence": {
+            "en": "Room snag list, outstanding-document list and applicable closeout evidence.",
+            "zh-Hant-HK": "逐房執漏表、欠交文件表同適用交收證明。"
+          },
+          "overlap": {
+            "en": "Arrange follow-up and later rechecks under the agreement.",
+            "zh-Hant-HK": "按協議安排跟進同覆驗。"
+          },
+          "gate": {
+            "en": "Record the action owner and recheck before closing an outstanding item.",
+            "zh-Hant-HK": "結束待辦事項前，要記低跟進人同覆驗。"
+          }
+        }
+      ],
+      "source_ids": [
+        "hkedca-sequence",
+        "hkrg-handover"
+      ],
+      "stage_ids": [
+        "prepare-to-start",
+        "build-and-inspect",
+        "handover"
+      ],
+      "lanes": [
+        {
+          "id": "estate-permissions",
+          "label": {
+            "en": "Estate permissions",
+            "zh-Hant-HK": "屋苑審批"
+          },
+          "range": {
+            "en": "Before start and when scope changes",
+            "zh-Hant-HK": "開工前及工程範圍有變時"
+          },
+          "description": {
+            "en": "Confirm management conditions, common-area protection and any change affecting the approved scope.",
+            "zh-Hant-HK": "向管理處確認屋苑條件、公共地方保護及有影響嘅工程改動。"
+          }
+        },
+        {
+          "id": "procurement",
+          "label": {
+            "en": "Procurement",
+            "zh-Hant-HK": "採購"
+          },
+          "range": {
+            "en": "From design through fitting",
+            "zh-Hant-HK": "設計期間至安裝"
+          },
+          "description": {
+            "en": "Agree who supplies each item, confirm model details and plan delivery to suit the work.",
+            "zh-Hant-HK": "確認供應分工、型號資料同配合工序嘅送貨安排。"
+          }
+        },
+        {
+          "id": "inspections",
+          "label": {
+            "en": "Inspections",
+            "zh-Hant-HK": "查驗"
+          },
+          "range": {
+            "en": "Before covering and at handover",
+            "zh-Hant-HK": "覆蓋前及交收時"
+          },
+          "description": {
+            "en": "Book checks before closing affected work and keep the evidence and follow-up records.",
+            "zh-Hant-HK": "安排隱蔽工程覆蓋前查驗，保留證明同跟進記錄。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drawings",
+      "label": {
+        "en": "Drawing set",
+        "zh-Hant-HK": "圖則"
+      },
+      "intro": {
+        "en": "Read four teaching sheets from the same Rev.01 issue. Select a numbered point or the matching text link.",
+        "zh-Hant-HK": "四張教學圖同屬 Rev.01。揀圖上編號或對應文字連結。"
+      },
+      "selections": [
+        {
+          "id": "p1",
+          "label": {
+            "en": "Proposed plan",
+            "zh-Hant-HK": "設計平面圖"
+          },
+          "description": {
+            "en": "Locate the rooms, circulation and kitchen cabinet K-01.",
+            "zh-Hant-HK": "認清空間、通道同廚櫃 K-01 嘅位置。"
+          },
+          "lesson_id": "read-the-drawings",
+          "source_id": "mini-tender-set",
+          "evidence_limit": {
+            "en": "Original teaching sheet. Confirm issue, scope and measured dimensions before using a real drawing for pricing or construction.",
+            "zh-Hant-HK": "原創教學圖。真實報價或施工前要核對發圖、工程範圍同實測尺寸。"
+          },
+          "sheet_id": "P1",
+          "legend": [
+            {
+              "en": "Solid line: wall outline",
+              "zh-Hant-HK": "實線：牆身輪廓"
+            },
+            {
+              "en": "K-01: kitchen cabinet tag",
+              "zh-Hant-HK": "K-01：廚櫃編號"
+            },
+            {
+              "en": "D/W: owner-supplied dishwasher",
+              "zh-Hant-HK": "D/W：業主自購洗碗碟機"
+            }
+          ],
+          "hotspots": [
+            {
+              "id": "kitchen-tag",
+              "label": {
+                "en": "Cabinet K-01",
+                "zh-Hant-HK": "廚櫃 K-01"
+              },
+              "description": {
+                "en": "The plan marks the cabinet location. P7 shows its face.",
+                "zh-Hant-HK": "平面標示櫃體位置；P7 顯示正面。"
+              },
+              "lesson_id": "joinery-and-appliances",
+              "x": 34,
+              "y": 88,
+              "related_sheet_id": "p7",
+              "record_id": "quote-comparison"
+            },
+            {
+              "id": "corridor-turn",
+              "label": {
+                "en": "Entrance turn",
+                "zh-Hant-HK": "入口轉角"
+              },
+              "description": {
+                "en": "This is a delivery pinch point that needs a site measure.",
+                "zh-Hant-HK": "呢個係搬運樽頸位，要現場覆尺。"
+              },
+              "lesson_id": "furniture-delivery",
+              "x": 20,
+              "y": 64
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": {
+            "en": "Finishes plan",
+            "zh-Hant-HK": "地板及窗台物料圖"
+          },
+          "description": {
+            "en": "Trace where the dry and wet finishes change at the bathroom door.",
+            "zh-Hant-HK": "沿住浴室門口查乾濕飾面交接。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "mini-tender-set",
+          "evidence_limit": {
+            "en": "Original teaching sheet. Confirm issue, scope and measured dimensions before using a real drawing for pricing or construction.",
+            "zh-Hant-HK": "原創教學圖。真實報價或施工前要核對發圖、工程範圍同實測尺寸。"
+          },
+          "sheet_id": "P2",
+          "legend": [
+            {
+              "en": "Diagonal hatch: dry floor finish",
+              "zh-Hant-HK": "斜線填紋：乾區地面飾面"
+            },
+            {
+              "en": "Grid hatch: wet floor finish",
+              "zh-Hant-HK": "方格填紋：濕區地面飾面"
+            },
+            {
+              "en": "T-01: threshold",
+              "zh-Hant-HK": "T-01：門檻"
+            }
+          ],
+          "hotspots": [
+            {
+              "id": "threshold-tag",
+              "label": {
+                "en": "Threshold T-01",
+                "zh-Hant-HK": "門檻 T-01"
+              },
+              "description": {
+                "en": "The finishes meet at the doorway. Open the section to compare layer roles on each side.",
+                "zh-Hant-HK": "兩邊飾面喺門口交接。打開剖面對照各構造層作用。"
+              },
+              "lesson_id": "bathroom-threshold",
+              "x": 78,
+              "y": 68,
+              "related_view_id": "bathroom-section"
+            },
+            {
+              "id": "wet-finish",
+              "label": {
+                "en": "Wet-area finish",
+                "zh-Hant-HK": "濕區飾面"
+              },
+              "description": {
+                "en": "The hatch locates the finish. Check the material schedule and build-up for its detail.",
+                "zh-Hant-HK": "填紋用來定位飾面；詳細資料要對物料表同構造詳圖。"
+              },
+              "lesson_id": "bathroom-threshold",
+              "x": 83,
+              "y": 89
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "label": {
+            "en": "Ceiling and lighting plan",
+            "zh-Hant-HK": "天花燈具圖"
+          },
+          "description": {
+            "en": "Compare the kitchen light and service-access positions against clearances and the elevation.",
+            "zh-Hant-HK": "核對廚房燈位、檢修位同立面開門淨空。"
+          },
+          "lesson_id": "ceiling-and-lighting",
+          "source_id": "lighting-layout",
+          "evidence_limit": {
+            "en": "Original teaching sheet. Confirm issue, scope and measured dimensions before using a real drawing for pricing or construction.",
+            "zh-Hant-HK": "原創教學圖。真實報價或施工前要核對發圖、工程範圍同實測尺寸。"
+          },
+          "sheet_id": "P3",
+          "legend": [
+            {
+              "en": "Circle: light position",
+              "zh-Hant-HK": "圓圈：燈位"
+            },
+            {
+              "en": "Dashed box: access panel",
+              "zh-Hant-HK": "虛線框：檢修口"
+            },
+            {
+              "en": "+H: finished clear height to verify",
+              "zh-Hant-HK": "＋H：待核實完成淨高"
+            }
+          ],
+          "hotspots": [
+            {
+              "id": "kitchen-light",
+              "label": {
+                "en": "Recessed kitchen light",
+                "zh-Hant-HK": "廚房嵌入式燈"
+              },
+              "description": {
+                "en": "The light is near K-01. Compare its depth and the cabinet swing on P7 with a coordinated section.",
+                "zh-Hant-HK": "燈具近 K-01。用協調剖面核對燈具深度，再對 P7 櫃門開啟範圍。"
+              },
+              "lesson_id": "ceiling-and-lighting",
+              "x": 34,
+              "y": 78,
+              "related_sheet_id": "p7"
+            },
+            {
+              "id": "service-access",
+              "label": {
+                "en": "Service access",
+                "zh-Hant-HK": "檢修位置"
+              },
+              "description": {
+                "en": "Allow access to the intended equipment and check the built space above the false ceiling.",
+                "zh-Hant-HK": "為指定設備保留檢修空間，核對假天花上面嘅實際空間。"
+              },
+              "lesson_id": "ceiling-and-lighting",
+              "x": 54,
+              "y": 80
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "label": {
+            "en": "Kitchen elevation",
+            "zh-Hant-HK": "廚房立面圖"
+          },
+          "description": {
+            "en": "Read the cabinet face and look for the open door and appliance service zones.",
+            "zh-Hant-HK": "睇廚櫃正面，再核對開門同電器檢修位置。"
+          },
+          "lesson_id": "joinery-and-appliances",
+          "source_id": "joinery-checks",
+          "evidence_limit": {
+            "en": "Original teaching sheet. Confirm issue, scope and measured dimensions before using a real drawing for pricing or construction.",
+            "zh-Hant-HK": "原創教學圖。真實報價或施工前要核對發圖、工程範圍同實測尺寸。"
+          },
+          "sheet_id": "P7",
+          "legend": [
+            {
+              "en": "K-01: cabinet shown on P1",
+              "zh-Hant-HK": "K-01：P1 所示廚櫃"
+            },
+            {
+              "en": "D/W: owner-supplied dishwasher",
+              "zh-Hant-HK": "D/W：業主自購洗碗碟機"
+            },
+            {
+              "en": "Dashed arc: schematic door swing",
+              "zh-Hant-HK": "虛線弧：櫃門開啟示意"
+            }
+          ],
+          "hotspots": [
+            {
+              "id": "cabinet-face",
+              "label": {
+                "en": "Cabinet face K-01",
+                "zh-Hant-HK": "K-01 廚櫃正面"
+              },
+              "description": {
+                "en": "Use the tag to match the plan location. Check the door swing against the P3 light.",
+                "zh-Hant-HK": "用編號對返平面位置，再同 P3 燈位核對開門範圍。"
+              },
+              "lesson_id": "read-the-drawings",
+              "x": 39,
+              "y": 30,
+              "related_sheet_id": "p1"
+            },
+            {
+              "id": "dishwasher",
+              "label": {
+                "en": "Dishwasher bay",
+                "zh-Hant-HK": "洗碗碟機位置"
+              },
+              "description": {
+                "en": "Confirm the exact model and access to its connections before fixing the cabinet detail.",
+                "zh-Hant-HK": "落實櫃體詳圖前，核實實際型號同接駁檢修位。"
+              },
+              "lesson_id": "joinery-and-appliances",
+              "x": 62,
+              "y": 72,
+              "record_id": "quote-comparison"
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "mini-tender-set"
+      ]
+    },
+    {
+      "id": "bathroom-section",
+      "label": {
+        "en": "Bathroom threshold",
+        "zh-Hant-HK": "浴室門檻"
+      },
+      "intro": {
+        "en": "Select a layer to see its role at T-01, where the bathroom and corridor finishes meet.",
+        "zh-Hant-HK": "揀一層構造，了解佢喺浴室同走廊交接 T-01 嘅作用。"
+      },
+      "selections": [
+        {
+          "id": "finish",
+          "label": {
+            "en": "Finish",
+            "zh-Hant-HK": "飾面"
+          },
+          "description": {
+            "en": "The visible wet and dry surfaces have finished levels measured from one datum.",
+            "zh-Hant-HK": "看得見嘅乾濕區完成面，要由同一標高基準量度。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-wet-dry",
+          "evidence_limit": {
+            "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+            "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+          }
+        },
+        {
+          "id": "bedding",
+          "label": {
+            "en": "Tile bedding",
+            "zh-Hant-HK": "鋪磚黏結層"
+          },
+          "description": {
+            "en": "The tile system’s bedding contributes to the build-up below the finish.",
+            "zh-Hant-HK": "鋪磚系統嘅黏結層亦計入完成面以下嘅構造厚度。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-floor-build-up",
+          "evidence_limit": {
+            "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+            "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+          }
+        },
+        {
+          "id": "waterproofing",
+          "label": {
+            "en": "Waterproofing",
+            "zh-Hant-HK": "防水層"
+          },
+          "description": {
+            "en": "Trace protection through the wet-zone junction at T-01. Ask for the project detail and evidence before covering.",
+            "zh-Hant-HK": "沿 T-01 檢查濕區交接防水。覆蓋前要睇項目詳圖同查驗記錄。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-wet-dry",
+          "evidence_limit": {
+            "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+            "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+          }
+        },
+        {
+          "id": "screed",
+          "label": {
+            "en": "Screed",
+            "zh-Hant-HK": "批盪地台層"
+          },
+          "description": {
+            "en": "In this example the screed establishes the wet-side level and fall below the waterproofing system.",
+            "zh-Hant-HK": "呢個示例用批盪地台層喺防水系統以下形成濕區標高同斜水。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-floor-build-up",
+          "evidence_limit": {
+            "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+            "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+          }
+        },
+        {
+          "id": "substrate",
+          "label": {
+            "en": "Substrate",
+            "zh-Hant-HK": "基層"
+          },
+          "description": {
+            "en": "The measured existing base provides a common reference when comparing both finishes.",
+            "zh-Hant-HK": "實測現有基層可用作比較兩邊完成面嘅共同基準。"
+          },
+          "lesson_id": "bathroom-threshold",
+          "source_id": "hkedca-floor-build-up",
+          "evidence_limit": {
+            "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+            "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+          }
+        }
+      ],
+      "caption": {
+        "en": "The section is schematic. Confirm the actual layer order, dimensions, falls and tests with the specified system and measured site conditions.",
+        "zh-Hant-HK": "示意剖面。實際層次、尺寸、斜度同測試要按指定系統及現場度尺核實。"
+      },
+      "source_ids": [
+        "hkedca-wet-dry",
+        "hkedca-floor-build-up"
+      ]
+    }
+  ]
+}

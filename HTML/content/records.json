@@ -1,0 +1,322 @@
+{
+  "records": [
+    {
+      "id": "quote-comparison",
+      "kind": "comparison",
+      "lesson_id": "compare-quotes",
+      "label": {
+        "en": "Compare the quotes",
+        "zh-Hant-HK": "報價比較"
+      },
+      "description": {
+        "en": "Compare the same kitchen and owner-supplied dishwasher scope on Rev.01. Focus on responsibilities and exclusions before looking at totals.",
+        "zh-Hant-HK": "兩份報價都用 Rev.01 廚房同業主自購洗碗碟機範圍。比較總價之前，先查供應、安裝、接駁同不包項。"
+      },
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "fictional": true,
+      "scope": {
+        "en": "Kitchen cabinet K-01 and the owner-supplied dishwasher",
+        "zh-Hant-HK": "廚櫃 K-01 及業主自購洗碗碟機"
+      },
+      "quotes": [
+        {
+          "id": "quote-a",
+          "label": {
+            "en": "Quote A",
+            "zh-Hant-HK": "報價 A"
+          },
+          "scope_id": "kitchen-dishwasher",
+          "revision": "Rev.01"
+        },
+        {
+          "id": "quote-b",
+          "label": {
+            "en": "Quote B",
+            "zh-Hant-HK": "報價 B"
+          },
+          "scope_id": "kitchen-dishwasher",
+          "revision": "Rev.01"
+        }
+      ],
+      "lines": [
+        {
+          "id": "cabinet",
+          "label": {
+            "en": "Cabinet K-01",
+            "zh-Hant-HK": "廚櫃 K-01"
+          },
+          "pricing": {
+            "quote-a": {
+              "status": "included",
+              "description": {
+                "en": "Fitting of the cabinet against the agreed drawing issue.",
+                "zh-Hant-HK": "按協定發圖安裝廚櫃。"
+              }
+            },
+            "quote-b": {
+              "status": "included",
+              "description": {
+                "en": "Fitting of the cabinet against the agreed drawing issue.",
+                "zh-Hant-HK": "按協定發圖安裝廚櫃。"
+              }
+            }
+          },
+          "clarification": {
+            "en": "Check the cabinet details and final appliance model before fabrication.",
+            "zh-Hant-HK": "製作前核對櫃體詳圖同電器最終型號。"
+          }
+        },
+        {
+          "id": "dishwasher-supply",
+          "label": {
+            "en": "Dishwasher supply",
+            "zh-Hant-HK": "洗碗碟機供應"
+          },
+          "pricing": {
+            "quote-a": {
+              "status": "owner",
+              "description": {
+                "en": "The owner buys the dishwasher.",
+                "zh-Hant-HK": "由業主買洗碗碟機。"
+              }
+            },
+            "quote-b": {
+              "status": "owner",
+              "description": {
+                "en": "The owner buys the dishwasher.",
+                "zh-Hant-HK": "由業主買洗碗碟機。"
+              }
+            }
+          },
+          "clarification": {
+            "en": "Agree who arranges delivery and when the model information is due.",
+            "zh-Hant-HK": "確認邊個安排送貨，同埋幾時要交型號資料。"
+          }
+        },
+        {
+          "id": "appliance-fitting",
+          "label": {
+            "en": "Dishwasher fitting",
+            "zh-Hant-HK": "洗碗碟機擺位安裝"
+          },
+          "pricing": {
+            "quote-a": {
+              "status": "included",
+              "description": {
+                "en": "Fit the owner-supplied appliance into the bay.",
+                "zh-Hant-HK": "將業主自購電器安裝入預留位。"
+              }
+            },
+            "quote-b": {
+              "status": "included",
+              "description": {
+                "en": "Fit the owner-supplied appliance into the bay.",
+                "zh-Hant-HK": "將業主自購電器安裝入預留位。"
+              }
+            }
+          },
+          "clarification": {
+            "en": "Confirm fitting and service access separately from connections.",
+            "zh-Hant-HK": "將擺位安裝同檢修空間分開核對，另行確認接駁。"
+          }
+        },
+        {
+          "id": "connections",
+          "label": {
+            "en": "Dishwasher connections",
+            "zh-Hant-HK": "洗碗碟機接駁"
+          },
+          "pricing": {
+            "quote-a": {
+              "status": "excluded",
+              "description": {
+                "en": "The fitting quote leaves out connections.",
+                "zh-Hant-HK": "擺位安裝報價唔包接駁。"
+              }
+            },
+            "quote-b": {
+              "status": "allowance",
+              "description": {
+                "en": "The quote includes a provisional amount with no defined connection scope.",
+                "zh-Hant-HK": "有接駁暫列金額，但未寫明包咩。"
+              }
+            }
+          },
+          "clarification": {
+            "en": "Confirm the connection scope with both bidders. Ask who supplies the parts, who checks the installed arrangement and which charges could change.",
+            "zh-Hant-HK": "向兩邊攞接駁範圍。問清楚邊個供應配件、邊個核對已裝設備，以及邊啲收費可能變動。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "handover-checklist",
+      "kind": "checklist",
+      "lesson_id": "handover-and-defects",
+      "label": {
+        "en": "Room handover checklist",
+        "zh-Hant-HK": "逐房交收清單"
+      },
+      "description": {
+        "en": "Walk through the teaching flat. Tick each observation or document check as reviewed, then compare it with the worked snag.",
+        "zh-Hant-HK": "跟住虛構單位逐房睇。每檢視一項可見情況或文件就打勾，再同執漏示例對照。"
+      },
+      "source_ids": [
+        "hkrg-handover",
+        "closeout-agreements",
+        "snag-template"
+      ],
+      "fictional": true,
+      "rooms": [
+        {
+          "id": "entry-corridor",
+          "checks": [
+            {
+              "id": "retained-door",
+              "label": {
+                "en": "Compare the visible condition of the retained entrance door with the pre-start record.",
+                "zh-Hant-HK": "將保留大門嘅可見狀況同開工前記錄對照。"
+              }
+            },
+            {
+              "id": "corridor-clear",
+              "label": {
+                "en": "Check that the agreed passage is clear of stored materials.",
+                "zh-Hant-HK": "核對約定通道有冇雜物阻路。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "living-dining",
+          "checks": [
+            {
+              "id": "sill",
+              "label": {
+                "en": "Look at the retained window sill and record visible damage for follow-up.",
+                "zh-Hant-HK": "睇保留窗台石，同埋記低可見損壞以便跟進。"
+              }
+            },
+            {
+              "id": "finish-sample",
+              "label": {
+                "en": "Compare visible finishes with the agreed sample under the intended light.",
+                "zh-Hant-HK": "喺預定燈光下，將可見飾面同確認樣辦比較。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bedroom-study",
+          "checks": [
+            {
+              "id": "room-door",
+              "label": {
+                "en": "Observe whether the room door opens clear of the intended furniture position.",
+                "zh-Hant-HK": "留意房門開啟時會唔會撞到預定傢俬位置。"
+              }
+            },
+            {
+              "id": "scope",
+              "label": {
+                "en": "Check visible installed items against the agreed room scope.",
+                "zh-Hant-HK": "按約定房間工程範圍核對可見已裝項目。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kitchen",
+          "checks": [
+            {
+              "id": "cabinet-swing",
+              "label": {
+                "en": "Open the K-01 cabinet door normally and note any rubbing.",
+                "zh-Hant-HK": "正常開 K-01 櫃門，睇有冇擦到面板。"
+              }
+            },
+            {
+              "id": "service-info",
+              "label": {
+                "en": "Ask for the agreed operation and maintenance information for fitted items.",
+                "zh-Hant-HK": "跟進已裝項目嘅約定操作同保養資料。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bathroom",
+          "checks": [
+            {
+              "id": "threshold",
+              "label": {
+                "en": "Look at the visible transition at T-01 and note any issue for review.",
+                "zh-Hant-HK": "睇 T-01 可見交接情況，有問題就記低再核對。"
+              }
+            },
+            {
+              "id": "wet-records",
+              "label": {
+                "en": "Ask for the applicable concealed-work inspection and test records.",
+                "zh-Hant-HK": "跟進適用嘅隱蔽工程查驗同測試記錄。"
+              }
+            }
+          ]
+        }
+      ],
+      "snag_id": "sample-snag",
+      "limit": {
+        "en": "Use visual observations for follow-up. Ask the responsible trades for applicable technical records and certification.",
+        "zh-Hant-HK": "目視情況用作跟進；適用技術記錄同證明要向負責工種收取。"
+      }
+    },
+    {
+      "id": "sample-snag",
+      "kind": "snag",
+      "lesson_id": "handover-and-defects",
+      "label": {
+        "en": "Sample snag S-01",
+        "zh-Hant-HK": "執漏示例 S-01"
+      },
+      "description": {
+        "en": "A worked entry for the cabinet door at handover.",
+        "zh-Hant-HK": "交收時廚櫃門問題嘅記錄示例。"
+      },
+      "source_ids": [
+        "snag-template",
+        "hkrg-handover",
+        "closeout-agreements"
+      ],
+      "fictional": true,
+      "fields": {
+        "location": {
+          "en": "Kitchen, cabinet K-01, door beside the end panel.",
+          "zh-Hant-HK": "廚房 K-01 廚櫃，靠側板嘅櫃門。"
+        },
+        "observation": {
+          "en": "Cabinet door rubs the adjacent panel.",
+          "zh-Hant-HK": "櫃門擦到旁邊面板。"
+        },
+        "action_owner": {
+          "en": "Contractor to review adjustment and agree the recheck date.",
+          "zh-Hant-HK": "由承辦商檢查調校安排，再約覆驗日期。"
+        },
+        "evidence": {
+          "en": "Record the contact point with a dated location photo and brief description.",
+          "zh-Hant-HK": "用有日期同位置嘅相片記錄接觸點，再寫簡短說明。"
+        },
+        "recheck": {
+          "en": "Open and close the door after adjustment, then record whether it clears the panel.",
+          "zh-Hant-HK": "調校後開關櫃門，記低有冇再擦到面板。"
+        },
+        "status": {
+          "en": "Open. Confirm closure after the agreed recheck.",
+          "zh-Hant-HK": "未結案。按約覆驗後先確認完成。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "terms": [
+    {
+      "id": "retention-list",
+      "source_ids": [
+        "hkrg-quotation"
+      ],
+      "content": {
+        "en": {
+          "label": "Retention list",
+          "definition": "A list of existing items to keep, with who protects, stores or reinstates each item.",
+          "aliases": [
+            "items to retain"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "保留清單",
+          "definition": "列明要保留嘅現有物件，以及由邊個負責保護、存放或裝返原位。",
+          "aliases": [
+            "保留項目"
+          ]
+        }
+      }
+    },
+    {
+      "id": "measured-survey",
+      "source_ids": [
+        "drawing-survey"
+      ],
+      "content": {
+        "en": {
+          "label": "Measured survey",
+          "definition": "A dated record of dimensions and features measured on site, with any gaps still to verify.",
+          "aliases": [
+            "existing conditions",
+            "site measure"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "現場度尺",
+          "definition": "有日期嘅現場量度記錄，列明尺寸、現況同待核實項目。",
+          "aliases": [
+            "度尺",
+            "覆尺"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ffe",
+      "source_ids": [
+        "domain-glossary"
+      ],
+      "content": {
+        "en": {
+          "label": "Furniture, fixtures and equipment (FF&E)",
+          "definition": "A project grouping for items such as furniture and equipment. Check the schedule to see who supplies and installs each item.",
+          "aliases": [
+            "FF&E",
+            "furniture fixtures equipment"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "傢俬、裝置及設備（FF&E）",
+          "definition": "工程上用來編排傢俬、裝置同設備嘅分類；逐項睇清楚由邊個供應同安裝。",
+          "aliases": [
+            "傢俬設備",
+            "家具設備"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authorized-person",
+      "source_ids": [
+        "bd-domestic-alterations",
+        "trade-credentials"
+      ],
+      "content": {
+        "en": {
+          "label": "Authorized Person (AP)",
+          "definition": "A building professional role for applicable building works. An alteration may also need structural advice from a Registered Structural Engineer (RSE).",
+          "aliases": [
+            "AP",
+            "building professional"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "認可人士（AP）",
+          "definition": "適用屋宇工程涉及嘅建築專業角色。改動亦可能需要註冊結構工程師（RSE）提供結構意見。",
+          "aliases": [
+            "認可人士",
+            "專業核實"
+          ]
+        }
+      }
+    },
+    {
+      "id": "false-ceiling",
+      "source_ids": [
+        "ceiling-coordination"
+      ],
+      "content": {
+        "en": {
+          "label": "False ceiling",
+          "definition": "A ceiling below the structure that can create space for lights and services. Its void and access points need coordination.",
+          "aliases": [
+            "suspended ceiling",
+            "ceiling void"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "假天花",
+          "definition": "喺樓板下面另造嘅天花，可容納燈具同機電設備。內部空間同檢修口都要協調。",
+          "aliases": [
+            "吊天花",
+            "假天花空間"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reflected-ceiling-plan",
+      "source_ids": [
+        "domain-glossary",
+        "mini-tender-set"
+      ],
+      "content": {
+        "en": {
+          "label": "Reflected ceiling plan (RCP)",
+          "definition": "A drawing that maps the ceiling zones, fittings and other coordinated features as seen from below.",
+          "aliases": [
+            "RCP",
+            "ceiling plan",
+            "lighting plan"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "天花平面圖（RCP）",
+          "definition": "由下向上觀看嘅圖則，用來標示天花分區、燈具同其他要協調嘅位置。",
+          "aliases": [
+            "天花圖",
+            "天花燈具圖"
+          ]
+        }
+      }
+    },
+    {
+      "id": "clear-height",
+      "source_ids": [
+        "mini-tender-set",
+        "ceiling-coordination"
+      ],
+      "content": {
+        "en": {
+          "label": "Finished clear height",
+          "definition": "The available height from finished floor level to the ceiling or lower obstruction at a stated point.",
+          "aliases": [
+            "ceiling clear height",
+            "+H"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "完成淨高",
+          "definition": "指定位置由地台完成面至天花底或較低障礙物嘅實際高度。",
+          "aliases": [
+            "樓底",
+            "淨高"
+          ]
+        }
+      }
+    },
+    {
+      "id": "screed",
+      "source_ids": [
+        "hkedca-floor-build-up"
+      ],
+      "content": {
+        "en": {
+          "label": "Screed",
+          "definition": "A floor layer used to establish a level or fall as part of the specified assembly.",
+          "aliases": [
+            "floor levelling",
+            "cement-sand screed"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "批盪地台層",
+          "definition": "按系統要求用來找平或造斜水嘅地台層。",
+          "aliases": [
+            "盪地台",
+            "英坭沙",
+            "找平層"
+          ]
+        }
+      }
+    },
+    {
+      "id": "owner-supply",
+      "source_ids": [
+        "hkrg-quotation",
+        "mini-tender-set"
+      ],
+      "content": {
+        "en": {
+          "label": "Owner-supplied item",
+          "definition": "An item the owner supplies. Delivery, installation and connection responsibilities still need agreement.",
+          "aliases": [
+            "owner supply",
+            "client supply"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "業主自購項目",
+          "definition": "由業主供應嘅項目，送貨、安裝同接駁責任都要另外講清楚。",
+          "aliases": [
+            "自購",
+            "客方供應"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bill-of-quantities",
+      "source_ids": [
+        "domain-glossary"
+      ],
+      "content": {
+        "en": {
+          "label": "Bill of quantities (BOQ)",
+          "definition": "A pricing document that lists measured work items and their quantities.",
+          "aliases": [
+            "BOQ",
+            "quantity schedule"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "工程量清單（BOQ）",
+          "definition": "按可量度工程項目及數量編製嘅計價文件。",
+          "aliases": [
+            "工程量表",
+            "清單報價"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold-point",
+      "source_ids": [
+        "stage-inspections",
+        "hkedca-sequence"
+      ],
+      "content": {
+        "en": {
+          "label": "Inspection hold point",
+          "definition": "A planned point where the responsible team checks evidence before releasing the next operation.",
+          "aliases": [
+            "hold point",
+            "before concealment",
+            "pre-cover inspection"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "查驗關口",
+          "definition": "進入下一道工序前，由相關負責人先核對施工或測試記錄嘅預定關口。",
+          "aliases": [
+            "封板前查驗",
+            "隱蔽工程檢查"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wr1",
+      "source_ids": [
+        "emsd-electrical-records",
+        "trade-credentials"
+      ],
+      "content": {
+        "en": {
+          "label": "Work Completion Certificate (WR1)",
+          "definition": "An electrical completion certificate for applicable fixed installation work. Ask the responsible registered trade about the applicable records.",
+          "aliases": [
+            "WR1",
+            "WR 1",
+            "electrical certificate"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "完工證明書（WR1）",
+          "definition": "適用固定電力裝置工程嘅完工證明。就所需記錄向負責嘅註冊電業人員查詢。",
+          "aliases": [
+            "電力完工證明",
+            "電工證明"
+          ]
+        }
+      }
+    },
+    {
+      "id": "snag",
+      "source_ids": [
+        "snag-template"
+      ],
+      "content": {
+        "en": {
+          "label": "Snag",
+          "definition": "An issue logged for follow-up around handover. Record its location, evidence, action owner and recheck.",
+          "aliases": [
+            "punch list",
+            "snag list"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "執漏項目",
+          "definition": "交收時記錄而需要跟進嘅問題。列明位置、證明、跟進人同覆驗安排。",
+          "aliases": [
+            "執漏",
+            "執漏清單"
+          ]
+        }
+      }
+    },
+    {
+      "id": "as-built",
+      "source_ids": [
+        "domain-glossary"
+      ],
+      "content": {
+        "en": {
+          "label": "As-built drawing",
+          "definition": "A record drawing of what was actually installed, including documented changes.",
+          "aliases": [
+            "record drawing",
+            "as built"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "竣工圖",
+          "definition": "記錄實際安裝情況及已記錄變更嘅圖則。",
+          "aliases": [
+            "實況圖",
+            "竣工記錄"
+          ]
+        }
+      }
+    },
+    {
+      "id": "om-manual",
+      "source_ids": [
+        "domain-glossary"
+      ],
+      "content": {
+        "en": {
+          "label": "Operation and maintenance information (O&M)",
+          "definition": "Information for operating, cleaning and maintaining installed items and systems.",
+          "aliases": [
+            "O&M",
+            "maintenance manual"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "操作及保養資料（O&M）",
+          "definition": "用來操作、清潔同保養已安裝設備及系統嘅資料。",
+          "aliases": [
+            "保養指引",
+            "操作及保養手冊"
+          ]
+        }
+      }
+    },
+    {
+      "id": "defects-liability-period",
+      "source_ids": [
+        "closeout-agreements"
+      ],
+      "content": {
+        "en": {
+          "label": "Defects liability period (DLP)",
+          "definition": "A contract-defined period for reporting and dealing with covered defects after completion. Check the agreed terms for timing and scope.",
+          "aliases": [
+            "DLP",
+            "defects period"
+          ]
+        },
+        "zh-Hant-HK": {
+          "label": "缺陷責任期（DLP）",
+          "definition": "由合約訂明嘅完工後缺陷跟進期。期限同涵蓋項目要睇雙方約定。",
+          "aliases": [
+            "缺陷跟進期",
+            "保養期"
+          ]
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "brief-method",
+      "title": {
+        "en": "Design research, briefing and communication",
+        "zh-Hant-HK": "設計研究、需求與溝通"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Brief and concept development",
+        "zh-Hant-HK": "Brief and concept development（設計需求與概念）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/hkrida-design-research-communication.md",
+        "sha256": "e24794bcb003d50620abe40d2405b1feffdc75098451c5d593d752991a04f4e0"
+      }
+    },
+    {
+      "id": "drawing-survey",
+      "title": {
+        "en": "Drawing review and measured quantities",
+        "zh-Hant-HK": "圖則審閱與工程量"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Survey, drawing purpose and issue control",
+        "zh-Hant-HK": "Survey, drawing purpose and issue control（度尺、圖則用途與發圖管理）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/drawing-review-and-quantity-takeoff.md",
+        "sha256": "ff2d4892f554445016645d2f278862cf43b63b8e8fb3788f62a2f09f98e68f9c"
+      }
+    },
+    {
+      "id": "residential-furniture-fit",
+      "title": {
+        "en": "Residential furniture fit and compact-flat planning",
+        "zh-Hant-HK": "住宅傢俬尺寸與小單位規劃"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Sofas and recliners; Compact-flat planning",
+        "zh-Hant-HK": "Sofas and recliners；Compact-flat planning（梳化、躺椅與小單位規劃）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-anthropometrics-ergonomics/references/residential-ffe-fit-and-selection.md",
+        "sha256": "6fea3a0a0e1d49ff0c48528a0fa42acbb94bcb2ad7128afc9e99aa5c0be8f0af"
+      }
+    },
+    {
+      "id": "compliance-stops",
+      "title": {
+        "en": "Interior design safety and compliance checks",
+        "zh-Hant-HK": "室內設計安全與合規檢核"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Domain pack; Hard stops",
+        "zh-Hant-HK": "Domain pack；Hard stops（室內設計及須暫停的情況）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/compliance.md",
+        "sha256": "101ed083a42d06b11522659ee198e97622ab557722b24921f238bb6ce69399a5"
+      }
+    },
+    {
+      "id": "bd-domestic-alterations",
+      "title": {
+        "en": "Alteration and Addition Works in Domestic Premises",
+        "zh-Hant-HK": "住宅單位改動及加建工程"
+      },
+      "issuer": {
+        "en": "Buildings Department",
+        "zh-Hant-HK": "屋宇署"
+      },
+      "type": "official-guidance",
+      "edition": "Departmental FAQ",
+      "locator": {
+        "en": "FAQ on household renovations, approved plans and management consent",
+        "zh-Hant-HK": "常見問題：一般家居裝修、核准圖則與管理同意"
+      },
+      "verified_date": "2026-11-30",
+      "url": "https://www.bd.gov.hk/en/resources/faq/index_alteration_and_addition_works_in_domestic_premises.html",
+      "applicability": {
+        "en": "Hong Kong domestic premises. The applicable process depends on the work, the building and the records.",
+        "zh-Hant-HK": "適用於香港住宅。所需程序視乎工程性質、樓宇同相關記錄。"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-statutory-compliance/interior-statutory-compliance.md",
+        "sha256": "9e2bbd9187b3bed4def066ce13c18cc808a92c62067c0599d0ff1b5f24ec4ca6"
+      }
+    },
+    {
+      "id": "trade-credentials",
+      "title": {
+        "en": "Trade credentials and service evidence",
+        "zh-Hant-HK": "工種資格與工程證明"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Appointment evidence; Electrical scope, renewal and records",
+        "zh-Hant-HK": "Appointment evidence；Electrical scope, renewal and records（委聘證明與電力工程記錄）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/trade-credentials-and-service-evidence.md",
+        "sha256": "7f4d24a9704b690e3e7a743e2d285482bbfa7ae72b3a22eb304d8824bd0e886a"
+      }
+    },
+    {
+      "id": "mini-tender-set",
+      "title": {
+        "en": "Hong Kong residential mini tender set",
+        "zh-Hant-HK": "香港住宅小型招標圖紙案例"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Sheet index; Golden conventions; Gap register",
+        "zh-Hant-HK": "Sheet index；Golden conventions；Gap register（圖紙索引、圖則慣例與缺項清單）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/cases/hk-residential-mini-tender-set.md",
+        "sha256": "0282595f68159264fc6fe9be7e89286b30e100e90c6a361ff82e3b000fbeaa57"
+      }
+    },
+    {
+      "id": "ceiling-coordination",
+      "title": {
+        "en": "Ceiling and building services coordination",
+        "zh-Hant-HK": "天花與機電設備協調"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Clash Priority Hierarchy; Decision Rules; Mini-set P3 coordination cues",
+        "zh-Hant-HK": "Clash Priority Hierarchy；Decision Rules；Mini-set P3 coordination cues（碰撞優先次序、決策與 P3 協調）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-mep-clash-detection/interior-mep-clash-detection.md",
+        "sha256": "272716982f6b1d770b46475a6a19b2e76d35757d79c79480adf2ede20974e93a"
+      }
+    },
+    {
+      "id": "lighting-layout",
+      "title": {
+        "en": "Lighting quality and fixture coordination",
+        "zh-Hant-HK": "照明質素與燈具協調"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Core Outputs; HK residential P3 legend; Decision Rules",
+        "zh-Hant-HK": "Core Outputs；HK residential P3 legend；Decision Rules（照明重點、P3 圖例與決策）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-lighting-science/interior-lighting-science.md",
+        "sha256": "a35d348f20cda63d616069189ea896f9731fcd187355fd2b0c228871990eba6c"
+      }
+    },
+    {
+      "id": "hkedca-floor-build-up",
+      "title": {
+        "en": "Renovation Industry Guide — Masonry, screed and waterproofing",
+        "zh-Hant-HK": "《裝修業界攻略》— 坭水、盪地台與防水"
+      },
+      "issuer": {
+        "en": "Hong Kong Engineering & Decoration Contractors Association",
+        "zh-Hant-HK": "香港工程裝飾商會"
+      },
+      "type": "industry-guidance",
+      "edition": "Repository edition of 裝修業界攻略",
+      "locator": {
+        "en": "Masonry and waterproofing chapters, approximate PDF pp. 75–97; skill extract on build-ups",
+        "zh-Hant-HK": "坭水及防水章節，PDF 約第 75–97 頁；技能庫構造層摘要"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-thickness-build-up/references/hkedca-masonry-screed-waterproof.md",
+        "sha256": "377f3ba1e54256990dad993084200554c1c56c7f2b2e4ff3f35d2487bb240267"
+      }
+    },
+    {
+      "id": "hkedca-wet-dry",
+      "title": {
+        "en": "Renovation Industry Guide — Wet and dry floor transitions",
+        "zh-Hant-HK": "《裝修業界攻略》— 濕區與乾區地台交接"
+      },
+      "issuer": {
+        "en": "Hong Kong Engineering & Decoration Contractors Association",
+        "zh-Hant-HK": "香港工程裝飾商會"
+      },
+      "type": "industry-guidance",
+      "edition": "Repository edition of 裝修業界攻略",
+      "locator": {
+        "en": "Skill extract: Wet zone continuity; Level and threshold",
+        "zh-Hant-HK": "技能庫摘要：濕區防水連續性；完成面與門檻"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-interface-detailing/references/hkedca-waterproof-transitions.md",
+        "sha256": "2357d3e83ef5d7db310b4621b8234c5668c62abbd9ef186bc9c50ba15712b657"
+      }
+    },
+    {
+      "id": "appliance-coordination",
+      "title": {
+        "en": "Kitchen appliance coordination",
+        "zh-Hant-HK": "廚房電器協調"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "field-commentary",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Freeze the appliance before rough-in; Resolve the whole system",
+        "zh-Hant-HK": "Freeze the appliance before rough-in；Resolve the whole system（先落實型號及整體協調）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-mep-clash-detection/references/kitchen-appliance-coordination.md",
+        "sha256": "dfe2d5f140c63d171afabf0240f8140c91123cb8d69c06d1a3b865fc3741c7c6"
+      }
+    },
+    {
+      "id": "joinery-checks",
+      "title": {
+        "en": "Built-in furniture and cabinet checks",
+        "zh-Hant-HK": "訂造傢俬與櫃體檢核"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Millwork QA Essentials; Decision Rules",
+        "zh-Hant-HK": "Millwork QA Essentials；Decision Rules（傢俬品質檢核與決策）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-millwork-technical/interior-millwork-technical.md",
+        "sha256": "c25cc963cda44b5bece0accb8e7fb84c5b9f157b8ad13e80b0e6f361b3391e35"
+      }
+    },
+    {
+      "id": "hkrg-quotation",
+      "title": {
+        "en": "Hong Kong Renovation Guidelines — Standard quotation",
+        "zh-Hant-HK": "《香港裝修指引》— 標準報價單"
+      },
+      "issuer": {
+        "en": "Hong Kong Arbitration Society, Hong Kong Building Inspection Association and Codeco",
+        "zh-Hant-HK": "香港仲裁公會、香港樓宇檢驗學會及好師傅"
+      },
+      "type": "industry-guidance",
+      "edition": "2.0",
+      "locator": {
+        "en": "Part 3; Tender QA completeness checks; owner supply and retention list",
+        "zh-Hant-HK": "第三部分；報價完整性、業主自購與保留清單"
+      },
+      "url": "https://www.hkarbsoc.org.hk/hk/renovation_hk.htm",
+      "verified_date": "2026-11-30",
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-tendering-qa/references/hkrg-standard-quotation-contract.md",
+        "sha256": "6b639aedf7a2d96a0c197c33426ac7b7f277e2766f0f1940766127dd0b88ad15"
+      }
+    },
+    {
+      "id": "hkedca-sequence",
+      "title": {
+        "en": "Renovation Industry Guide — Typical residential trade sequence",
+        "zh-Hant-HK": "《裝修業界攻略》— 常見住宅裝修工序"
+      },
+      "issuer": {
+        "en": "Hong Kong Engineering & Decoration Contractors Association",
+        "zh-Hant-HK": "香港工程裝飾商會"
+      },
+      "type": "industry-guidance",
+      "edition": "Repository edition of 裝修業界攻略",
+      "locator": {
+        "en": "HK residential trade sequence; Critical gates",
+        "zh-Hant-HK": "HK residential trade sequence；Critical gates（香港住宅工序摘要及查驗關口）"
+      },
+      "internal": {
+        "path": "Reference/HKEDCA-INDEX.md",
+        "sha256": "5aa986db602bdf584fc01dd7a9be4bdea206f5fb0610c04d621c29aa4d054923"
+      }
+    },
+    {
+      "id": "stage-inspections",
+      "title": {
+        "en": "Residential stage inspections",
+        "zh-Hant-HK": "住宅工程分階段查驗"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "field-commentary",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Demolition release; Services before concealment",
+        "zh-Hant-HK": "Demolition release；Services before concealment（清拆交接及封板前機電查驗）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-site-supervision/references/residential-stage-inspections.md",
+        "sha256": "d6d98c8ee60ecfff82e8d50bef383a8215af707cf8b085686d1038626db5ebfe"
+      }
+    },
+    {
+      "id": "emsd-electrical-records",
+      "title": {
+        "en": "Notes for Registered Electrical Contractors",
+        "zh-Hant-HK": "給註冊電業承辦商的須知"
+      },
+      "issuer": {
+        "en": "Electrical and Mechanical Services Department",
+        "zh-Hant-HK": "機電工程署"
+      },
+      "type": "official-guidance",
+      "edition": "Departmental guidance page",
+      "locator": {
+        "en": "Section 5.2 and Annex 1: test records and completion certification",
+        "zh-Hant-HK": "第 5.2 節及附件 1：測試記錄與完工證明"
+      },
+      "verified_date": "2026-11-30",
+      "url": "https://www.emsd.gov.hk/en/electricity_safety/publications/guidance_notes_guidelines/notes_for_registered_electrical_contractors/index.html",
+      "applicability": {
+        "en": "Fixed electrical installation work in Hong Kong. The responsible trade determines the applicable edition, testing and certification for the actual scope.",
+        "zh-Hant-HK": "適用於香港固定電力裝置工程。由負責工種按實際範圍確認適用版本、測試同證明。"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/trade-credentials-and-service-evidence.md",
+        "sha256": "7f4d24a9704b690e3e7a743e2d285482bbfa7ae72b3a22eb304d8824bd0e886a"
+      }
+    },
+    {
+      "id": "hkrg-handover",
+      "title": {
+        "en": "Hong Kong Renovation Guidelines — Self-inspection at handover",
+        "zh-Hant-HK": "《香港裝修指引》— 自助驗收"
+      },
+      "issuer": {
+        "en": "Hong Kong Arbitration Society, Hong Kong Building Inspection Association and Codeco",
+        "zh-Hant-HK": "香港仲裁公會、香港樓宇檢驗學會及好師傅"
+      },
+      "type": "industry-guidance",
+      "edition": "2.0",
+      "locator": {
+        "en": "Part 2; §§2.7–2.8 on furniture and kitchen cabinets",
+        "zh-Hant-HK": "第二部分；第 2.7–2.8 節傢俬與廚櫃"
+      },
+      "url": "https://www.hkarbsoc.org.hk/hk/renovation_hk.htm",
+      "verified_date": "2026-11-30",
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-handover-dlp/references/hkrg-self-inspection-handover.md",
+        "sha256": "88a55443d2280f4ce1082f1b70dd24d3710187cd70d92e4b7e2c7ec5f841950b"
+      }
+    },
+    {
+      "id": "closeout-agreements",
+      "title": {
+        "en": "Residential closeout agreements",
+        "zh-Hant-HK": "住宅工程交收及缺陷跟進約定"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "field-commentary",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Completion, defects and payment are separate records",
+        "zh-Hant-HK": "Completion, defects and payment are separate records（完工、缺陷與付款分開記錄）"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-handover-dlp/references/residential-closeout-agreements.md",
+        "sha256": "4d0703df07a6b1a962c36e8d50fd427f7504018bf3f08cd173a0ff7900c64740"
+      }
+    },
+    {
+      "id": "snag-template",
+      "title": {
+        "en": "Snag and defect log template",
+        "zh-Hant-HK": "執漏及缺陷跟進表範本"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Snag register; closure evidence",
+        "zh-Hant-HK": "執漏記錄欄及結案證明"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/templates/snag-defect-log.md",
+        "sha256": "5853f8a8ecf9c9e459b9a156ea4f90cd911b9b098dc2594617e5cbab26b20620"
+      }
+    },
+    {
+      "id": "domain-glossary",
+      "title": {
+        "en": "Interior Designer HK domain glossary",
+        "zh-Hant-HK": "Interior Designer HK 術語表"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "English acronyms and Hong Kong renovation vocabulary",
+        "zh-Hant-HK": "英文縮寫與香港裝修用語"
+      },
+      "internal": {
+        "path": "interior-designer-hk/references/domain_terms.json",
+        "sha256": "51b33de605b2f1de72159c806165af480ebf472edbcc30f83536601c0dcfd62d"
+      }
+    },
+    {
+      "id": "beam-plus-interiors",
+      "title": {
+        "en": "BEAM Plus Interiors scheme overview",
+        "zh-Hant-HK": "綠建環評室內建築概覽"
+      },
+      "issuer": {
+        "en": "Hong Kong Green Building Council",
+        "zh-Hant-HK": "香港綠色建築議會"
+      },
+      "type": "industry-guidance",
+      "edition": "Scheme overview",
+      "locator": {
+        "en": "Scheme overview and version 2.0 resources",
+        "zh-Hant-HK": "計劃概覽及 2.0 版資料"
+      },
+      "verified_date": "2026-11-30",
+      "url": "https://www.hkgbc.org.hk/eng/beam-plus/beam-plus-interiors/index.jsp",
+      "applicability": {
+        "en": "Voluntary assessment reading. Check the current tool and project category for a real assessment.",
+        "zh-Hant-HK": "供了解自願評估計劃。實際評估要查核當時適用工具及項目類別。"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-sustainability-wellness/interior-sustainability-wellness.md",
+        "sha256": "461f8238febb423c27897913b27d3f94f929f50373501250861f32469610b8d0"
+      }
+    }
+  ]
+}
