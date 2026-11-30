@@ -129,8 +129,21 @@ function setupTopicFilters(form) {
     })),
   }))
   const status = document.querySelector('[data-topic-status]')
+  const toggle = form.querySelector('.topic-filter-toggle')
+  const count = toggle.querySelector('[data-filter-count]')
+  const clear = form.querySelector('[data-clear-filters]')
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'))
+  })
   form.hidden = false
   syncForm(form, (_, filters) => {
+    const active = Object.values(filters).filter(Boolean).length
+    if (!active && document.activeElement === clear) {
+      const nextControl = toggle.offsetWidth ? toggle : form.querySelector('select')
+      nextControl.focus()
+    }
+    clear.hidden = !active
+    count.textContent = active ? ` (${active})` : ''
     let matches = false
     for (const { group, rows } of groups) {
       for (const { row, facets, lessons } of rows) {

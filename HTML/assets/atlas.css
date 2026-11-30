@@ -105,6 +105,8 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
 .topic-row:target, .reference-item:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .topic-heading { display: flex; align-items: start; flex-wrap: wrap; gap: .55rem; justify-content: space-between; }
 .topic-row p, .reference-item p { margin-top: .4rem; }
+.topic-lesson-question, .topic-filter-toggle { display: none; }
+.topic-filter-fields { display: contents; }
 .coverage { display: inline-flex; border-radius: .25rem; padding: .12rem .43rem; font-size: .79rem; color: var(--ink); background: #eeeaf2; }
 .status-lesson-available { background: var(--sage); }
 .status-reviewed-reading { background: var(--lilac); }
@@ -150,7 +152,7 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
 .filter { min-width: 0; }
 .filters label { display: block; color: var(--ink); font-size: .88rem; font-weight: 650; margin-bottom: .28rem; }
 .filters select { display: block; width: 100%; min-height: 2.65rem; padding: .23rem .52rem; background: var(--surface); border: 1px solid #9c91a5; border-radius: .36rem; font-size: .94rem; }
-.clear-filters, .dialog-heading button { min-height: 2.65rem; padding: .28rem .65rem; border: 1px solid #9c91a5; border-radius: .36rem; color: var(--accent); background: var(--surface); font-size: .92rem; font-weight: 650; }
+.topic-filter-toggle, .clear-filters, .dialog-heading button { min-height: 2.65rem; padding: .28rem .65rem; border: 1px solid #9c91a5; border-radius: .36rem; color: var(--accent); background: var(--surface); font-size: .92rem; font-weight: 650; }
 .clear-filters:hover, .dialog-heading button:hover { background: var(--lilac); }
 .filter-status { color: var(--muted); margin-bottom: 1rem; }
 .filter-status:empty { display: none; }
@@ -291,6 +293,17 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
   .route-arrow { top: .56rem; right: .43rem; }
   .home-library { align-items: start; flex-direction: column; }
   .topic-rows, .reference-grid { grid-template-columns: minmax(0, 1fr); }
+  .topic-filters .filters { display: flex; flex-wrap: wrap; align-items: center; }
+  .topic-filter-toggle { display: inline-block; min-height: 44px; }
+  .topic-filter-toggle::after { content: ''; display: inline-block; width: .45em; height: .45em; margin: 0 .2em .2em .6em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+  .topic-filter-toggle[aria-expanded="true"]::after { transform: rotate(225deg); margin-bottom: 0; }
+  .topic-filter-fields { flex-basis: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.2rem), 1fr)); gap: .7rem; }
+  .topic-filter-toggle[aria-expanded="false"] + .topic-filter-fields, .topic-lesson-title { display: none; }
+  .topic-lesson-question { display: inline; }
+  .topic-row { display: flex; flex-direction: column; align-items: flex-start; }
+  .topic-row .topic-heading { align-self: stretch; }
+  .topic-row .lesson-links { order: -1; width: 100%; margin: 0 0 .65rem; }
+  .topic-row .lesson-links a { display: flex; align-items: center; min-height: 44px; font-weight: 650; }
   .search-results { grid-template-columns: minmax(0, 1fr); }
   .stage-card { grid-template-columns: 2.1rem 1fr; gap: .35rem .7rem; }
   .stage-card h2 { font-size: 1.3rem; }

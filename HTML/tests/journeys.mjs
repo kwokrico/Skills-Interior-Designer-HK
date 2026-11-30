@@ -558,6 +558,58 @@ const tests = {
     await page.getByRole('button', { name: 'Remove bookmark', exact: true }).waitFor()
   },
 
+  async test_mobile_questions_and_topic_filters(page, base) {
+    for (const zh of [false, true]) {
+      await page.setViewportSize({ width: 375, height: 812 })
+      const url = new URL(zh ? 'zh/topics/index.html' : 'topics/index.html', base)
+      await page.goto(url.href)
+      const toggle = page.getByRole('button', { name: zh ? /^篩選/ : /^Filters/ })
+      const clear = page.getByRole('button', { name: zh ? '清除篩選' : 'Clear filters', exact: true })
+      const room = page.getByLabel(zh ? '空間' : 'Room', { exact: true })
+      const firstRow = page.locator('#interior-anthropometrics-ergonomics')
+      const question = firstRow.getByRole('link', {
+        name: zh ? '畫新間隔圖之前，要先確認啲乜？' : 'What should we confirm before drawing the new layout?',
+      })
+      await toggle.waitFor()
+      assert.equal(await toggle.getAttribute('aria-expanded'), 'false')
+      assert.equal(await room.isVisible(), false)
+      assert.equal(await clear.isVisible(), false)
+      const box = await question.boundingBox()
+      const heading = await firstRow.getByRole('heading').boundingBox()
+      assert.ok(box && box.y >= 0 && box.y + box.height <= Math.min(heading.y, 812))
+      await question.tap()
+      await page.waitForURL(/\/lessons\/brief-and-survey\/index\.html$/)
+      await page.goBack()
+      await toggle.tap()
+      assert.equal(await clear.isVisible(), false)
+      await room.selectOption('kitchen')
+      await clear.waitFor()
+      assert.equal(await question.isVisible(), false)
+      await toggle.tap()
+      assert.equal(await room.isVisible(), false)
+      assert.match(await toggle.innerText(), /\(1\)/)
+      await clear.tap()
+      await question.waitFor()
+      assert.equal(await clear.isVisible(), false)
+      assert.equal(new URL(page.url()).searchParams.has('room'), false)
+      await page.goBack()
+      await clear.waitFor()
+      assert.equal(await question.isVisible(), false)
+      await page.locator('[data-language-switch]').tap()
+      await page.waitForURL(u => u.pathname.includes('/zh/') !== zh && u.searchParams.get('room') === 'kitchen')
+      const otherToggle = page.getByRole('button', { name: zh ? /^Filters/ : /^篩選/ })
+      await otherToggle.waitFor()
+      assert.equal(await otherToggle.getAttribute('aria-expanded'), 'false')
+      await otherToggle.tap()
+      assert.equal(await page.locator('#filter-room').inputValue(), 'kitchen')
+      await page.setViewportSize({ width: 1280, height: 900 })
+      assert.equal(await otherToggle.isVisible(), false)
+      assert.equal(await page.locator('#filter-room').isVisible(), true)
+      await page.getByRole('button', { name: zh ? 'Clear filters' : '清除篩選', exact: true }).click()
+      await firstRow.getByRole('link', { name: zh ? 'Brief and measured survey' : '確認需求與現場度尺', exact: true }).waitFor()
+    }
+  },
+
   async test_mobile_lesson_resume_en(page, base) {
     await mobileLessonResume(page, base, false)
   },

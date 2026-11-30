@@ -149,8 +149,15 @@ def filters(page: Page, *, include_stage: bool) -> str:
         option_html = "".join(f'<option value="{escape(value)}">{escape(text)}</option>' for value, text in options)
         markup.append(f'''<div class="filter"><label for="filter-{key}">{label}</label>
           <select id="filter-{key}" name="{key}"><option value="">{page.choose('All', '全部')}</option>{option_html}</select></div>''')
+    fields = "".join(markup)
     clear = page.choose("Clear filters", "清除篩選")
-    return f'<div class="filters">{"".join(markup)}<button type="button" class="clear-filters" data-clear-filters>{clear}</button></div>'
+    if page.route == "topics":
+        toggle = page.choose("Filters", "篩選")
+        return f'''<div class="filters">
+          <button type="button" class="topic-filter-toggle" aria-expanded="false" aria-controls="topic-filter-fields">{toggle}<span data-filter-count></span></button>
+          <div class="topic-filter-fields" id="topic-filter-fields">{fields}</div>
+          <button type="button" class="clear-filters" data-clear-filters hidden>{clear}</button></div>'''
+    return f'<div class="filters">{fields}<button type="button" class="clear-filters" data-clear-filters>{clear}</button></div>'
 
 
 def layout(page: Page, title: str, content: str) -> str:
@@ -244,9 +251,13 @@ def topics(page: Page) -> str:
             lessons = page.lessons_for_topic(identifier)
             topic_context = topic_facets(topic)
             lesson_contexts = [lesson_facets(page, lesson) | {"topic": topic_context["topic"]} for lesson in lessons]
-            links = items((anchor(page.href("lesson", lesson["id"]), lesson["content"][page.locale]["title"],
-                                  attributes=f' data-topic-lesson="{escape(json.dumps(context))}"')
-                           for lesson, context in zip(lessons, lesson_contexts)), classes="lesson-links")
+            lesson_links = []
+            for lesson, context in zip(lessons, lesson_contexts):
+                copy = lesson["content"][page.locale]
+                href = escape(page.href("lesson", lesson["id"]))
+                lesson_links.append(f'''<a href="{href}" data-topic-lesson="{escape(json.dumps(context))}">
+                  <span class="topic-lesson-title">{escape(copy['title'])}</span><span class="topic-lesson-question">{escape(copy['question'])}</span></a>''')
+            links = items(lesson_links, classes="lesson-links")
             facets = [*lesson_contexts, topic_context]
             practice = anchor(practice_href(page, "topic", identifier), page.choose("Practise this topic", "練習呢個主題"), classes="topic-practice") if lessons else ""
             rows.append(f'''<article class="topic-row" id="{identifier}" data-topic-facets="{escape(json.dumps(facets))}">
