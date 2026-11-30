@@ -2,7 +2,7 @@ import { PROGRESS_KEY, openProgress, withProgressLock, createSession, recordResu
 
 const ZH = 'zh-Hant-HK'
 const labels = {
-  practice: ['Practise', '練習'], flat: ['The compact flat', '小單位案例'], startFlat: ['Start flat case', '開始案例練習'],
+  practice: ['Practise', '練習'], menu: ['Menu', '選單'], flat: ['The compact flat', '小單位案例'], startFlat: ['Start flat case', '開始案例練習'],
   topic: ['Topic', '主題'], stage: ['Renovation stage', '裝修階段'], topicStart: ['Practise topic', '練習主題'], stageStart: ['Practise stage', '練習呢個階段'],
   chooseTopic: ['Choose a topic', '揀一個主題'], chooseStage: ['Choose a stage', '揀一個階段'],
   chooseSet: ['Choose a practice set', '揀一組練習'], noSet: ['There are no questions in this set.', '呢組暫時冇題目。'],
@@ -30,6 +30,7 @@ const labels = {
   chooseAnswer: ['Choose an answer', '揀一個答案'], checkAnswer: ['Check answer', '核對答案'], skip: ['Skip question', '跳過問題'],
   next: ['Next question', '下一題'], correct: ['Correct', '答啱'], wrong: ['Incorrect', '答錯'],
   whyCorrect: ['Why this answer fits', '點解呢個答案合適'], whyOther: ['Why the other choice falls short', '點解另一選項唔合適'],
+  yourAnswer: ['Your answer', '你揀嘅答案'], betterAnswer: ['Better answer', '較合適嘅答案'],
   sources: ['Sources', '來源'], halt: ['Stop and refer', '暫停及轉介'], evidence: ['Ask for the missing evidence', '先補查驗證明'],
   openPlan: ['Open teaching plan P1', '打開 P1 教學平面圖'], textDescription: ['Text description', '文字描述'],
   planCaption: ['Fictional proposed plan, Rev.01', '虛構設計平面圖 Rev.01'],
@@ -340,10 +341,18 @@ function feedbackPanel(app, question, feedback, next, pending) {
     const { choices } = question.content[app.locale]
     const chosen = question.choices.find(choice => choice.id === feedback.choice)
     const correct = question.correct_choice_id
-    const alternative = chosen?.id && chosen.id !== correct ? chosen.id : question.choices.find(item => item.id !== correct).id
-    section.append(element('h3', app.t(feedback.outcome === 'correct' ? 'correct' : 'wrong')),
-      element('h4', app.t('whyCorrect')), element('p', choices[correct].label), element('p', choices[correct].feedback),
-      element('h4', app.t('whyOther')), element('p', choices[alternative].label), element('p', choices[alternative].feedback))
+    function explain(label, id) {
+      section.append(element('h4', app.t(label)), element('p', choices[id].label), element('p', choices[id].feedback))
+    }
+    if (feedback.outcome === 'correct') {
+      section.append(element('h3', app.t('correct')))
+      explain('whyCorrect', correct)
+      explain('whyOther', question.choices.find(item => item.id !== correct).id)
+    } else {
+      section.append(element('h3', app.t('wrong')))
+      if (chosen && chosen.id !== correct) explain('yourAnswer', chosen.id)
+      explain('betterAnswer', correct)
+    }
     if (chosen?.outcome) {
       const note = element('div', '', `case-result outcome-${chosen.outcome}`)
       note.append(element('h4', app.t(chosen.outcome === 'halt' ? 'halt' : 'evidence')), element('p', choices[chosen.id].next_step))
@@ -409,6 +418,25 @@ function setupPractice(app) {
   let changing = false
   const switcher = document.querySelector('[data-language-switch]')
   if (switcher) switcher.dataset.studyLanguage = ''
+  const header = document.querySelector('.site-header')
+  const nav = header.querySelector('.primary-nav')
+  const search = header.querySelector('form')
+  nav.id = 'practice-navigation'
+  search.id = 'practice-site-search'
+  const menu = button(app.t('menu'), () => setMenu(menu.getAttribute('aria-expanded') !== 'true'), 'study-button practice-menu')
+  menu.setAttribute('aria-controls', `${nav.id} ${search.id}`)
+  header.querySelector('.brand').after(menu)
+  function setMenu(open) {
+    menu.setAttribute('aria-expanded', String(open))
+    header.classList.toggle('menu-open', open)
+  }
+  setMenu(false)
+  header.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.offsetWidth && header.classList.contains('menu-open')) {
+      setMenu(false)
+      menu.focus()
+    }
+  })
 
   function clearCard() {
     feedback = null
@@ -497,6 +525,11 @@ function setupPractice(app) {
     const state = app.progress.read()
     const session = state.sessions[sessionId]
     shownPending = nextPendingQuestion(session)
+    const currentQuestion = feedback?.id ?? shownPending
+    document.body.classList.toggle('practice-active', Boolean(currentQuestion))
+    if (!currentQuestion) setMenu(false)
+    menu.textContent = app.t('menu')
+    menu.lang = app.locale
     app.root.lang = app.locale
     let section
     const nodes = [status(app)]
@@ -506,7 +539,10 @@ function setupPractice(app) {
       section = showSummary(app, session)
     } else {
       const toolbar = element('div', '', 'study-session-header')
-      toolbar.append(element('span', scopeName(app, session.scope)), link(app.t('browseSets'), app.url('practise')))
+      const name = scopeName(app, session.scope)
+      const title = element('h1', name, 'practice-mobile-title')
+      title.append(element('span', questionPosition(app, session, currentQuestion)))
+      toolbar.append(title, element('span', name), link(app.t('browseSets'), app.url('practise')))
       nodes.push(toolbar)
       section = activeCard(session)
     }

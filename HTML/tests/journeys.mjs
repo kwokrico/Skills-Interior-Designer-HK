@@ -58,6 +58,8 @@ async function mobileLessonResume(page, base, zh) {
   await recall.locator('[data-study-feedback]').waitFor()
   const original = sessionId()
   assert.ok(original)
+  const menu = page.getByRole('button', { name: zh ? '選單' : 'Menu', exact: true })
+  await menu.tap()
   await homeNav.tap()
   const resume = action(resumeLabel)
   await resume.waitFor()
@@ -69,6 +71,7 @@ async function mobileLessonResume(page, base, zh) {
   await scenario.waitFor()
   assert.equal(sessionId(), original)
 
+  await menu.tap()
   await homeNav.tap()
   await page.getByRole('link', { name: zh ? /繼續閱讀.*點比較裝修報價/ : /Resume reading.*Comparing quotes/ }).tap()
   await action(continueLabel).tap()
@@ -593,6 +596,59 @@ const tests = {
     await page.goto(oldLanguageLink)
     await page.locator('[data-question-id="same-scope-recall"]').waitFor()
     assert.deepEqual(await results(), { [question]: 'correct' })
+  },
+
+  async test_mobile_practice_header_and_wrong_answer_feedback(page, base) {
+    await page.goto(new URL('practise/index.html?scope=lesson&key=compare-quotes&start=quote-scope-choice', base).href)
+    const switcher = page.locator('[data-language-switch]')
+    const card = page.locator('[data-question-id="quote-scope-choice"]')
+    await card.waitFor()
+    const choice = card.locator('[value="assume-b-fixed"]')
+    await choice.tap()
+
+    async function checkHeader(zh) {
+      const title = page.getByRole('heading', { level: 1, name: zh ? /點比較裝修報價/ : /Comparing quotes/ })
+      await title.waitFor()
+      assert.match(await title.innerText(), zh ? /第 1 ／ 2 題/ : /Question 1 of 2/)
+      const menu = page.getByRole('button', { name: zh ? '選單' : 'Menu', exact: true })
+      assert.equal(await menu.getAttribute('aria-expanded'), 'false')
+      assert.equal(await page.getByRole('search').count(), 0)
+      const header = await page.locator('.site-header').boundingBox()
+      assert.ok(header.height <= 100)
+      const button = await switcher.boundingBox()
+      assert.ok(button.y >= 0 && button.y + button.height <= 812 && button.x + button.width <= 375)
+      await menu.tap()
+      await page.getByRole('search').waitFor()
+      await page.getByRole('navigation').getByRole('link', { name: zh ? '首頁' : 'Home', exact: true }).waitFor()
+      await page.keyboard.press('Escape')
+      assert.equal(await menu.getAttribute('aria-expanded'), 'false')
+    }
+
+    await checkHeader(false)
+    await switcher.tap()
+    await checkHeader(true)
+    assert.ok(await choice.isChecked())
+    await card.getByRole('button', { name: '核對答案' }).tap()
+    const feedback = card.locator('[data-study-feedback="missed"]')
+    for (const zh of [true, false]) {
+      if (!zh) await switcher.tap()
+      await feedback.getByRole('heading', { name: zh ? '答錯' : 'Incorrect', exact: true }).waitFor()
+      const headings = feedback.locator('h4')
+      assert.deepEqual((await headings.allTextContents()).slice(0, 2),
+        zh ? ['你揀嘅答案', '較合適嘅答案'] : ['Your answer', 'Better answer'])
+      const explanations = await feedback.locator(':scope > p').allTextContents()
+      assert.match(explanations[0], zh ? /包晒嘅實價/ : /fixed, all-inclusive price/)
+      assert.match(explanations[1], zh ? /最終收費/ : /final charge/)
+      assert.match(explanations[2], zh ? /以書面列清/ : /written connection scope/)
+      assert.match(explanations[3], zh ? /共同基礎/ : /common basis/)
+      await feedback.getByRole('button', { name: zh ? '下一題' : 'Next question' }).scrollIntoViewIfNeeded()
+      const box = await switcher.boundingBox()
+      assert.ok(box.y >= 0 && box.y + box.height <= 812)
+    }
+    await page.setViewportSize({ width: 1280, height: 900 })
+    await page.getByRole('heading', { level: 1, name: 'Practise', exact: true }).waitFor()
+    await page.getByRole('navigation').waitFor()
+    await page.getByRole('search').waitFor()
   },
 }
 

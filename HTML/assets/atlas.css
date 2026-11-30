@@ -213,6 +213,7 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
 .topic-practice { display: inline-block; margin-top: .65rem; font-weight: 650; }
 .study-session-header { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; margin-bottom: .7rem; max-width: 54rem; color: var(--muted); }
 .study-session-header span { font-weight: 700; }
+.practice-mobile-title, .practice-menu { display: none; }
 .study-picker, .practice-card { max-width: 54rem; padding: clamp(.9rem, 3vw, 1.5rem); border: 1px solid var(--line); border-radius: .55rem; background: var(--surface); }
 .study-picker .study-actions, .study-notice { margin-top: .75rem; }
 .study-set-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: 1rem; }
@@ -269,6 +270,17 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
   .masthead .search-form { grid-row: 2; grid-column: 1 / -1; }
   .primary-nav ul { gap: 0 .8rem; }
   .primary-nav a { display: flex; align-items: center; min-height: 2.5rem; padding-block: .32rem .29rem; }
+  .practice-active .masthead { grid-template-columns: minmax(0, 1fr) auto auto; gap: .45rem; }
+  .practice-active .practice-menu, .practice-active .language-switch { display: inline-flex; align-items: center; min-height: 44px; }
+  .practice-active .site-header:not(.menu-open) { position: sticky; top: 0; z-index: 1; }
+  .practice-active .site-header:not(.menu-open) :is(.search-form, .primary-nav),
+  .practice-active .page-heading, .practice-active .study-session-header > span,
+  .practice-active .study-card-meta > span:last-child { display: none; }
+  .practice-active .main-content { padding-top: 1rem; }
+  .practice-active .study-session-header { align-items: start; flex-wrap: wrap; }
+  .practice-active .practice-mobile-title { display: block; font-size: 1.35rem; letter-spacing: normal; }
+  .practice-mobile-title span { display: block; margin-top: .2rem; font: 600 .9rem/1.4 'Segoe UI', system-ui, sans-serif; color: var(--muted); }
+  .practice-active main :focus { scroll-margin-top: 6rem; }
   .main-content { padding-block: 1.7rem 3rem; }
   h1 { font-size: 2.6rem; }
   .home-intro h1 { max-width: 16ch; }
