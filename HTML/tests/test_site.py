@@ -271,7 +271,12 @@ class ReleaseBuildTests(unittest.TestCase):
             topic = next(row for row in data["topics"] if row["id"] == "interior-sustainability-wellness")
             topic["id"] = "interior-replacement-topic"
 
+        def update_lesson_topic(data):
+            lesson = next(row for row in data["lessons"] if row["id"] == "retain-or-replace")
+            lesson["topic_id"] = "interior-replacement-topic"
+
         self.mutate("index.json", replace_topic)
+        self.mutate("study.json", update_lesson_topic)
         with self.assertRaisesRegex(ValueError, "Pilot subskills.*missing.*interior-sustainability-wellness"):
             self.build()
         self.assertEqual(self.snapshot(), self.previous)

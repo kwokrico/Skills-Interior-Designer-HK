@@ -22,7 +22,7 @@ PILOT_LESSONS = {
     "brief-and-survey", "furniture-delivery", "pre-start-approvals", "read-the-drawings",
     "ceiling-and-lighting", "bathroom-threshold", "joinery-and-appliances", "compare-quotes",
     "before-concealment", "handover-and-defects", "speech-privacy", "wayfinding-at-a-turn",
-    "compare-cabinet-alternatives",
+    "compare-cabinet-alternatives", "retain-or-replace",
 }
 PILOT_VIEWS = {"flat-plan", "trade-timeline", "drawings", "bathroom-section"}
 PILOT_RECORDS = {"quote-comparison": "comparison", "handover-checklist": "checklist", "sample-snag": "snag"}

@@ -232,10 +232,12 @@ const tests = {
     await page.goto(new URL('topics/index.html', base).href)
     await page.locator('#filter-project_type').selectOption('residential')
     await page.locator('#filter-coverage').selectOption('reviewed-reading')
-    await page.locator('#interior-sustainability-wellness').waitFor({ state: 'visible' })
+    await page.getByText('No topics match these filters.', { exact: true }).waitFor()
+    await page.locator('#filter-coverage').selectOption('lesson-available')
+    await page.locator('#filter-topic').selectOption('interior-sustainability-wellness')
     await page.locator('#interior-acoustic-engineering').waitFor({ state: 'hidden' })
     assert.equal(await page.locator('.topic-row:visible').count(), 1)
-    await page.locator('#interior-sustainability-wellness').getByRole('link').click()
+    await page.locator('#interior-sustainability-wellness [data-source-id="beam-plus-interiors"]').click()
     const dialog = page.getByRole('dialog', { name: 'BEAM Plus Interiors scheme overview', exact: true })
     await dialog.getByRole('link', { name: 'Open published source' }).waitFor()
     await page.keyboard.press('Escape')
@@ -826,6 +828,7 @@ const tests = {
       ['interior-acoustic-engineering', 'speech-privacy', 'trace-path'],
       ['interior-brand-environmental-graphics', 'wayfinding-at-a-turn', 'mock-up-arrow'],
       ['interior-value-engineering', 'compare-cabinet-alternatives', 'match-scope'],
+      ['interior-sustainability-wellness', 'retain-or-replace', 'record-outcome'],
     ]
     for (const zh of [false, true]) {
       const home = new URL(zh ? 'zh/' : './', base)

@@ -1,6 +1,6 @@
 # Hong Kong Interior Design Revision Atlas
 
-A static, bilingual revision site for readers learning how a Hong Kong flat renovation works. Start **By topic** to answer a specific question or **By renovation stage** to follow the job. **Explore** shows the fictional flat, its four drawing sheets, a trade timeline and a bathroom threshold. **Practise** and **My revision** cover the 22 recall and scenario items across 13 lessons. **Reference** contains the glossary, source notes and worked records.
+A static, bilingual revision site for readers learning how a Hong Kong flat renovation works. Start **By topic** to answer a specific question or **By renovation stage** to follow the job. **Explore** shows the fictional flat, its four drawing sheets, a trade timeline and a bathroom threshold. **Practise** and **My revision** cover the 24 recall and scenario items across 14 lessons. **Reference** contains the glossary, source notes and worked records.
 
 The pilot draws on the [Interior Designer HK skill](../interior-designer-hk/SKILL.md) and its subskills. The compact flat, quotes and handover records are fictional teaching examples. The [editorial review](content/EDITORIAL-REVIEW.md) records source applicability and the reviews needed before publication.
 

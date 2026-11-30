@@ -787,6 +787,57 @@
           "caveat": "供應商確認價錢同範圍前，慳到幾多仍屬估算。要核對實際電器說明同櫃體詳圖，先確認裝得落。"
         }
       }
+    },
+    {
+      "id": "retain-or-replace",
+      "topic_id": "interior-sustainability-wellness",
+      "stage_ids": [
+        "brief-and-measure",
+        "handover"
+      ],
+      "room_ids": [
+        "living-dining"
+      ],
+      "project_types": [
+        "residential"
+      ],
+      "source_ids": [
+        "beam-plus-interiors"
+      ],
+      "example_refs": [
+        "survey-and-retention"
+      ],
+      "citations": {
+        "answer": [
+          "beam-plus-interiors"
+        ],
+        "detail": [
+          "beam-plus-interiors"
+        ],
+        "caveat": [
+          "beam-plus-interiors"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Keeping the window sill: a BEAM Plus decision",
+          "question": "If we keep the living-room window sill, what can we tell the owner about waste?",
+          "answer": "Start with what the decision changes. If the existing sill can stay, the job avoids removing it and buying a replacement. BEAM Plus Interiors v2.0 – Residential covers materials and waste as part of the fit-out assessment.",
+          "example": "The compact flat’s retention list includes the window sill. At survey, photograph its condition and mark it on the plan. At handover, check whether it stayed in place and record any repairs or replacement material.",
+          "ask": "Who will check the sill before work, and who will record what was actually kept at handover?",
+          "detail": "Use the residential guidance for this flat. List the removal and new work each option would involve. If the sill needs repair, include the repair materials in the comparison. The record gives the owner a basis for explaining the decision.",
+          "caveat": "A retention record supports a claim about this item. A BEAM Plus rating applies to the assessed project. Check the applicable manual before claiming a credit."
+        },
+        "zh-Hant-HK": {
+          "title": "保留窗台石同綠建環評有咩關係？",
+          "question": "保留客廳窗台石，可以點同業主交代減廢效果？",
+          "answer": "先睇保留窗台石會改變邊幾項工程。如果原有窗台石可以繼續用，就可以免拆，亦唔使買新石更換。綠建環評室內建築 2.0 住宅版會評估裝修涉及嘅用料同廢物。",
+          "example": "小單位嘅保留清單列咗客廳窗台石。度尺時影低石面狀況，喺平面圖標出位置。交收時核對窗台石係咪原位保留，記低有冇修補同用咗咩新料。",
+          "ask": "開工前邊個檢查窗台石？交收時由邊個記低實際保留咗啲乜？",
+          "detail": "呢個單位要睇住宅版指引。比較保留同更換兩個方案，分別列出要拆嘅嘢同要做嘅新工程。如果要補石，就將修補用料都計埋。業主可以跟住記錄睇返當初點解咁揀。",
+          "caveat": "保留記錄可以說明呢件物料點處理。綠建環評評級要按成個項目嘅評估結果確認；要申報分數，就要核對適用手冊。"
+        }
+      }
     }
   ],
   "questions": [
@@ -1611,6 +1662,80 @@
             "match-scope": {
               "label": "要求連同等功能門鉸報價，並交圖標出開門空間。",
               "feedback": "對齊五金範圍，再核實開門位，業主先睇得出改門板實際慳到幾多。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "retention-record-recall",
+      "lesson_id": "retain-or-replace",
+      "kind": "recall",
+      "source_ids": [
+        "beam-plus-interiors"
+      ],
+      "content": {
+        "en": {
+          "prompt": "What two records let you check whether the window sill was reused?",
+          "reveal": "Compare the survey photo and retention list with the handover record of what stayed and what needed repair or replacement."
+        },
+        "zh-Hant-HK": {
+          "prompt": "要核實窗台石有冇重用，可以對照邊兩個階段嘅記錄？",
+          "reveal": "將度尺時嘅相同保留清單，對返交收記錄，睇下實際保留咗乜、有冇修補或者換料。"
+        }
+      }
+    },
+    {
+      "id": "retention-rating-choice",
+      "lesson_id": "retain-or-replace",
+      "kind": "scenario",
+      "source_ids": [
+        "beam-plus-interiors"
+      ],
+      "choices": [
+        {
+          "id": "claim-rating"
+        },
+        {
+          "id": "record-outcome"
+        },
+        {
+          "id": "use-office-guide"
+        }
+      ],
+      "correct_choice_id": "record-outcome",
+      "content": {
+        "en": {
+          "prompt": "At handover the original sill is still in place. The owner asks whether the flat has earned a BEAM Plus rating. What can you say now?",
+          "choices": {
+            "claim-rating": {
+              "label": "Confirm a rating because the sill was reused.",
+              "feedback": "One retained item tells you about one materials decision. A project rating follows assessment of the fit-out."
+            },
+            "record-outcome": {
+              "label": "Confirm the sill was kept and check the flat’s assessment status separately.",
+              "feedback": "The handover record supports the reuse claim. The project’s assessment result is the evidence for a rating."
+            },
+            "use-office-guide": {
+              "label": "Use the office fit-out assessment to estimate the flat’s rating.",
+              "feedback": "HKGBC lists separate residential and non-residential tools. Use the residential guidance for this flat."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "交收時見到原有窗台石仲喺度。業主問單位係咪已經攞到綠建環評評級，你而家可以點答？",
+          "choices": {
+            "claim-rating": {
+              "label": "窗台石重用咗，可以確認單位已經有評級。",
+              "feedback": "保留一件物料只可以說明今次用料決定。要確認評級，就要睇整個裝修項目嘅評估結果。"
+            },
+            "record-outcome": {
+              "label": "確認窗台石已保留，再另外核實單位嘅評估進度同結果。",
+              "feedback": "交收記錄可以證明窗台石有重用。項目有冇評級，就要睇正式評估結果。"
+            },
+            "use-office-guide": {
+              "label": "參考辦公室裝修評估，估算單位嘅評級。",
+              "feedback": "香港綠色建築議會分開列出住宅同非住宅工具。呢個單位要睇住宅版指引。"
             }
           }
         }

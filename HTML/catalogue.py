@@ -29,8 +29,8 @@ APPLICABILITY_TYPES = {
 LESSON_FIELDS = ("title", "question", "answer", "example", "ask", "detail", "caveat")
 LESSON_CITATION_FIELDS = ("answer", "detail", "caveat")
 STAGE_FIELDS = ("decision", "roles", "records", "omissions", "next_step")
-PILOT_COUNTS = {"lessons": 13, "questions": 22, "topics": 16, "groups": 6, "stages": 7, "rooms": 5}
-PILOT_QUESTION_COUNTS = {"recall": 11, "scenario": 11}
+PILOT_COUNTS = {"lessons": 14, "questions": 24, "topics": 16, "groups": 6, "stages": 7, "rooms": 5}
+PILOT_QUESTION_COUNTS = {"recall": 12, "scenario": 12}
 
 
 class CatalogueError(ValueError):
