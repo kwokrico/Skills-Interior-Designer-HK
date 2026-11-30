@@ -39,6 +39,67 @@ async function waitForPath(page, expected) {
   await page.waitForURL(url => url.pathname === expected)
 }
 
+async function mobileLessonResume(page, base, zh) {
+  const home = new URL(zh ? 'zh/index.html' : 'index.html', base)
+  const lesson = new URL('lessons/compare-quotes/index.html', home)
+  const startLabel = zh ? '練習呢個課題' : 'Practise this lesson'
+  const resumeLabel = zh ? '繼續練習' : 'Resume practice'
+  const continueLabel = zh ? '繼續練習 · 第 2 ／ 2 題' : 'Resume practice · Question 2 of 2'
+  const homeNav = page.locator('.primary-nav').getByRole('link', { name: zh ? '首頁' : 'Home', exact: true })
+  const action = name => page.getByRole('link', { name, exact: true })
+  const sessionId = () => new URL(page.url()).searchParams.get('session')
+  const recall = page.locator('[data-question-id="same-scope-recall"]')
+  const scenario = page.locator('[data-question-id="quote-scope-choice"]')
+
+  await page.goto(lesson.href)
+  await action(startLabel).tap()
+  await recall.getByRole('button', { name: zh ? '顯示答案' : 'Reveal answer' }).tap()
+  await recall.getByRole('button', { name: zh ? '記得' : 'Recalled', exact: true }).tap()
+  await recall.locator('[data-study-feedback]').waitFor()
+  const original = sessionId()
+  assert.ok(original)
+  await homeNav.tap()
+  const resume = action(resumeLabel)
+  await resume.waitFor()
+  const bounds = await resume.boundingBox()
+  const topic = await page.locator('.route-card').first().boundingBox()
+  assert.ok(bounds && topic && bounds.y >= 0 && bounds.y + bounds.height <= 812)
+  assert.ok(bounds.x >= 0 && bounds.x + bounds.width <= 375 && bounds.y + bounds.height <= topic.y)
+  await resume.tap()
+  await scenario.waitFor()
+  assert.equal(sessionId(), original)
+
+  await homeNav.tap()
+  await page.getByRole('link', { name: zh ? /繼續閱讀.*點比較裝修報價/ : /Resume reading.*Comparing quotes/ }).tap()
+  await action(continueLabel).tap()
+  await scenario.waitFor()
+  assert.equal(sessionId(), original)
+  await page.goto(new URL('lessons/brief-and-survey/index.html', home).href)
+  await action(startLabel).waitFor()
+  assert.equal(await action(continueLabel).count(), 0)
+
+  await page.goto(lesson.href)
+  await action(zh ? '重新開始' : 'Start again').tap()
+  await recall.waitFor()
+  assert.notEqual(sessionId(), original)
+  const skip = page.getByRole('button', { name: zh ? '跳過問題' : 'Skip question', exact: true })
+  await skip.tap()
+  await scenario.waitFor()
+  await skip.tap()
+  await page.locator('[data-session-summary]').waitFor()
+  await page.goto(lesson.href)
+  await action(continueLabel).tap()
+  await scenario.waitFor()
+  assert.equal(sessionId(), original)
+  await skip.tap()
+  await page.locator('[data-session-summary]').waitFor()
+  await page.goto(lesson.href)
+  await action(startLabel).waitFor()
+  await homeNav.tap()
+  await page.locator('.resume-strip').waitFor()
+  assert.equal(await resume.count(), 0)
+}
+
 const tests = {
   async test_search_filter_history(page, base) {
     const searchPath = 'search/index.html'
@@ -493,6 +554,46 @@ const tests = {
     }
     await page.getByRole('button', { name: 'Remove bookmark', exact: true }).waitFor()
   },
+
+  async test_mobile_lesson_resume_en(page, base) {
+    await mobileLessonResume(page, base, false)
+  },
+
+  async test_mobile_lesson_resume_zh(page, base) {
+    await mobileLessonResume(page, base, true)
+  },
+
+  async test_mobile_switch_language_before_submitting(page, base) {
+    const question = 'quote-scope-choice'
+    await page.goto(new URL('lessons/compare-quotes/index.html', base).href)
+    await page.locator(`[data-practice-question="${question}"]`).tap()
+    const card = page.locator(`[data-question-id="${question}"]`)
+    await card.waitFor()
+    const session = new URL(page.url()).searchParams.get('session')
+    assert.ok(session)
+    const results = () => page.evaluate(id =>
+      JSON.parse(localStorage.getItem('hk-interior-atlas:progress:v1')).sessions[id].results, session)
+
+    const switcher = page.locator('[data-language-switch]')
+    for (const [choice, language] of [['cheaper-wins', 'zh-Hant-HK'], ['ask-written-scope', 'en']]) {
+      const radio = card.locator(`input[value="${choice}"]`)
+      await radio.tap()
+      await switcher.tap()
+      await page.locator(`html[lang="${language}"] [data-question-id="${question}"]`).waitFor()
+      assert.equal(new URL(page.url()).searchParams.get('session'), session)
+      assert.ok(await radio.isChecked(), `Selection lost when switching to ${language}`)
+      assert.deepEqual(await results(), {})
+      assert.equal(await card.locator('[data-study-feedback]').count(), 0)
+    }
+
+    const oldLanguageLink = await switcher.getAttribute('href')
+    await card.getByRole('button', { name: 'Check answer', exact: true }).tap()
+    await card.locator('[data-study-feedback="correct"]').waitFor()
+    assert.deepEqual(await results(), { [question]: 'correct' })
+    await page.goto(oldLanguageLink)
+    await page.locator('[data-question-id="same-scope-recall"]').waitFor()
+    assert.deepEqual(await results(), { [question]: 'correct' })
+  },
 }
 
 const discoveryNames = Object.keys(tests).slice(0, 6)
@@ -508,7 +609,9 @@ try {
   for (const name of names) {
     const test = tests[name]
     assert.ok(test, `Unknown journey ${name}`)
-    const context = await browser.newContext()
+    const context = await browser.newContext(name.startsWith('test_mobile_')
+      ? { viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }
+      : {})
     const page = await context.newPage()
     page.setDefaultTimeout(4500)
     const errors = []

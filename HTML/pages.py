@@ -213,7 +213,7 @@ def home(page: Page) -> str:
           <strong>{page.title(route)}</strong><span>{text}</span><span class="route-arrow" aria-hidden="true">↗</span></a>''')
     rooms = items((anchor(view_href(page, "flat-plan", room["id"]), page.label(room)) for room in catalogue.rooms.values()), classes="room-links")
     first = next(iter(catalogue.lessons.values()))
-    return f'''<div class="home-grid">
+    return f'''{study_mount(page)}<div class="home-grid">
       <section class="home-intro" aria-labelledby="home-title">
         <h1 id="home-title">{brand}</h1><p class="standfirst">{intro}</p>
         <div class="route-grid">{''.join(routes)}</div>
@@ -224,7 +224,7 @@ def home(page: Page) -> str:
         {rooms}
         {anchor(page.href('lesson', first['id']), page.choose('Start the flat case', '由案例第一課開始'), classes='button button-case')}
       </section>
-    </div>{study_mount(page)}
+    </div>
     <section class="home-library" aria-labelledby="home-library-heading">
       <div><h2 id="home-library-heading">{page.choose('The renovation library', '裝修資料庫')}</h2>
       <p>{page.choose('Look up Hong Kong trade terms, the sources behind the lessons and the records used in the case.', '查閱香港裝修術語、課題來源同案例用到嘅記錄。')}</p></div>
@@ -310,7 +310,7 @@ def lesson(page: Page) -> str:
     questions = [question for question in catalogue.questions.values() if question["lesson_id"] == page.item_id]
     prompts = [anchor(practice_href(page, "lesson", page.item_id, start=question["id"]), question["content"][page.locale]["prompt"],
                       attributes=f' data-practice-question="{question["id"]}"') for question in questions if not has_case_outcomes(question)]
-    practice = anchor(practice_href(page, "lesson", page.item_id), page.choose("Practise this lesson", "練習呢個課題"), classes="topic-practice")
+    practice = anchor(practice_href(page, "lesson", page.item_id), page.choose("Practise this lesson", "練習呢個課題"), attributes=" data-lesson-practice")
     examples = items((anchor(page.href("record", entry["id"]), page.label(entry)) for entry in catalogue.records.values()
                       if entry["lesson_id"] == page.item_id or entry["id"] in record.get("example_refs", [])), classes="lesson-links")
     return f'''<div class="breadcrumbs">{anchor(page.href('topics', section=record['topic_id']), page.label(catalogue.topics[record['topic_id']]))}</div>
@@ -323,7 +323,7 @@ def lesson(page: Page) -> str:
           <p>{escape(content['detail'])}</p>{page.citations(citations.get('detail', []))}
           <p>{escape(content['caveat'])}</p>{page.citations(citations.get('caveat', []))}</details>
         <section id="practice" class="lesson-check"><h2>{page.choose('Check your understanding', '試答溫習題')}</h2>
-          {practice}{items(prompts, classes='prompt-list')}{safety_cases(page, questions)}</section>
+          <div class="study-actions">{practice}</div>{items(prompts, classes='prompt-list')}{safety_cases(page, questions)}</section>
       </article><aside class="reading-aside">
         <h2>{page.title('topics')}</h2>{topic_links}
         <h2>{page.title('stages')}</h2>{stage_links}

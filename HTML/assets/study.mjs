@@ -10,6 +10,7 @@ const labels = {
   active: ['Active sets', '未完成練習'], completed: ['Completed sets', '已完成練習'],
   bookmarks: ['Bookmarked lessons', '已收藏課題'], studied: ['Studied lessons', '已讀課題'], missed: ['Questions to retry', '重試錯題'],
   resumeReading: ['Resume reading', '繼續閱讀'], resumePractice: ['Resume practice', '繼續練習'],
+  startAgain: ['Start again', '重新開始'],
   lastLesson: ['Last lesson', '上次閱讀嘅課題'],
   openSummary: ['View results', '睇結果'], emptyHistory: ['No saved revision yet.', '暫時未有溫習記錄。'],
   noActive: ['No active sets.', '暫時冇未完成練習。'], noCompleted: ['No completed sets.', '暫時冇已完成練習。'],
@@ -137,8 +138,8 @@ function setupHome(app) {
     const lesson = app.lessons.get(state.lastLesson)
     const active = sessionOrder(state).find(nextPendingQuestion)
     const strip = element('section', '', 'resume-strip')
-    if (lesson) strip.append(link(`${app.t('resumeReading')} · ${lesson.title[app.locale]}`, lesson.href[app.locale], 'study-button'))
     if (active) strip.append(link(app.t('resumePractice'), practiceUrl(app, { sessionId: active.id }), 'button'))
+    if (lesson) strip.append(link(`${app.t('resumeReading')} · ${lesson.title[app.locale]}`, lesson.href[app.locale], 'study-button'))
     app.root.replaceChildren(...(strip.childElementCount ? [strip] : []))
   }
   refreshOnReturn(render)
@@ -147,6 +148,11 @@ function setupHome(app) {
 
 function setupLesson(app) {
   const lessonId = app.data.lessonId
+  const start = document.querySelector('[data-lesson-practice]')
+  const startLabel = start.textContent
+  const resume = element('a', '', 'button')
+  resume.hidden = true
+  start.before(resume)
   const bar = element('div', '', 'lesson-marks')
   const bookmark = button(app.t('addBookmark'), () => change('bookmarks'))
   const studied = button(app.t('addStudied'), () => change('studied'))
@@ -155,6 +161,14 @@ function setupLesson(app) {
   app.root.append(bar)
 
   function render(state = app.progress.read()) {
+    const unfinished = sessionOrder(state).find(session =>
+      session.scope.kind === 'lesson' && session.scope.id === lessonId && nextPendingQuestion(session))
+    resume.hidden = !unfinished
+    start.textContent = unfinished ? app.t('startAgain') : startLabel
+    if (unfinished) {
+      resume.href = practiceUrl(app, { sessionId: unfinished.id })
+      resume.textContent = `${app.t('resumePractice')} · ${questionPosition(app, unfinished, nextPendingQuestion(unfinished))}`
+    }
     for (const [node, list, add, remove] of [[bookmark, state.bookmarks, 'addBookmark', 'removeBookmark'], [studied, state.studied, 'addStudied', 'removeStudied']]) {
       const marked = list.includes(lessonId)
       node.setAttribute('aria-pressed', marked)
@@ -265,14 +279,17 @@ function drawingContext(app, question) {
   return wrapper
 }
 
+function questionPosition(app, session, questionId) {
+  const number = session.questionIds.indexOf(questionId) + 1
+  return app.locale === ZH ? `第 ${number} ／ ${session.questionIds.length} 題` : `Question ${number} of ${session.questionIds.length}`
+}
+
 function questionCard(app, session, question) {
   const content = question.content[app.locale]
   const card = element('article', '', 'practice-card')
   card.dataset.questionId = question.id
-  const number = session.questionIds.indexOf(question.id) + 1
-  const position = app.locale === ZH ? `第 ${number} ／ ${session.questionIds.length} 題` : `Question ${number} of ${session.questionIds.length}`
   const meta = element('div', '', 'study-card-meta')
-  meta.append(element('span', app.t(question.kind)), element('span', position))
+  meta.append(element('span', app.t(question.kind)), element('span', questionPosition(app, session, question.id)))
   card.append(meta, element('h2', content.prompt))
   if (content.text_alternative) card.append(drawingContext(app, question))
   return card
@@ -455,7 +472,10 @@ function setupPractice(app) {
     if (feedback) {
       card.append(feedbackPanel(app, question, feedback, () => { clearCard(); render(true) }, pending))
     } else if (question.kind === 'scenario') {
-      card.append(scenarioControls(app, question, draft, value => { draft = value },
+      card.append(scenarioControls(app, question, draft, value => {
+        draft = value
+        updateSwitcher()
+      },
         choice => answer(question.id, choice === question.correct_choice_id ? 'correct' : 'missed', choice),
         () => answer(question.id, 'skipped')))
     } else {
@@ -523,11 +543,16 @@ function setupPractice(app) {
     clearCard()
     const wanted = params.get('review')
     const previous = stored?.results[wanted]
+    const choice = params.get('choice')
     if (previous && previous !== 'skipped' && app.bank.has(wanted)) {
-      feedback = { id: wanted, outcome: previous, choice: params.get('choice') }
+      feedback = { id: wanted, outcome: previous, choice }
+    } else if (params.has('draft') && params.get('draft') === nextPendingQuestion(stored)) {
+      const question = app.bank.get(params.get('draft'))
+      if (question?.kind === 'scenario' && question.choices.some(item => item.id === choice)) draft = choice
     }
-    if (params.has('review') || params.has('choice')) {
+    if (params.has('review') || params.has('draft') || params.has('choice')) {
       params.delete('review')
+      params.delete('draft')
       params.delete('choice')
       history.replaceState(history.state, '', url)
     }
@@ -547,6 +572,9 @@ function setupPractice(app) {
     if (feedback && app.progress.persistent) {
       target.searchParams.set('review', feedback.id)
       if (feedback.choice) target.searchParams.set('choice', feedback.choice)
+    } else if (draft && app.progress.persistent) {
+      target.searchParams.set('draft', shownPending)
+      target.searchParams.set('choice', draft)
     }
     switcher.href = target.href
     switcher.textContent = destination === ZH ? '繁體中文' : 'English'
