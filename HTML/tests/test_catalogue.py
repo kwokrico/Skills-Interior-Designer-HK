@@ -103,7 +103,7 @@ class CatalogueTests(unittest.TestCase):
             self.load(release=True)
 
     def test_release_requires_complete_pilot_counts(self):
-        with self.assertRaisesRegex(CatalogueError, "pilot.*10 lessons.*16 questions"):
+        with self.assertRaisesRegex(CatalogueError, "pilot.*13 lessons.*22 questions"):
             self.load(release=True)
 
     def test_extra_edition_or_date_must_be_public_text(self):
@@ -190,9 +190,10 @@ class PilotContentTests(unittest.TestCase):
         self.assertEqual(set(catalogue.lessons), {
             "brief-and-survey", "furniture-delivery", "pre-start-approvals", "read-the-drawings",
             "ceiling-and-lighting", "bathroom-threshold", "joinery-and-appliances", "compare-quotes",
-            "before-concealment", "handover-and-defects",
+            "before-concealment", "handover-and-defects", "speech-privacy", "wayfinding-at-a-turn",
+            "compare-cabinet-alternatives",
         })
-        self.assertEqual(Counter(question["kind"] for question in catalogue.questions.values()), {"recall": 8, "scenario": 8})
+        self.assertEqual(Counter(question["kind"] for question in catalogue.questions.values()), {"recall": 11, "scenario": 11})
         self.assertEqual({question["lesson_id"] for question in catalogue.questions.values()}, set(catalogue.lessons))
         modules = html.parent / "interior-designer-hk" / "subskills"
         expected_topics = {path.name for path in modules.iterdir() if (path / f"{path.name}.md").is_file()}

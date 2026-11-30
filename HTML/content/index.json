@@ -133,8 +133,9 @@
         "en": "Where will visitors look for directions?",
         "zh-Hant-HK": "訪客會喺邊度搵方向指示？"
       },
-      "coverage": "planned",
+      "coverage": "lesson-available",
       "project_types": [
+        "residential",
         "workplace",
         "retail",
         "hospitality",
@@ -227,7 +228,7 @@
         "en": "Is the problem sound travelling through a wall or echoing inside the room?",
         "zh-Hant-HK": "問題係隔牆傳聲，定係房內混響？"
       },
-      "coverage": "planned",
+      "coverage": "lesson-available",
       "project_types": [
         "residential",
         "workplace",
@@ -348,7 +349,7 @@
         "en": "What can change without losing the performance the brief calls for?",
         "zh-Hant-HK": "想慳成本，有邊啲改動仍可保留原本需要嘅性能？"
       },
-      "coverage": "planned",
+      "coverage": "lesson-available",
       "project_types": [
         "residential",
         "workplace",

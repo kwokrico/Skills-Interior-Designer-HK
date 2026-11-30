@@ -625,6 +625,168 @@
           "caveat": "目視驗收用來記錄同跟進可見情況。受規管或隱蔽工程要睇適用技術證明；通報同付款條件要按合約。"
         }
       }
+    },
+    {
+      "id": "speech-privacy",
+      "topic_id": "interior-acoustic-engineering",
+      "stage_ids": [
+        "brief-and-measure",
+        "design-and-coordinate"
+      ],
+      "room_ids": [
+        "bedroom-study",
+        "living-dining"
+      ],
+      "project_types": [
+        "residential",
+        "workplace"
+      ],
+      "source_ids": [
+        "acoustic-privacy"
+      ],
+      "example_refs": [
+        "P1"
+      ],
+      "citations": {
+        "answer": [
+          "acoustic-privacy"
+        ],
+        "detail": [
+          "acoustic-privacy"
+        ],
+        "caveat": [
+          "acoustic-privacy"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Echo or sound travelling between rooms?",
+          "question": "Someone in the living room can follow a call in the study. What should we check first?",
+          "answer": "Ask where the listener was and whether they could make out the words with the study door closed. That points to speech travelling between rooms. A voice that lingers inside the study raises a separate question about sound reflecting within it.",
+          "example": "On P1, mark the caller in the bedroom/study and the listener in the living/dining room. Repeat the same short phrase with the door open and closed. Record where the words are still clear.",
+          "ask": "Which path will you check first, and how will we tell whether the conversation is still intelligible afterwards?",
+          "detail": "Check the door edges, partition junctions and service openings as possible sound paths. Absorptive finishes can reduce reflections inside a room. A panel’s absorption rating alone cannot predict speech privacy across the door.",
+          "caveat": "This listening check helps describe the problem. An agreed privacy target needs project-specific evidence for the complete assembly."
+        },
+        "zh-Hant-HK": {
+          "title": "房內有回音，定係隔籬房聽到對話？",
+          "question": "客廳聽得清書房入面嘅電話內容，第一步要查乜？",
+          "answer": "先問聽嘅人企喺邊，書房關咗門之後仲聽唔聽得清啲字。隔籬房聽得明對話，就要查聲音點樣傳過去。如果係書房入面講完一句仲有回音，就要查房內嘅聲音反射。",
+          "example": "喺 P1 標出講電話嘅人喺睡房／書房邊個位，同埋聽嘅人坐喺客飯廳邊度。開門同關門各講一次同一句說話，記低邊度仲聽得清。",
+          "ask": "你會先查聲音由邊度傳過去？之後點樣覆核客廳仲聽唔聽得明對話？",
+          "detail": "門邊罅、間牆交接位同管線穿牆位都可能傳聲。吸音飾面有助減少房內反射，單靠一塊板嘅吸音評級，判斷唔到關門後隔籬房仲聽到幾多。",
+          "caveat": "試聽有助講清問題。要確認達到約定嘅私隱要求，就要按項目核對整套構造嘅表現。"
+        }
+      }
+    },
+    {
+      "id": "wayfinding-at-a-turn",
+      "topic_id": "interior-brand-environmental-graphics",
+      "stage_ids": [
+        "design-and-coordinate"
+      ],
+      "room_ids": [
+        "entry-corridor"
+      ],
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail"
+      ],
+      "source_ids": [
+        "wayfinding-hierarchy"
+      ],
+      "example_refs": [
+        "P1"
+      ],
+      "citations": {
+        "answer": [
+          "wayfinding-hierarchy"
+        ],
+        "detail": [
+          "wayfinding-hierarchy"
+        ],
+        "caveat": [
+          "wayfinding-hierarchy"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Where to put a direction sign",
+          "question": "A visitor walks past the turn. Where would a sign have helped?",
+          "answer": "Walk the route from the visitor’s starting point. Find the first place they have to choose a direction. They need to see the destination and arrow on approach, while there is still time to take the turn.",
+          "example": "Trace a first visit from the lift lobby to the flat entrance, then use P1 to follow the entry corridor. In the lobby, a flat number on the door confirms arrival. If the door is hidden around a corner, the number gives no help at the fork.",
+          "ask": "Can someone who has never been here find the door from the lift using just the proposed signs? Ask them to point out where they first had to guess.",
+          "detail": "Try a paper mock-up from the actual approach. Check the wording in each project language, contrast, sightlines and arrow direction. A door label can then confirm that the visitor has arrived.",
+          "caveat": "This exercise covers everyday directions. Ask estate management about common-area signs before proposing installation. Required safety signs have a separate review."
+        },
+        "zh-Hant-HK": {
+          "title": "方向指示應該擺喺邊？",
+          "question": "訪客行過咗轉角位，喺邊度見到指示先幫到佢？",
+          "answer": "由訪客出發嘅位置行一次，搵出第一個要揀方向嘅地方。要令佢行近時已經睇到目的地同箭嘴，先趕得切轉彎。",
+          "example": "試由升降機大堂搵到單位大門，再跟 P1 行入玄關走廊。門牌號碼可以確認到咗，但如果道門喺轉角後面，訪客行到分岔位就睇唔到。",
+          "ask": "請一位未嚟過嘅人試下淨係跟指示由升降機行去大門，再問佢第一次要估方向係喺邊度。",
+          "detail": "用紙樣模擬指示牌，沿實際路線行近，核對項目所用語言、文字對比、視線同箭嘴方向。到門口再用門牌確認位置。",
+          "caveat": "呢個練習講日常帶路。建議喺公用地方裝指示牌之前，先問管理處；法定安全標誌要另行核對。"
+        }
+      }
+    },
+    {
+      "id": "compare-cabinet-alternatives",
+      "topic_id": "interior-value-engineering",
+      "stage_ids": [
+        "design-and-coordinate",
+        "quote-and-appoint"
+      ],
+      "room_ids": [
+        "kitchen"
+      ],
+      "project_types": [
+        "residential",
+        "workplace",
+        "retail"
+      ],
+      "source_ids": [
+        "value-options",
+        "appliance-coordination"
+      ],
+      "example_refs": [
+        "K-01",
+        "P7"
+      ],
+      "citations": {
+        "answer": [
+          "value-options"
+        ],
+        "detail": [
+          "value-options",
+          "appliance-coordination"
+        ],
+        "caveat": [
+          "value-options",
+          "appliance-coordination"
+        ]
+      },
+      "content": {
+        "en": {
+          "title": "Checking a cheaper cabinet option",
+          "question": "A simpler cabinet front costs less. What must the revised price still cover?",
+          "answer": "Write down what the cabinet must do before comparing finishes. Price both options for the same cabinet, hardware and fitting work. Identify which detail changes, what the saving buys and which functions must stay.",
+          "example": "For K-01 on sheet P7, compare the original profiled fronts with plain fronts. Keep the owner’s dishwasher model, door swing and service access in both options. A price that drops the fittings as well as the profile needs a revised breakdown.",
+          "ask": "Can you show the saving for the fronts alone and mark on P7 how the appliance door still opens and the unit can be serviced?",
+          "detail": "Compare the finish sample, hardware, installed price and lead time against the original. Record the appearance the owner is willing to change and obtain approval for the selected option before fabrication.",
+          "caveat": "The saving is a proposal until the supplier confirms the price and scope. Check the actual appliance instructions and cabinet details before accepting the fit."
+        },
+        "zh-Hant-HK": {
+          "title": "點樣核對平啲嘅廚櫃方案？",
+          "question": "櫃門款式簡單啲就平啲，改價之後仲要包啲乜？",
+          "answer": "先列出廚櫃一定要做到嘅功能。兩個方案都按同一櫃體、五金同安裝範圍報價，先睇得出改咗邊個細節、慳咗幾多，同埋邊啲功能要保留。",
+          "example": "用 P7 嘅 K-01 廚櫃比較原本有線條嘅櫃門同平面門板。兩個方案都要預返業主部洗碗碟機嘅型號、開門位同檢修空間。如果新價連五金都剔走咗，就要對方拆開報價。",
+          "ask": "可唔可以單獨列出改門板慳幾多，並喺 P7 標明洗碗碟機點開門、日後點維修？",
+          "detail": "攞飾面樣板、五金清單、連安裝價同交貨期逐項對原方案。記低業主接受邊項外觀改動，選定方案獲確認先開料。",
+          "caveat": "供應商確認價錢同範圍前，慳到幾多仍屬估算。要核對實際電器說明同櫃體詳圖，先確認裝得落。"
+        }
+      }
     }
   ],
   "questions": [
@@ -1258,6 +1420,197 @@
             "hide-the-snag": {
               "label": "等再有缺陷先補記 S-01。",
               "feedback": "而家記低位置、跟進同覆驗先追蹤到未完成事項。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "privacy-path-recall",
+      "lesson_id": "speech-privacy",
+      "source_ids": [
+        "acoustic-privacy"
+      ],
+      "kind": "recall",
+      "content": {
+        "en": {
+          "prompt": "What two observations help distinguish a privacy problem from room echo?",
+          "reveal": "Record where the listener is and what they hear. Clear words reaching another room suggest a transmission path. Sound lingering in the caller’s own room suggests reflections."
+        },
+        "zh-Hant-HK": {
+          "prompt": "要分辨隔房私隱問題同房內回音，要記低邊兩樣嘢？",
+          "reveal": "記低聽嘅人喺邊度，同埋聽到乜。隔房聽得明字句，就要查傳聲路徑；同一間房講完仲有尾音，就要查聲音反射。"
+        }
+      }
+    },
+    {
+      "id": "privacy-panel-choice",
+      "lesson_id": "speech-privacy",
+      "source_ids": [
+        "acoustic-privacy"
+      ],
+      "kind": "scenario",
+      "choices": [
+        {
+          "id": "panel-rating"
+        },
+        {
+          "id": "trace-path"
+        }
+      ],
+      "correct_choice_id": "trace-path",
+      "content": {
+        "en": {
+          "prompt": "A supplier offers absorbent panels for the study. What evidence would help you judge the offer?",
+          "choices": {
+            "panel-rating": {
+              "label": "Choose the panel with the highest absorption rating.",
+              "feedback": "That rating describes absorption. It cannot establish how much speech reaches the living room."
+            },
+            "trace-path": {
+              "label": "Check where intelligible speech travels with the door closed.",
+              "feedback": "This identifies the privacy problem and gives the designer a path to investigate before selecting treatment."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "供應商建議喺書房加吸音板。要睇咩證據先判斷到合唔合用？",
+          "choices": {
+            "panel-rating": {
+              "label": "揀吸音評級最高嗰款。",
+              "feedback": "評級講緊吸音表現，單靠呢個數字，判斷唔到客廳聽得清幾多。"
+            },
+            "trace-path": {
+              "label": "關門試聽，記低邊啲位置仲聽得明對話。",
+              "feedback": "先搵出邊度有私隱問題，設計師就可以針對傳聲路徑再揀處理方法。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "wayfinding-recall",
+      "lesson_id": "wayfinding-at-a-turn",
+      "source_ids": [
+        "wayfinding-hierarchy"
+      ],
+      "kind": "recall",
+      "content": {
+        "en": {
+          "prompt": "What different jobs do an arrow at a fork and a number on a door do?",
+          "reveal": "The arrow helps you choose a route before you turn. The door number confirms you have reached the destination."
+        },
+        "zh-Hant-HK": {
+          "prompt": "分岔位嘅箭嘴同門口嘅門牌各有咩用？",
+          "reveal": "箭嘴幫你喺轉彎前揀路，門牌就確認你已經到咗目的地。"
+        }
+      }
+    },
+    {
+      "id": "turn-sign-choice",
+      "lesson_id": "wayfinding-at-a-turn",
+      "source_ids": [
+        "wayfinding-hierarchy"
+      ],
+      "kind": "scenario",
+      "choices": [
+        {
+          "id": "mock-up-arrow"
+        },
+        {
+          "id": "larger-door-number"
+        }
+      ],
+      "correct_choice_id": "mock-up-arrow",
+      "content": {
+        "en": {
+          "prompt": "The door number is easy to read once you reach it, but visitors turn the wrong way at the lift. What should you try first?",
+          "choices": {
+            "mock-up-arrow": {
+              "label": "Try a destination and arrow where visitors choose a direction.",
+              "feedback": "Walk the approach with a first-time visitor to see whether they can choose the correct turn."
+            },
+            "larger-door-number": {
+              "label": "Enlarge the number on the destination door.",
+              "feedback": "A larger number can help confirm arrival. The visitor still cannot see that door when choosing a route."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "去到門口已經睇得清門牌，但訪客出升降機就行錯方向。應該先試乜？",
+          "choices": {
+            "mock-up-arrow": {
+              "label": "喺訪客要揀路嘅位置試擺目的地名稱同箭嘴。",
+              "feedback": "同第一次嚟嘅人行一次，睇佢行近時識唔識揀啱方向。"
+            },
+            "larger-door-number": {
+              "label": "將目的地門口嘅門牌放大。",
+              "feedback": "大門牌有助確認到咗，但訪客要揀路嗰陣仲睇唔到道門。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cabinet-alternative-recall",
+      "lesson_id": "compare-cabinet-alternatives",
+      "source_ids": [
+        "value-options",
+        "appliance-coordination"
+      ],
+      "kind": "recall",
+      "content": {
+        "en": {
+          "prompt": "What should you hold constant when comparing a simpler K-01 door finish?",
+          "reveal": "Use the same cabinet, fittings, installation scope and appliance access. Then identify the finish change and its price difference."
+        },
+        "zh-Hant-HK": {
+          "prompt": "比較 K-01 櫃門飾面時，邊啲條件要保持一致？",
+          "reveal": "櫃體、五金、安裝範圍同電器檢修空間要一致，先至可以分清改咗咩飾面同差幾多錢。"
+        }
+      }
+    },
+    {
+      "id": "cabinet-saving-choice",
+      "lesson_id": "compare-cabinet-alternatives",
+      "source_ids": [
+        "value-options",
+        "appliance-coordination"
+      ],
+      "kind": "scenario",
+      "choices": [
+        {
+          "id": "accept-total"
+        },
+        {
+          "id": "match-scope"
+        }
+      ],
+      "correct_choice_id": "match-scope",
+      "content": {
+        "en": {
+          "prompt": "The plain-front quote is cheaper and lists no hinges. What do you ask for before approval?",
+          "choices": {
+            "accept-total": {
+              "label": "Approve the lower total and choose hinges on site.",
+              "feedback": "The missing hardware could absorb the saving and affect how the door opens."
+            },
+            "match-scope": {
+              "label": "Ask for a price including equivalent hinges and a drawing showing door clearance.",
+              "feedback": "Matching the hardware and checking the swing lets the owner assess the actual finish saving."
+            }
+          }
+        },
+        "zh-Hant-HK": {
+          "prompt": "平面門板方案平啲，但報價冇列門鉸。批之前要對方補乜？",
+          "choices": {
+            "accept-total": {
+              "label": "先批平嗰個總價，到場先揀門鉸。",
+              "feedback": "漏計五金可能抵銷節省嘅費用，門鉸亦會影響開門方式。"
+            },
+            "match-scope": {
+              "label": "要求連同等功能門鉸報價，並交圖標出開門空間。",
+              "feedback": "對齊五金範圍，再核實開門位，業主先睇得出改門板實際慳到幾多。"
             }
           }
         }

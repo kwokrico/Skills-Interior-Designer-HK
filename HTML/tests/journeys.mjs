@@ -820,6 +820,32 @@ const tests = {
     await page.getByRole('navigation').waitFor()
     await page.getByRole('search').waitFor()
   },
+
+  async test_mobile_new_lessons_and_practice(page, base) {
+    const lessons = [
+      ['interior-acoustic-engineering', 'speech-privacy', 'trace-path'],
+      ['interior-brand-environmental-graphics', 'wayfinding-at-a-turn', 'mock-up-arrow'],
+      ['interior-value-engineering', 'compare-cabinet-alternatives', 'match-scope'],
+    ]
+    for (const zh of [false, true]) {
+      const home = new URL(zh ? 'zh/' : './', base)
+      const action = name => page.getByRole('button', { name, exact: true })
+      for (const [topic, lesson, choice] of lessons) {
+        await page.goto(new URL('topics/index.html', home).href)
+        await page.locator(`#${topic} [data-topic-lesson]`).tap()
+        await waitForPath(page, new URL(`lessons/${lesson}/index.html`, home).pathname)
+        await page.getByRole('link', { name: zh ? '練習呢個課題' : 'Practise this lesson', exact: true }).tap()
+        await action(zh ? '顯示答案' : 'Reveal answer').tap()
+        await action(zh ? '記得' : 'Recalled').tap()
+        await action(zh ? '下一題' : 'Next question').tap()
+        await page.locator(`input[value="${choice}"]`).tap()
+        await action(zh ? '核對答案' : 'Check answer').tap()
+        await page.getByRole('heading', { name: zh ? '答啱' : 'Correct', exact: true }).waitFor()
+        await action(zh ? '睇結果' : 'View results').tap()
+        await page.locator('[data-session-summary]').waitFor()
+      }
+    }
+  },
 }
 
 const discoveryNames = Object.keys(tests).slice(0, 6)

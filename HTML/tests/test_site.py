@@ -268,11 +268,11 @@ class ReleaseBuildTests(unittest.TestCase):
 
     def test_release_requires_the_registered_subskills_even_when_count_is_correct(self):
         def replace_topic(data):
-            topic = next(row for row in data["topics"] if row["id"] == "interior-brand-environmental-graphics")
+            topic = next(row for row in data["topics"] if row["id"] == "interior-sustainability-wellness")
             topic["id"] = "interior-replacement-topic"
 
         self.mutate("index.json", replace_topic)
-        with self.assertRaisesRegex(ValueError, "Pilot subskills.*missing.*interior-brand-environmental-graphics"):
+        with self.assertRaisesRegex(ValueError, "Pilot subskills.*missing.*interior-sustainability-wellness"):
             self.build()
         self.assertEqual(self.snapshot(), self.previous)
 

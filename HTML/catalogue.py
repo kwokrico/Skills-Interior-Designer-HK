@@ -29,8 +29,8 @@ APPLICABILITY_TYPES = {
 LESSON_FIELDS = ("title", "question", "answer", "example", "ask", "detail", "caveat")
 LESSON_CITATION_FIELDS = ("answer", "detail", "caveat")
 STAGE_FIELDS = ("decision", "roles", "records", "omissions", "next_step")
-PILOT_COUNTS = {"lessons": 10, "questions": 16, "topics": 16, "groups": 6, "stages": 7, "rooms": 5}
-PILOT_QUESTION_COUNTS = {"recall": 8, "scenario": 8}
+PILOT_COUNTS = {"lessons": 13, "questions": 22, "topics": 16, "groups": 6, "stages": 7, "rooms": 5}
+PILOT_QUESTION_COUNTS = {"recall": 11, "scenario": 11}
 
 
 class CatalogueError(ValueError):
@@ -253,7 +253,7 @@ def _check_pilot_totals(catalogue: Catalogue) -> None:
         raise CatalogueError("pilot: expected one fictional case")
     kinds = Counter(question["kind"] for question in catalogue.questions.values())
     if kinds != PILOT_QUESTION_COUNTS:
-        raise CatalogueError("pilot: expected eight recall questions and eight scenarios")
+        raise CatalogueError(f"pilot: expected question counts {PILOT_QUESTION_COUNTS}, found {dict(kinds)}")
     if {question["lesson_id"] for question in catalogue.questions.values()} != set(catalogue.lessons):
         raise CatalogueError("pilot: each lesson requires a practice item")
 

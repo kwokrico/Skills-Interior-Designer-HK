@@ -877,6 +877,69 @@
         "path": "interior-designer-hk/subskills/interior-sustainability-wellness/interior-sustainability-wellness.md",
         "sha256": "461f8238febb423c27897913b27d3f94f929f50373501250861f32469610b8d0"
       }
+    },
+    {
+      "id": "acoustic-privacy",
+      "title": {
+        "en": "Sound transmission and room acoustics",
+        "zh-Hant-HK": "房間傳聲與吸音"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Core Outputs; Decision Rules",
+        "zh-Hant-HK": "主要成果及決策原則"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-acoustic-engineering/interior-acoustic-engineering.md",
+        "sha256": "b12ee14741d598eea9f4ee1a096bcd8c5510b7959c1a96ad7b06d83aa7f1225c"
+      }
+    },
+    {
+      "id": "wayfinding-hierarchy",
+      "title": {
+        "en": "Signage and wayfinding",
+        "zh-Hant-HK": "標示與導向設計"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Wayfinding Hierarchy; HK Local Practice; Decision Rules",
+        "zh-Hant-HK": "導向層次、香港實務及決策原則"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-brand-environmental-graphics/interior-brand-environmental-graphics.md",
+        "sha256": "51946944a86c2eb3f39dc21653f63f7c2722110255751030e4d3021cf8eee52b"
+      }
+    },
+    {
+      "id": "value-options",
+      "title": {
+        "en": "Evaluating value engineering options",
+        "zh-Hant-HK": "評估價值工程方案"
+      },
+      "issuer": {
+        "en": "Interior Designer HK skill",
+        "zh-Hant-HK": "Interior Designer HK 技能庫"
+      },
+      "type": "educational-reference",
+      "edition": "Repository reference",
+      "locator": {
+        "en": "Good-Better-Best Protocol; Decision Rules",
+        "zh-Hant-HK": "方案比較方法及決策原則"
+      },
+      "internal": {
+        "path": "interior-designer-hk/subskills/interior-value-engineering/interior-value-engineering.md",
+        "sha256": "24c954ee013ce9ef79e9c888769a1161d34915f48f66a6c0acc423448d092cba"
+      }
     }
   ]
 }
