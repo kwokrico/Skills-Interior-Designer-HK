@@ -92,10 +92,20 @@ def plan_geometry(page, sheet):
     return f'<div class="plan-grid {sheet}" aria-hidden="true">{areas}{doors}{plan_decoration(sheet)}</div>'
 
 
+def floor_board(page, room_links):
+    return f'''<div class="technical-board floor-board">
+      {plan_geometry(page, 'p1')}<div class="room-overlay">{room_links}</div></div>'''
+
+
+def home_floor_plan(page):
+    links = "".join(view_link(page, "flat-plan", page.label(room), selection=room["id"],
+                              classes=f'room-hotspot {room["id"]}') for room in page.catalogue.rooms.values())
+    return floor_board(page, links)
+
+
 def flat_plan(page, view):
     room_links = "".join(select_link(page, view, item, classes=f'room-hotspot {item["id"]}') for item in view["selections"])
-    figure = f'''<figure class="drawing-card"><div class="technical-board floor-board">
-      {plan_geometry(page, 'p1')}<div class="room-overlay">{room_links}</div></div>
+    figure = f'''<figure class="drawing-card">{floor_board(page, room_links)}
       <figcaption>{text(page, view, 'caption')}</figcaption></figure>'''
     return f'''<div class="view-grid"><div>{figure}{options(page, view)}</div>
       <div class="view-panels">{''.join(panel(page, view, item) for item in view['selections'])}</div></div>'''

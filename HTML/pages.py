@@ -8,7 +8,7 @@ from posixpath import relpath
 
 from catalogue import Catalogue, LOCALES, public_source
 from study_pages import practice_href, study_mount
-from visuals import render_explore, view_href
+from visuals import home_floor_plan, render_explore, view_href
 from worked_records import has_case_outcomes, render_record, safety_cases
 
 
@@ -171,7 +171,7 @@ def layout(page: Page, title: str, content: str) -> str:
         current = ' aria-current="page"' if page.route == route or {"stage": "stages", "record": "reference"}.get(page.route) == route else ""
         nav.append(anchor(page.href(route), page.title(route), attributes=current))
     browser_title = f"{brand} {atlas}" if page.route == "home" else f"{title} | {brand} {atlas}"
-    visual_styles = f'<link rel="stylesheet" href="{page.asset("diagrams/atlas-diagrams.css")}">' if page.route in {"explore", "practise"} else ""
+    visual_styles = f'<link rel="stylesheet" href="{page.asset("diagrams/atlas-diagrams.css")}">' if page.route in {"home", "explore", "practise"} else ""
     visual_script = f'<script type="module" src="{page.asset("explore.mjs")}"></script>' if page.route in {"explore", "lesson", "record"} else ""
     study_script = f'<script type="module" src="{page.asset("study.mjs")}"></script>' if page.route in {"home", "lesson", "practise", "revision"} else ""
     return f'''<!doctype html>
@@ -227,8 +227,10 @@ def home(page: Page) -> str:
       </section>
       <section class="case-panel" aria-labelledby="case-heading">
         <h2 id="case-heading">{page.label(catalogue.case)}</h2>
-        <p>{page.choose('Follow one fictional Hong Kong renovation from the first measure through handover.', '跟住一個虛構香港住宅案例，由第一次度尺一路讀到交收。')}</p>
+        <p class="case-intro">{page.choose('Follow one fictional Hong Kong renovation from the first measure through handover.', '跟住一個虛構香港住宅案例，由第一次度尺一路讀到交收。')}</p>
+        <p class="room-prompt">{page.choose('Choose a room to find a lesson.', '揀一個空間，睇相關課題。')}</p>
         {rooms}
+        {home_floor_plan(page)}
         {anchor(page.href('lesson', first['id']), page.choose('Start the flat case', '由案例第一課開始'), classes='button button-case')}
       </section>
     </div>

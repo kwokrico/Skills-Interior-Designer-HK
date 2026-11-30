@@ -88,6 +88,7 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
 .case-panel { background: #2e203c; color: #eee7f2; padding: clamp(1.35rem, 4vw, 2rem); border-radius: .78rem; }
 .case-panel h2 { color: white; font-size: clamp(1.8rem, 3.4vw, 2.55rem); }
 .case-panel p { margin-top: .55rem; }
+.case-panel .room-prompt, .case-panel .floor-board { display: none; }
 .case-panel a:focus-visible { outline-color: #fff; }
 .room-links { list-style: none; padding: 0; margin: 1.1rem 0 1.2rem; }
 .room-links li { border-top: 1px solid #61506e; }
@@ -286,6 +287,13 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
   .main-content { padding-block: 1.7rem 3rem; }
   h1 { font-size: 2.6rem; }
   .home-intro h1 { max-width: 16ch; }
+  .case-panel .case-intro, .case-panel .plan-tag { display: none; }
+  .case-panel .room-prompt, .case-panel .floor-board { display: block; }
+  .case-panel .floor-board { aspect-ratio: 1.42; margin-bottom: 1rem; }
+  .case-panel .room-hotspot { font-size: .8125rem; }
+  .case-panel .room-hotspot:focus-visible { outline-color: var(--accent); }
+  .room-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .65rem; margin: .5rem 0 .75rem; }
+  .room-links a { display: flex; align-items: center; min-height: 44px; }
   .standfirst { font-size: 1.03rem; margin-top: .6rem; }
   .route-grid { gap: .55rem; margin-top: 1.05rem; }
   .route-card { min-height: 8.4rem; padding: .78rem 1.2rem .8rem .78rem; }

@@ -103,6 +103,44 @@ async function mobileLessonResume(page, base, zh) {
   assert.equal(await resume.count(), 0)
 }
 
+async function mobileHomeKitchen(page, base, zh) {
+  const home = new URL(zh ? 'zh/index.html' : 'index.html', base)
+  const kitchen = zh ? '廚房' : 'Kitchen'
+  const lesson = zh ? '訂造廚櫃與電器配合' : 'Joinery and appliance fit'
+  const list = page.locator('.room-links')
+  const plan = page.locator('.case-panel .floor-board')
+  for (const returning of [false, true]) {
+    await page.goto(home.href)
+    const roomLink = list.getByRole('link', { name: kitchen, exact: true })
+    const planLink = plan.getByRole('link', { name: kitchen, exact: true })
+    if (returning) {
+      const resume = page.getByRole('link', { name: zh ? '繼續練習' : 'Resume practice', exact: true })
+      await resume.waitFor()
+      const resumeBox = await resume.boundingBox()
+      const intro = await page.locator('#home-title').boundingBox()
+      assert.ok(resumeBox.y >= 0 && resumeBox.y + resumeBox.height <= Math.min(intro.y, 812))
+    } else {
+      const [first, second] = await Promise.all([0, 1].map(i => list.getByRole('link').nth(i).boundingBox()))
+      assert.ok(first.y === second.y && first.x + first.width <= second.x)
+      const box = await roomLink.boundingBox()
+      assert.ok(box.height >= 44 && box.y >= 0 && box.y + box.height <= 812)
+      const listBox = await list.boundingBox()
+      assert.ok(listBox.y + listBox.height <= (await plan.boundingBox()).y)
+    }
+    await (returning ? planLink : roomLink).tap()
+    await page.waitForURL(url => url.searchParams.get('selection') === 'kitchen')
+    const panel = page.locator('[data-panel="kitchen"]')
+    await panel.getByRole('heading', { name: kitchen, exact: true }).waitFor()
+    await panel.getByRole('link', { name: lesson, exact: true }).tap()
+    await waitForPath(page, new URL('lessons/joinery-and-appliances/index.html', home).pathname)
+    await page.getByRole('heading', { name: lesson, exact: true }).waitFor()
+    if (!returning) {
+      await page.getByRole('link', { name: zh ? '練習呢個課題' : 'Practise this lesson', exact: true }).tap()
+      await page.locator('[data-question-id]:visible').first().waitFor()
+    }
+  }
+}
+
 const tests = {
   async test_search_filter_history(page, base) {
     const searchPath = 'search/index.html'
@@ -612,6 +650,14 @@ const tests = {
 
   async test_mobile_lesson_resume_en(page, base) {
     await mobileLessonResume(page, base, false)
+  },
+
+  async test_mobile_home_kitchen_en(page, base) {
+    await mobileHomeKitchen(page, base, false)
+  },
+
+  async test_mobile_home_kitchen_zh(page, base) {
+    await mobileHomeKitchen(page, base, true)
   },
 
   async test_mobile_lesson_resume_zh(page, base) {
