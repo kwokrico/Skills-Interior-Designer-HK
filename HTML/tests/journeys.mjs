@@ -585,6 +585,50 @@ const tests = {
     await waitForPath(page, new URL('lessons/compare-quotes/index.html', base).pathname)
   },
 
+  async test_mobile_revision_resumes_unfinished_set(page, base) {
+    for (const zh of [false, true]) {
+      const home = new URL(zh ? 'zh/' : './', base)
+      const revision = new URL('revision/index.html', home)
+      await page.goto(revision.href)
+      const dashboard = page.locator('[data-study-app]')
+      const resume = dashboard.getByRole('link', { name: zh ? '繼續練習' : 'Resume practice', exact: true })
+      await dashboard.getByRole('heading', { name: zh ? '暫時未有溫習記錄。' : 'No saved revision yet.' }).waitFor()
+      assert.equal(await resume.count(), 0)
+
+      await page.goto(new URL('lessons/compare-quotes/index.html', home).href)
+      await page.getByRole('link', { name: zh ? '練習呢個課題' : 'Practise this lesson', exact: true }).tap()
+      const skip = page.getByRole('button', { name: zh ? '跳過問題' : 'Skip question', exact: true })
+      await skip.tap()
+      const pending = page.locator('[data-question-id="quote-scope-choice"]')
+      await pending.waitFor()
+      const session = new URL(page.url()).searchParams.get('session')
+      assert.ok(session)
+      await page.goto(revision.href)
+      await resume.waitFor()
+      assert.equal(await dashboard.getByRole('link').first().textContent(), await resume.textContent())
+      const box = await resume.boundingBox()
+      assert.ok(box.x >= 0 && box.y >= 0 && box.x + box.width <= 375 && box.y + box.height <= 812)
+      const stats = dashboard.locator('[data-revision-section="active"] .study-stats')
+      assert.ok(box.y + box.height <= (await stats.boundingBox()).y)
+      assert.deepEqual(await stats.getByRole('listitem').allTextContents(),
+        zh ? ['跳過 1 題', '未作答 1 題'] : ['1 skipped', '1 pending'])
+      await resume.tap()
+      await pending.waitFor()
+      assert.equal(new URL(page.url()).searchParams.get('session'), session)
+      await skip.tap()
+      await page.locator('[data-session-summary]').waitFor()
+      await page.goto(revision.href)
+      const completed = dashboard.locator('[data-revision-section="completed"]')
+      await completed.getByText(zh ? '跳過 2 題' : '2 skipped', { exact: true }).waitFor()
+      assert.equal(await resume.count(), 0)
+
+      // Both editions share progress. Start the next journey with an empty dashboard.
+      await dashboard.getByText(zh ? '重設溫習記錄' : 'Reset revision history', { exact: true }).tap()
+      await dashboard.getByRole('button', { name: zh ? '清除溫習記錄' : 'Clear revision history', exact: true }).tap()
+      await dashboard.getByRole('heading', { name: zh ? '暫時未有溫習記錄。' : 'No saved revision yet.' }).waitFor()
+    }
+  },
+
   async test_active_practice_reconciles_with_another_tab(page, base) {
     await page.goto(new URL('practise/index.html?scope=flat', base).href)
     const first = page.locator('[data-question-id="survey-three-buckets"]')

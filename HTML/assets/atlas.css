@@ -253,7 +253,7 @@ html[lang="zh-Hant-HK"] .home-intro h1 { max-width: 12em; }
 .revision-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .75rem; }
 .revision-panel { min-width: 0; padding: 1rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--surface); }
 .revision-panel h2 { margin-bottom: .35rem; }
-.revision-last-lesson { margin-bottom: .75rem; max-width: 54rem; }
+.revision-last-lesson, .study-app > [data-revision-section="active"] { margin-bottom: .75rem; max-width: 54rem; }
 .revision-panel .button { margin-top: .65rem; }
 .revision-session { padding-block: .55rem .7rem; }
 .revision-session + .revision-session { border-top: 1px solid var(--line); }

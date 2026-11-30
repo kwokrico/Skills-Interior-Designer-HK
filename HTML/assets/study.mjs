@@ -368,17 +368,22 @@ function feedbackPanel(app, question, feedback, next, pending) {
   return section
 }
 
-function summaryStats(app, session) {
+function summaryStats(app, session, { compact = false } = {}) {
   const counts = sessionSummary(session)
-  const rows = app.locale === ZH ? [
-    `答啱 ${counts.correct} ／ 已作答 ${counts.attempted} 題情境題`, `答錯 ${counts.missed} 題`, `跳過 ${counts.skipped} 題`,
-    `記得 ${counts.recalled} 題`, `要再溫 ${counts.reviewAgain} 題`, `未作答 ${counts.pending} 題`,
-  ] : [
-    `${counts.correct} correct out of ${counts.attempted} scored ${counts.attempted === 1 ? 'attempt' : 'attempts'}`,
-    `${counts.missed} missed`, `${counts.skipped} skipped`, `${counts.recalled} recalled`, `${counts.reviewAgain} to review`, `${counts.pending} pending`,
+  const zh = app.locale === ZH
+  const rows = [
+    [counts.attempted, zh ? `答啱 ${counts.correct} ／ 已作答 ${counts.attempted} 題情境題` :
+      `${counts.correct} correct out of ${counts.attempted} scored ${counts.attempted === 1 ? 'attempt' : 'attempts'}`],
+    [counts.missed, zh ? `答錯 ${counts.missed} 題` : `${counts.missed} missed`],
+    [counts.skipped, zh ? `跳過 ${counts.skipped} 題` : `${counts.skipped} skipped`],
+    [counts.recalled, zh ? `記得 ${counts.recalled} 題` : `${counts.recalled} recalled`],
+    [counts.reviewAgain, zh ? `要再溫 ${counts.reviewAgain} 題` : `${counts.reviewAgain} to review`],
+    [counts.pending, zh ? `未作答 ${counts.pending} 題` : `${counts.pending} pending`],
   ]
   const list = element('ul', '', 'study-stats')
-  for (const row of rows) list.append(element('li', row))
+  for (const [count, label] of rows) {
+    if (!compact || count > 0) list.append(element('li', label))
+  }
   return list
 }
 
@@ -648,11 +653,18 @@ function setupRevision(app) {
   }
 
   function sessionCards(sessions, unfinished) {
-    return sessions.map(session => {
+    return sessions.map((session, index) => {
       const card = element('article', '', 'revision-session')
       card.dataset.sessionSummary = session.id
-      card.append(element('h3', scopeName(app, session.scope)), summaryStats(app, session),
-        link(app.t(unfinished ? 'resumePractice' : 'openSummary'), practiceUrl(app, { sessionId: session.id })))
+      const action = link(app.t(unfinished ? 'resumePractice' : 'openSummary'), practiceUrl(app, { sessionId: session.id }))
+      const stats = summaryStats(app, session, { compact: true })
+      card.append(element('h3', scopeName(app, session.scope)))
+      if (unfinished) {
+        if (index === 0) action.className = 'button'
+        card.append(action, stats)
+      } else {
+        card.append(stats, action)
+      }
       return card
     })
   }
@@ -665,7 +677,9 @@ function setupRevision(app) {
     const bookmarks = lessonList(state.bookmarks)
     const studied = lessonList(state.studied)
     const missed = getSet(app.data.questions, { kind: 'missed' }, state)
-    const content = [status(app, true)]
+    const content = []
+    if (unfinished.length) content.push(section('active', 'noActive', sessionCards(unfinished, true)))
+    content.push(status(app, true))
     if (app.progress.resetFailed) {
       const warning = element('p', app.t('resetFailed'), 'study-notice')
       warning.setAttribute('role', 'alert')
@@ -685,7 +699,8 @@ function setupRevision(app) {
       const retry = link(app.t('retry'), practiceUrl(app, { scope: { kind: 'missed' } }), 'button')
       retry.dataset.reviewRetry = ''
       const panels = element('div', '', 'revision-grid')
-      panels.append(section('active', 'noActive', sessionCards(unfinished, true)), section('missed', 'noMisses', missed.length ? [missList, retry] : []),
+      if (!unfinished.length) panels.append(section('active', 'noActive', []))
+      panels.append(section('missed', 'noMisses', missed.length ? [missList, retry] : []),
         section('bookmarks', 'noBookmarks', bookmarks.length ? [linkList(bookmarks)] : []), section('studied', 'noStudied', studied.length ? [linkList(studied)] : []),
         section('completed', 'noCompleted', sessionCards(finished, false)))
       content.push(panels)
