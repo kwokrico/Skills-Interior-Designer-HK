@@ -324,8 +324,14 @@ def lesson(page: Page) -> str:
     prompts = [anchor(practice_href(page, "lesson", page.item_id, start=question["id"]), question["content"][page.locale]["prompt"],
                       attributes=f' data-practice-question="{question["id"]}"') for question in questions if not has_case_outcomes(question)]
     practice = anchor(practice_href(page, "lesson", page.item_id), page.choose("Practise this lesson", "練習呢個課題"), attributes=" data-lesson-practice")
-    examples = items((anchor(page.href("record", entry["id"]), page.label(entry)) for entry in catalogue.records.values()
-                      if entry["lesson_id"] == page.item_id or entry["id"] in record.get("example_refs", [])), classes="lesson-links")
+    example_links = []
+    for entry in catalogue.records.values():
+        if entry["lesson_id"] == page.item_id or entry["id"] in record.get("example_refs", []):
+            href = page.href("record", entry["id"])
+            if page.item_id == "compare-quotes" and entry["id"] == "quote-comparison":
+                href += "?differences=1"
+            example_links.append(anchor(href, page.label(entry)))
+    examples = items(example_links, classes="lesson-links")
     return f'''<div class="breadcrumbs">{anchor(page.href('topics', section=record['topic_id']), page.label(catalogue.topics[record['topic_id']]))}</div>
       {heading(content['title'], content['question'])}{study_mount(page)}
       <div class="reading-grid"><article class="lesson-copy">

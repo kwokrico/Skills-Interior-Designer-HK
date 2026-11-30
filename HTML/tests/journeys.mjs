@@ -380,6 +380,34 @@ const tests = {
     await page.getByRole('heading', { name: '報價比較', exact: true }).waitFor()
   },
 
+  async test_mobile_quote_example_from_lesson(page, base) {
+    for (const zh of [false, true]) {
+      const lesson = new URL(zh ? 'zh/lessons/compare-quotes/index.html' : 'lessons/compare-quotes/index.html', base)
+      await page.goto(lesson.href)
+      await page.getByRole('link', { name: zh ? '報價比較' : 'Compare the quotes', exact: true }).tap()
+      const toggle = page.getByRole('checkbox', { name: zh ? '只睇差異' : 'Show differences only', exact: true })
+      await toggle.waitFor()
+      assert.ok(await toggle.isChecked())
+      const table = page.getByRole('table')
+      const rows = table.locator('tbody tr:visible')
+      assert.equal(await rows.count(), 1)
+      await rows.getByRole('rowheader').getByText(zh ? '洗碗碟機接駁' : 'Dishwasher connections', { exact: true }).waitFor()
+      const cells = rows.getByRole('cell')
+      await cells.nth(0).getByText(zh ? '不包括' : 'Excluded', { exact: true }).waitFor()
+      await cells.nth(1).getByText(zh ? '暫列金額' : 'Allowance', { exact: true }).waitFor()
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+      await toggle.tap()
+      assert.equal(await rows.count(), 4)
+      await table.getByText(zh ? '洗碗碟機供應' : 'Dishwasher supply', { exact: true }).waitFor()
+      await page.reload()
+      await toggle.waitFor()
+      assert.equal(await toggle.isChecked(), false)
+      assert.equal(await rows.count(), 4)
+      await page.goBack()
+      await waitForPath(page, lesson.pathname)
+    }
+  },
+
   async test_checklist_is_visit_only_and_shows_snag(page, base) {
     const path = new URL('records/handover-checklist/index.html', base).href
     await page.goto(path)
@@ -751,7 +779,7 @@ const tests = {
 }
 
 const discoveryNames = Object.keys(tests).slice(0, 6)
-const groups = { discovery: discoveryNames, explore: Object.keys(tests).slice(6, 10), records: Object.keys(tests).slice(10, 13), study: Object.keys(tests).slice(13), all: Object.keys(tests) }
+const groups = { discovery: discoveryNames, explore: Object.keys(tests).slice(6, 10), records: Object.keys(tests).slice(10, 14), study: Object.keys(tests).slice(14), all: Object.keys(tests) }
 const requested = process.argv[2] || 'all'
 const names = groups[requested] ?? [requested]
 const server = process.env.ATLAS_BASE ? null : await servePreview()

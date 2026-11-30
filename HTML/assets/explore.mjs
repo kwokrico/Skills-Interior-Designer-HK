@@ -70,10 +70,19 @@ function setupComparison(comparison) {
   const control = toggle.querySelector('[data-differences]')
   const matches = comparison.querySelectorAll('[data-quote-line="shared"]')
   function update() {
+    control.checked = new URLSearchParams(location.search).get('differences') === '1'
     for (const row of matches) row.hidden = control.checked
   }
+  control.addEventListener('change', () => {
+    const url = new URL(location.href)
+    if (control.checked) url.searchParams.set('differences', '1')
+    else url.searchParams.delete('differences')
+    history.replaceState(history.state, '', url)
+    update()
+    dispatchEvent(new Event('atlas:location-change'))
+  })
   toggle.hidden = false
-  control.addEventListener('change', update)
+  addEventListener('popstate', update)
   addEventListener('pageshow', update)
   update()
 }
